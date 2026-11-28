@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T19:44:38.292Z",
+  "updated": "2026-11-28T20:30:02.253Z",
   "fng": {
     "value": 10,
     "label": "Extreme Fear",
@@ -12,6 +12,18 @@
   },
   "altseason": 55,
   "news": [
+    {
+      "title": "바이낸스, 부탄 디지털자산 시장 진출 추진⋯정식 인가 위한 첫발",
+      "link": "https://www.blockmedia.co.kr/archives/1171823?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1795897034000
+    },
+    {
+      "title": "라트비아 중앙은행 “비트코인 비축 논의한 적 없다”⋯ 국채 토큰화도 신중",
+      "link": "https://www.blockmedia.co.kr/archives/1171820?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1795895492000
+    },
     {
       "title": "나스닥 2.3% 상승에도 비트코인 하락⋯30일 6만달러 회복 분수령",
       "link": "https://www.blockmedia.co.kr/archives/1171818?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1171727?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1795838610000
-    },
-    {
-      "title": "비탈릭, “설계도 공개 가능한 반도체 칩 개발해야”…하드웨어 지갑 해킹에 ‘오픈소스 반도체’ 강조",
-      "link": "https://www.blockmedia.co.kr/archives/1171408?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795836634000
-    },
-    {
-      "title": "바이낸스 출금 정상화…일부 네트워크는 ‘점검 중'(종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1171720?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795836336000
     },
     {
       "title": "ECB eyes tokenized collateral amid stricter Russia sanctions",
