@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T21:19:00.968Z",
+  "updated": "2026-11-28T22:12:02.747Z",
   "fng": {
     "value": 10,
     "label": "Extreme Fear",
@@ -12,6 +12,30 @@
   },
   "altseason": 55,
   "news": [
+    {
+      "title": "머스크 “구글, 스페이스X 컴퓨팅 자원 추가 임대 관심”",
+      "link": "https://www.blockmedia.co.kr/archives/1171836?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1795902844000
+    },
+    {
+      "title": "저스틴 선 “WLFI·USD1 즉각 상장폐지해야”⋯규제당국 조사 요구(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1171834?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1795902671000
+    },
+    {
+      "title": "CZ, 넷플릭스 FTX 드라마에 반발⋯ “명예훼손” 법적 대응 검토",
+      "link": "https://www.blockmedia.co.kr/archives/1171832?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1795902354000
+    },
+    {
+      "title": "일본은행, 토큰화 금융 실험 확대⋯스테이블코인 금융 안정성 강조(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1171830?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1795901458000
+    },
     {
       "title": "테더, 87% 하락한 비트디어에 1000만달러 추가 투자",
       "link": "https://www.blockmedia.co.kr/archives/1171828?utm_source=general&utm_medium=rss",
@@ -35,30 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1171820?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1795895492000
-    },
-    {
-      "title": "나스닥 2.3% 상승에도 비트코인 하락⋯30일 6만달러 회복 분수령",
-      "link": "https://www.blockmedia.co.kr/archives/1171818?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795894482000
-    },
-    {
-      "title": "트럼프 일가 WLFI, 하루 새 54% 하락⋯ 바이낸스 선물 거래 조사",
-      "link": "https://www.blockmedia.co.kr/archives/1171815?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795893758000
-    },
-    {
-      "title": "AI 사용량 급증에도 지출 증가율 0%⋯데이터센터 투자 회수 우려",
-      "link": "https://www.blockmedia.co.kr/archives/1171813?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795892964000
-    },
-    {
-      "title": "[코생지] 하락장세 속 낙폭 줄인 알트코인⋯매수세 회복 관건은 12월 FOMC",
-      "link": "https://www.blockmedia.co.kr/archives/1169790?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795858338000
     },
     {
       "title": "ECB eyes tokenized collateral amid stricter Russia sanctions",
