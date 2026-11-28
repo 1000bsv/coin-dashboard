@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:30:02.253Z",
+  "updated": "2026-11-28T21:19:00.968Z",
   "fng": {
     "value": 10,
     "label": "Extreme Fear",
@@ -12,6 +12,18 @@
   },
   "altseason": 55,
   "news": [
+    {
+      "title": "테더, 87% 하락한 비트디어에 1000만달러 추가 투자",
+      "link": "https://www.blockmedia.co.kr/archives/1171828?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1795900684000
+    },
+    {
+      "title": "[뉴욕 코인시황] 증시 반등에도 비트코인 6만달러 하회…추수감사절 반등분 반납",
+      "link": "https://www.blockmedia.co.kr/archives/1171825?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1795899111000
+    },
     {
       "title": "바이낸스, 부탄 디지털자산 시장 진출 추진⋯정식 인가 위한 첫발",
       "link": "https://www.blockmedia.co.kr/archives/1171823?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1169790?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1795858338000
-    },
-    {
-      "title": "비트코인, 6만달러 재돌파…변동성 장세 지속",
-      "link": "https://www.blockmedia.co.kr/archives/1171730?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795838981000
-    },
-    {
-      "title": "한·중·일·아세안, 국경 간 디지털결제 실무그룹 꾸린다(종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1171727?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795838610000
     },
     {
       "title": "ECB eyes tokenized collateral amid stricter Russia sanctions",
