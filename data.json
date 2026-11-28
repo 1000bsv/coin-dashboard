@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T22:52:40.146Z",
+  "updated": "2026-11-28T23:29:05.611Z",
   "fng": {
     "value": 10,
     "label": "Extreme Fear",
@@ -12,6 +12,12 @@
   },
   "altseason": 55,
   "news": [
+    {
+      "title": "클로드 AI, 사용자 작업물 임의 수정 논란…검열 의혹 확산",
+      "link": "https://www.blockmedia.co.kr/archives/1171840?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1795907468000
+    },
     {
       "title": "비트코인 ETF, 11월 57억달러 유출…월간 최대(종합)",
       "link": "https://www.blockmedia.co.kr/archives/1171838?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1171825?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1795899111000
-    },
-    {
-      "title": "바이낸스, 부탄 디지털자산 시장 진출 추진⋯정식 인가 위한 첫발",
-      "link": "https://www.blockmedia.co.kr/archives/1171823?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795897034000
     },
     {
       "title": "ECB eyes tokenized collateral amid stricter Russia sanctions",
