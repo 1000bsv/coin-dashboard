@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T21:14:57.043Z",
+  "updated": "2026-11-29T22:00:02.432Z",
   "fng": {
     "value": 11,
     "label": "Extreme Fear",
@@ -12,6 +12,24 @@
   },
   "altseason": 55,
   "news": [
+    {
+      "title": "아담 백 “AI가 비트코인 암호체계 무너뜨린다? AI는 마법이 아니다”",
+      "link": "https://www.blockmedia.co.kr/archives/1171919?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1795989074000
+    },
+    {
+      "title": "16년 잠들었던 비트코인 지갑 움직였다…양자컴퓨터 해킹 우려 재점화",
+      "link": "https://www.blockmedia.co.kr/archives/1171921?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1795987936000
+    },
+    {
+      "title": "AI 시장 파고드는 블록체인…추론 서비스 수요 7.5배 급증",
+      "link": "https://www.blockmedia.co.kr/archives/1171916?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1795987071000
+    },
     {
       "title": "스트래티지, 오늘 MSCI 퇴출…세일러는 “비트코인 더 산다”",
       "link": "https://www.blockmedia.co.kr/archives/1171914?utm_source=general&utm_medium=rss",
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1171898?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1795950400000
-    },
-    {
-      "title": "“AI가 비트코인 무력화 할 수학 난제 해결 루머” ⋯ 갤럭시 “근거 없는 추측”",
-      "link": "https://www.blockmedia.co.kr/archives/1171894?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795948984000
-    },
-    {
-      "title": "[코인 크라임] “몸값은 모네로로” 노르웨이 ‘2000억 자산가’ 아내 납치 미스터리",
-      "link": "https://www.blockmedia.co.kr/archives/1171457?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795946427000
-    },
-    {
-      "title": "비트코인, 주말 5만8000달러대로 밀려⋯WLFI 급락 등 투심 위축",
-      "link": "https://www.blockmedia.co.kr/archives/1171889?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795942933000
     },
     {
       "title": "ECB eyes tokenized collateral amid stricter Russia sanctions",
