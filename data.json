@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T10:35:59.384Z",
+  "updated": "2026-11-29T11:31:40.005Z",
   "fng": {
     "value": 11,
     "label": "Extreme Fear",
@@ -12,6 +12,18 @@
   },
   "altseason": 55,
   "news": [
+    {
+      "title": "증안펀드 10조7600억원 가동 초읽기⋯금융사, 출자금 납입키로",
+      "link": "https://www.blockmedia.co.kr/archives/1171898?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1795950400000
+    },
+    {
+      "title": "“AI가 비트코인 무력화 할 수학 난제 해결 루머” ⋯ 갤럭시 “근거 없는 추측”",
+      "link": "https://www.blockmedia.co.kr/archives/1171894?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1795948984000
+    },
     {
       "title": "[코인 크라임] “몸값은 모네로로” 노르웨이 ‘2000억 자산가’ 아내 납치 미스터리",
       "link": "https://www.blockmedia.co.kr/archives/1171457?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1171869?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1795916408000
-    },
-    {
-      "title": "트럼프 WLFI · USD1에 무슨 일? 가격 급락에 상폐 주장까지",
-      "link": "https://www.blockmedia.co.kr/archives/1171863?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795913601000
-    },
-    {
-      "title": "고점 대비 90% 빠진 헤데라…2030년 반등 가능성은",
-      "link": "https://www.blockmedia.co.kr/archives/1171845?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795912572000
     },
     {
       "title": "ECB eyes tokenized collateral amid stricter Russia sanctions",
