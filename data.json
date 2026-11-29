@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T22:00:02.432Z",
+  "updated": "2026-11-29T22:42:53.646Z",
   "fng": {
     "value": 11,
     "label": "Extreme Fear",
@@ -12,6 +12,18 @@
   },
   "altseason": 55,
   "news": [
+    {
+      "title": "美 증시 바닥 다졌나…월가 “반등 신호에도 연준 금리 인상이 변수”",
+      "link": "https://www.blockmedia.co.kr/archives/1171927?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1795991443000
+    },
+    {
+      "title": "증시안정펀드 20조원으로 확대 추진…이 대통령 “비정상적 변동성 대응해야”",
+      "link": "https://www.blockmedia.co.kr/archives/1171924?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1795990292000
+    },
     {
       "title": "아담 백 “AI가 비트코인 암호체계 무너뜨린다? AI는 마법이 아니다”",
       "link": "https://www.blockmedia.co.kr/archives/1171919?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1171904?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1795952752000
-    },
-    {
-      "title": "“디지털자산법은 현대판 금난전권” …강형구 교수, 은행 과반 · 거래소 지분 제한 비판",
-      "link": "https://www.blockmedia.co.kr/archives/1171901?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795952240000
-    },
-    {
-      "title": "증안펀드 10조7600억원 가동 초읽기⋯금융사, 출자금 납입키로",
-      "link": "https://www.blockmedia.co.kr/archives/1171898?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795950400000
     },
     {
       "title": "ECB eyes tokenized collateral amid stricter Russia sanctions",
