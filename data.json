@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T22:42:53.646Z",
+  "updated": "2026-11-29T23:27:14.850Z",
   "fng": {
     "value": 11,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 10
   },
   "nasdaq": {
-    "price": 26765,
-    "chg": -0.16
+    "price": 26822.75,
+    "chg": 0.06
   },
-  "altseason": 55,
+  "altseason": 53,
   "news": [
+    {
+      "title": "美 연준 금리 세 차례 더 올리나…이번 주 美 고용지표가 분수령",
+      "link": "https://www.blockmedia.co.kr/archives/1171929?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1795993103000
+    },
     {
       "title": "美 증시 바닥 다졌나…월가 “반등 신호에도 연준 금리 인상이 변수”",
       "link": "https://www.blockmedia.co.kr/archives/1171927?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1171911?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1795984521000
-    },
-    {
-      "title": "XRP레저 활동 급랭⋯ 일일 결제 68% 급감",
-      "link": "https://www.blockmedia.co.kr/archives/1171904?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795952752000
     },
     {
       "title": "ECB eyes tokenized collateral amid stricter Russia sanctions",
