@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:22:56.905Z",
+  "updated": "2026-11-29T02:27:18.251Z",
   "fng": {
     "value": 11,
     "label": "Extreme Fear",
@@ -12,6 +12,12 @@
   },
   "altseason": 55,
   "news": [
+    {
+      "title": "지캐시 한 달 새 반토막…고점 대비 54% 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1171869?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1795916408000
+    },
     {
       "title": "트럼프 WLFI · USD1에 무슨 일? 가격 급락에 상폐 주장까지",
       "link": "https://www.blockmedia.co.kr/archives/1171863?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1171836?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1795902844000
-    },
-    {
-      "title": "저스틴 선 “WLFI·USD1 즉각 상장폐지해야”⋯규제당국 조사 요구(종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1171834?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795902671000
     },
     {
       "title": "ECB eyes tokenized collateral amid stricter Russia sanctions",
