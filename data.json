@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T09:33:47.441Z",
+  "updated": "2026-11-29T10:35:59.384Z",
   "fng": {
     "value": 11,
     "label": "Extreme Fear",
@@ -12,6 +12,12 @@
   },
   "altseason": 55,
   "news": [
+    {
+      "title": "[코인 크라임] “몸값은 모네로로” 노르웨이 ‘2000억 자산가’ 아내 납치 미스터리",
+      "link": "https://www.blockmedia.co.kr/archives/1171457?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1795946427000
+    },
     {
       "title": "비트코인, 주말 5만8000달러대로 밀려⋯WLFI 급락 등 투심 위축",
       "link": "https://www.blockmedia.co.kr/archives/1171889?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1171845?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1795912572000
-    },
-    {
-      "title": "러시아 벤처투자자, 2017년 테더 투자…지분 수십억달러",
-      "link": "https://www.blockmedia.co.kr/archives/1171844?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795910191000
     },
     {
       "title": "ECB eyes tokenized collateral amid stricter Russia sanctions",
