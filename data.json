@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T08:35:42.104Z",
+  "updated": "2026-11-29T09:33:47.441Z",
   "fng": {
     "value": 11,
     "label": "Extreme Fear",
@@ -12,6 +12,12 @@
   },
   "altseason": 55,
   "news": [
+    {
+      "title": "비트코인, 주말 5만8000달러대로 밀려⋯WLFI 급락 등 투심 위축",
+      "link": "https://www.blockmedia.co.kr/archives/1171889?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1795942933000
+    },
     {
       "title": "블룸버그 “미국 비트코인 보유자 5000만명…ETF 투자자의 2.5배”",
       "link": "https://www.blockmedia.co.kr/archives/1171880?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1171844?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1795910191000
-    },
-    {
-      "title": "실물자산 토큰화 400억달러 육박…주식·금·ETF로 영역 확장",
-      "link": "https://www.blockmedia.co.kr/archives/1171843?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795908770000
     },
     {
       "title": "ECB eyes tokenized collateral amid stricter Russia sanctions",
