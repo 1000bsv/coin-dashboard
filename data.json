@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T03:46:51.130Z",
+  "updated": "2026-11-30T05:00:16.541Z",
   "fng": {
     "value": 19,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 11
   },
   "nasdaq": {
-    "price": 27005,
-    "chg": 0.73
+    "price": 27047.5,
+    "chg": 2.94
   },
-  "altseason": 53,
+  "altseason": 55,
   "news": [
+    {
+      "title": "엔비디아 PER 10배도 안 되는데…월가는 왜 저가 매수를 경계하나",
+      "link": "https://www.blockmedia.co.kr/archives/1172049?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796013220000
+    },
     {
       "title": "스카이 창업자 “7700만USDS 상환 위한 SKY 매각 협상 마무리 단계”",
       "link": "https://www.blockmedia.co.kr/archives/1172039?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1171970?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1795999403000
-    },
-    {
-      "title": "[개장시황] 코스피 3% 급등해 5070선 회복…SK하이닉스 6%대 상승",
-      "link": "https://www.blockmedia.co.kr/archives/1171967?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795998449000
     },
     {
       "title": "ECB eyes tokenized collateral amid stricter Russia sanctions",
