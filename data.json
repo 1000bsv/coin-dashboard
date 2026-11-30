@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:09:43.268Z",
+  "updated": "2026-11-30T09:36:23.894Z",
   "fng": {
     "value": 19,
     "label": "Extreme Fear",
@@ -7,16 +7,34 @@
     "prev": 11
   },
   "nasdaq": {
-    "price": 27097.5,
-    "chg": 3.13
+    "price": 26998.75,
+    "chg": 2.75
   },
   "altseason": 55,
   "news": [
+    {
+      "title": "[퇴근길시황] 코스피 5200선 단숨에 탈환⋯비트코인 6만달러 하회·ETF 4.6억달러 이탈",
+      "link": "https://www.blockmedia.co.kr/archives/1172155?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796029247000
+    },
+    {
+      "title": "“AI가 ‘P=NP’ 난제 해결” 주장에 비트코인 하락 이유는?…”근거 없다” 반박도 나와",
+      "link": "https://www.blockmedia.co.kr/archives/1172065?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796027421000
+    },
     {
       "title": "“AI 슈퍼사이클 아직 안 끝났다”…JP모건, 내년 S&P500 8200 전망",
       "link": "https://www.blockmedia.co.kr/archives/1172131?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796025612000
+    },
+    {
+      "title": "Electrum vs BRC-100: Why not both?",
+      "link": "https://coingeek.com/electrum-vs-brc-100-why-not-both/",
+      "source": "Coingeek",
+      "ts": 1796025600000
     },
     {
       "title": "모건스탠리 “내년 말 코스피 7000… 강세장 땐 9000”",
@@ -55,18 +73,6 @@
       "ts": 1796018400000
     },
     {
-      "title": "머스크의 3조4000억달러 ‘빅딜’ 임박…스페이스X·테슬라 연내 합병 가능성",
-      "link": "https://www.blockmedia.co.kr/archives/1172071?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796016641000
-    },
-    {
-      "title": "포브스 ‘더티 30’에 권도형·FTX 창업자… 유망주에서 범죄자로",
-      "link": "https://www.blockmedia.co.kr/archives/1172066?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796016066000
-    },
-    {
       "title": "ECB eyes tokenized collateral amid stricter Russia sanctions",
       "link": "https://coingeek.com/ecb-eyes-tokenized-collateral-amid-stricter-russia-sanctions/",
       "source": "Coingeek",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/japan-curbs-crypto-tax-evaders-as-s-korea-readies-new-bill/",
       "source": "Coingeek",
       "ts": 1795687200000
-    },
-    {
-      "title": "North Korea hackers not sparing suds in laundering Binance crypto",
-      "link": "https://coingeek.com/north-korea-hackers-not-sparing-suds-in-laundering-binance-crypto/",
-      "source": "Coingeek",
-      "ts": 1795680000000
     }
   ]
 }
