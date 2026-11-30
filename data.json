@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T10:53:07.957Z",
+  "updated": "2026-11-30T11:50:36.551Z",
   "fng": {
     "value": 19,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 11
   },
   "nasdaq": {
-    "price": 27045.25,
-    "chg": 2.93
+    "price": 27021.25,
+    "chg": 2.84
   },
   "altseason": 55,
   "news": [
+    {
+      "title": "“백악관서 찍은 사진도 소용없다”…카르다노 창립자, 코인업계 조사 폭풍 경고",
+      "link": "https://www.blockmedia.co.kr/archives/1172038?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796038245000
+    },
     {
       "title": "11월 비트코인 ‘역대급 하락’은 세금 때문?…”연말 절세 매도로 폭락 가능성”",
       "link": "https://www.blockmedia.co.kr/archives/1172004?utm_source=general&utm_medium=rss",
@@ -59,12 +65,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1172127?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796022947000
-    },
-    {
-      "title": "[마감시황] 코스피 6% 급등해 5220선 회복… 삼성전자 7%·SK하이닉스 11% 올라",
-      "link": "https://www.blockmedia.co.kr/archives/1172124?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796021653000
     },
     {
       "title": "Switzerland picks 57 crypto tax partners for 2028",
