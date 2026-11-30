@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T17:40:20.176Z",
+  "updated": "2026-11-30T18:37:33.514Z",
   "fng": {
     "value": 19,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 11
   },
   "nasdaq": {
-    "price": 27096,
-    "chg": 3.12
+    "price": 27194.25,
+    "chg": 3.5
   },
   "altseason": 55,
   "news": [
+    {
+      "title": "증시 웃고 코인 운다… 나스닥 1.2% 반등 vs BTC 5.9만달러 공방",
+      "link": "https://www.blockmedia.co.kr/archives/1172349?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796061632000
+    },
     {
       "title": "저점 대비 33% 솟구친 앤트로픽… AI주 온기에 장중 7%대 반등",
       "link": "https://www.blockmedia.co.kr/archives/1172295?utm_source=general&utm_medium=rss",
@@ -59,12 +65,6 @@
       "link": "https://coingeek.com/micropayments-could-make-spam-economically-irrational/",
       "source": "Coingeek",
       "ts": 1796040000000
-    },
-    {
-      "title": "“백악관서 찍은 사진도 소용없다”…카르다노 창립자, 코인업계 조사 폭풍 경고",
-      "link": "https://www.blockmedia.co.kr/archives/1172038?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796038245000
     },
     {
       "title": "Electrum vs BRC-100: Why not both?",
