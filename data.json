@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T14:18:58.079Z",
+  "updated": "2026-11-30T15:34:19.526Z",
   "fng": {
     "value": 19,
     "label": "Extreme Fear",
@@ -7,11 +7,29 @@
     "prev": 11
   },
   "nasdaq": {
-    "price": 26904,
-    "chg": 2.39
+    "price": 26988.5,
+    "chg": 2.71
   },
   "altseason": 53,
   "news": [
+    {
+      "title": "저점 대비 33% 솟구친 앤트로픽… AI주 온기에 장중 7%대 반등",
+      "link": "https://www.blockmedia.co.kr/archives/1172295?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796051905000
+    },
+    {
+      "title": "JP모건 “MSTR 기업가치 비율 사상 최저…비트코인 항복 신호 감지”(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1172271?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796050046000
+    },
+    {
+      "title": "중국, 해외 도박용 디지털자산 송금 단속 강화…내년 1월 시행",
+      "link": "https://www.blockmedia.co.kr/archives/1172259?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796048538000
+    },
     {
       "title": "비트마인, ETH 7640개 추가 매입⋯전체 공급량 4.98% 확보",
       "link": "https://www.blockmedia.co.kr/archives/1172257?utm_source=general&utm_medium=rss",
@@ -47,24 +65,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1172038?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796038245000
-    },
-    {
-      "title": "11월 비트코인 ‘역대급 하락’은 세금 때문?…”연말 절세 매도로 폭락 가능성”",
-      "link": "https://www.blockmedia.co.kr/archives/1172004?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796034619000
-    },
-    {
-      "title": "스페인 우파 승리, 비트코인에 ‘유럽발 호재’ 될까…세금·규제 변화 주목",
-      "link": "https://www.blockmedia.co.kr/archives/1172150?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796032810000
-    },
-    {
-      "title": "[퇴근길시황] 코스피 5200선 단숨에 탈환⋯비트코인 6만달러 하회·ETF 4.6억달러 이탈",
-      "link": "https://www.blockmedia.co.kr/archives/1172155?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796029247000
     },
     {
       "title": "Electrum vs BRC-100: Why not both?",
