@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T00:13:38.581Z",
+  "updated": "2026-11-30T01:31:55.782Z",
   "fng": {
     "value": 19,
     "label": "Extreme Fear",
@@ -7,11 +7,29 @@
     "prev": 11
   },
   "nasdaq": {
-    "price": 26965.5,
-    "chg": 0.59
+    "price": 27063.5,
+    "chg": 0.95
   },
   "altseason": 53,
   "news": [
+    {
+      "title": "美 개미, 엔비디아·앤트로픽에 44억달러 베팅…나머지 주식은 팔았다",
+      "link": "https://www.blockmedia.co.kr/archives/1171979?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796002181000
+    },
+    {
+      "title": "한국거래소 상장공시시스템 악성코드 공격…138명 개인정보 유출",
+      "link": "https://www.blockmedia.co.kr/archives/1171970?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1795999403000
+    },
+    {
+      "title": "[개장시황] 코스피 3% 급등해 5070선 회복…SK하이닉스 6%대 상승",
+      "link": "https://www.blockmedia.co.kr/archives/1171967?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1795998449000
+    },
     {
       "title": "[코인시황] 비트코인 8100만원대 회복…美·日 금리 인상 우려에 반등 제한",
       "link": "https://www.blockmedia.co.kr/archives/1171950?utm_source=general&utm_medium=rss",
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1171924?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1795990292000
-    },
-    {
-      "title": "아담 백 “AI가 비트코인 암호체계 무너뜨린다? AI는 마법이 아니다”",
-      "link": "https://www.blockmedia.co.kr/archives/1171919?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795989074000
-    },
-    {
-      "title": "16년 잠들었던 비트코인 지갑 움직였다…양자컴퓨터 해킹 우려 재점화",
-      "link": "https://www.blockmedia.co.kr/archives/1171921?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795987936000
-    },
-    {
-      "title": "AI 시장 파고드는 블록체인…추론 서비스 수요 7.5배 급증",
-      "link": "https://www.blockmedia.co.kr/archives/1171916?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795987071000
     },
     {
       "title": "ECB eyes tokenized collateral amid stricter Russia sanctions",
