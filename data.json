@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T02:44:45.173Z",
+  "updated": "2026-11-30T03:46:51.130Z",
   "fng": {
     "value": 19,
     "label": "Extreme Fear",
@@ -7,11 +7,35 @@
     "prev": 11
   },
   "nasdaq": {
-    "price": 26960.75,
-    "chg": 0.57
+    "price": 27005,
+    "chg": 0.73
   },
   "altseason": 53,
   "news": [
+    {
+      "title": "스카이 창업자 “7700만USDS 상환 위한 SKY 매각 협상 마무리 단계”",
+      "link": "https://www.blockmedia.co.kr/archives/1172039?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796010058000
+    },
+    {
+      "title": "비트코인 폭락 주범은 ‘대장주’ 블랙록 ETF?…11월에만 48억달러 증발",
+      "link": "https://www.blockmedia.co.kr/archives/1172030?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796009413000
+    },
+    {
+      "title": "코스피, 4% 급등에 매수 사이드카 발동",
+      "link": "https://www.blockmedia.co.kr/archives/1172043?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796009112000
+    },
+    {
+      "title": "12월 시장 변동성 주의보…스트래티지 MSCI 실제 편출·FOMC 주목",
+      "link": "https://www.blockmedia.co.kr/archives/1172018?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796006756000
+    },
     {
       "title": "이더리움 고래, 5년 만에 5000ETH 이동…매도 나서나",
       "link": "https://www.blockmedia.co.kr/archives/1171980?utm_source=general&utm_medium=rss",
@@ -35,30 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1171967?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1795998449000
-    },
-    {
-      "title": "[코인시황] 비트코인 8100만원대 회복…美·日 금리 인상 우려에 반등 제한",
-      "link": "https://www.blockmedia.co.kr/archives/1171950?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795996283000
-    },
-    {
-      "title": "日 기준금리 내년 2.25%까지 오르나…前 BOJ 임원 “12월 인상 가능성 높아”",
-      "link": "https://www.blockmedia.co.kr/archives/1171938?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795996120000
-    },
-    {
-      "title": "美 연준 금리 세 차례 더 올리나…이번 주 美 고용지표가 분수령",
-      "link": "https://www.blockmedia.co.kr/archives/1171929?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795993103000
-    },
-    {
-      "title": "美 증시 바닥 다졌나…월가 “반등 신호에도 연준 금리 인상이 변수”",
-      "link": "https://www.blockmedia.co.kr/archives/1171927?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795991443000
     },
     {
       "title": "ECB eyes tokenized collateral amid stricter Russia sanctions",
