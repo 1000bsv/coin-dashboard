@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T01:31:55.782Z",
+  "updated": "2026-11-30T02:44:45.173Z",
   "fng": {
     "value": 19,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 11
   },
   "nasdaq": {
-    "price": 27063.5,
-    "chg": 0.95
+    "price": 26960.75,
+    "chg": 0.57
   },
   "altseason": 53,
   "news": [
+    {
+      "title": "이더리움 고래, 5년 만에 5000ETH 이동…매도 나서나",
+      "link": "https://www.blockmedia.co.kr/archives/1171980?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796003470000
+    },
     {
       "title": "美 개미, 엔비디아·앤트로픽에 44억달러 베팅…나머지 주식은 팔았다",
       "link": "https://www.blockmedia.co.kr/archives/1171979?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1171927?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1795991443000
-    },
-    {
-      "title": "증시안정펀드 20조원으로 확대 추진…이 대통령 “비정상적 변동성 대응해야”",
-      "link": "https://www.blockmedia.co.kr/archives/1171924?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795990292000
     },
     {
       "title": "ECB eyes tokenized collateral amid stricter Russia sanctions",
