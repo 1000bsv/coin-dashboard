@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T22:47:54.835Z",
+  "updated": "2026-11-30T23:48:27.734Z",
   "fng": {
     "value": 19,
     "label": "Extreme Fear",
@@ -7,11 +7,29 @@
     "prev": 11
   },
   "nasdaq": {
-    "price": 27085.25,
-    "chg": 3.08
+    "price": 27169.5,
+    "chg": 3.4
   },
   "altseason": 55,
   "news": [
+    {
+      "title": "트럼프 미디어, 1.4조원 부채 상환하려 보유 비트코인 매각… 추가 처분도 시사",
+      "link": "https://www.blockmedia.co.kr/archives/1172439?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796082313000
+    },
+    {
+      "title": "[코인시황] 비트코인, 美 기술주 반등에도 6만달러 고전…박스권 장기화 우려도",
+      "link": "https://www.blockmedia.co.kr/archives/1172433?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796080834000
+    },
+    {
+      "title": "AI 거품론 진짜일까? 빅테크 말 대신 ‘닥터 코퍼’ 가격표를 보라",
+      "link": "https://www.blockmedia.co.kr/archives/1172423?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796079145000
+    },
     {
       "title": "비트코인 5만달러대 추락에 ‘물린 물량’ 55% 돌파… FTX 사태 때보다 많아",
       "link": "https://www.blockmedia.co.kr/archives/1172413?utm_source=general&utm_medium=rss",
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1172385?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796074258000
-    },
-    {
-      "title": "[뉴욕증시 마감] AI·기술주 반등에 일제히 상승…앤트로픽 7%↑·합병 기대감",
-      "link": "https://www.blockmedia.co.kr/archives/1172395?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796073282000
-    },
-    {
-      "title": "[뉴욕 코인시황/마감] 증시 훈풍 속 홀로 울컥…비트코인 6만달러 하회",
-      "link": "https://www.blockmedia.co.kr/archives/1172392?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796072562000
-    },
-    {
-      "title": "비트코인 5만8000달러 무너졌는데 채굴주는 14% 급등…AI에 쏠린 매수세",
-      "link": "https://www.blockmedia.co.kr/archives/1172382?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796070821000
     },
     {
       "title": "Micropayments could make spam economically irrational",
