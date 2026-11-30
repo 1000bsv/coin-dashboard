@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T05:00:16.541Z",
+  "updated": "2026-11-30T06:23:40.221Z",
   "fng": {
     "value": 19,
     "label": "Extreme Fear",
@@ -7,11 +7,35 @@
     "prev": 11
   },
   "nasdaq": {
-    "price": 27047.5,
-    "chg": 2.94
+    "price": 27089.25,
+    "chg": 3.1
   },
-  "altseason": 55,
+  "altseason": 53,
   "news": [
+    {
+      "title": "비트코인·이더리움 ETF서 하루 4.5억달러 이탈…XRP는 ‘나홀로 순유입’",
+      "link": "https://www.blockmedia.co.kr/archives/1172076?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796018400000
+    },
+    {
+      "title": "Switzerland picks 57 crypto tax partners for 2028",
+      "link": "https://coingeek.com/switzerland-picks-57-crypto-tax-partners-for-2028/",
+      "source": "Coingeek",
+      "ts": 1796018400000
+    },
+    {
+      "title": "머스크의 3조4000억달러 ‘빅딜’ 임박…스페이스X·테슬라 연내 합병 가능성",
+      "link": "https://www.blockmedia.co.kr/archives/1172071?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796016641000
+    },
+    {
+      "title": "포브스 ‘더티 30’에 권도형·FTX 창업자… 유망주에서 범죄자로",
+      "link": "https://www.blockmedia.co.kr/archives/1172066?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796016066000
+    },
     {
       "title": "엔비디아 PER 10배도 안 되는데…월가는 왜 저가 매수를 경계하나",
       "link": "https://www.blockmedia.co.kr/archives/1172049?utm_source=general&utm_medium=rss",
@@ -41,24 +65,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1172018?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796006756000
-    },
-    {
-      "title": "이더리움 고래, 5년 만에 5000ETH 이동…매도 나서나",
-      "link": "https://www.blockmedia.co.kr/archives/1171980?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796003470000
-    },
-    {
-      "title": "美 개미, 엔비디아·앤트로픽에 44억달러 베팅…나머지 주식은 팔았다",
-      "link": "https://www.blockmedia.co.kr/archives/1171979?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796002181000
-    },
-    {
-      "title": "한국거래소 상장공시시스템 악성코드 공격…138명 개인정보 유출",
-      "link": "https://www.blockmedia.co.kr/archives/1171970?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1795999403000
     },
     {
       "title": "ECB eyes tokenized collateral amid stricter Russia sanctions",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/north-korea-hackers-not-sparing-suds-in-laundering-binance-crypto/",
       "source": "Coingeek",
       "ts": 1795680000000
-    },
-    {
-      "title": "From London to Hong Kong, regulators are tightening crypto rules",
-      "link": "https://coingeek.com/from-london-to-hong-kong-regulators-are-tightening-crypto-rules/",
-      "source": "Coingeek",
-      "ts": 1795672800000
     }
   ]
 }
