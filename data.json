@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T21:33:59.604Z",
+  "updated": "2026-11-30T22:47:54.835Z",
   "fng": {
     "value": 19,
     "label": "Extreme Fear",
@@ -7,11 +7,35 @@
     "prev": 11
   },
   "nasdaq": {
-    "price": 27083.25,
-    "chg": 3.07
+    "price": 27085.25,
+    "chg": 3.08
   },
   "altseason": 55,
   "news": [
+    {
+      "title": "비트코인 5만달러대 추락에 ‘물린 물량’ 55% 돌파… FTX 사태 때보다 많아",
+      "link": "https://www.blockmedia.co.kr/archives/1172413?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796077643000
+    },
+    {
+      "title": "코스모스, ATOM 인플레이션 10% 환원 추진…과도한 발행량 제동",
+      "link": "https://www.blockmedia.co.kr/archives/1172386?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796076332000
+    },
+    {
+      "title": "로빈후드, 내년 1월부터 美 주식 주말 거래 추진…‘24시간·365일’ 시대 성큼",
+      "link": "https://www.blockmedia.co.kr/archives/1172404?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796075460000
+    },
+    {
+      "title": "[뉴욕 금·채권·달러] 연준 12월 금리 인상론에 미 국채금리·달러 동반 상승",
+      "link": "https://www.blockmedia.co.kr/archives/1172407?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796075419000
+    },
     {
       "title": "리플 스테이블코인 28억달러 돌파…정작 75%는 이더리움서 유통",
       "link": "https://www.blockmedia.co.kr/archives/1172385?utm_source=general&utm_medium=rss",
@@ -35,30 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1172382?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796070821000
-    },
-    {
-      "title": "AI 쇼핑 에이전트 결제 115배 폭증…구매 비중은 아직 1% 미만",
-      "link": "https://www.blockmedia.co.kr/archives/1172381?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796070564000
-    },
-    {
-      "title": "이스라엘에 GPU 20만개 태운다…엔비디아, 4개사와 대형 AI 인프라 구축",
-      "link": "https://www.blockmedia.co.kr/archives/1172373?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796069851000
-    },
-    {
-      "title": "스페이스X·테슬라 합병 추진…BTC 18억달러 보유 기업 부상 (종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1172371?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796069091000
-    },
-    {
-      "title": "코인 하락 장기화에 DAT 평가손실 360억달러…일부 사업 철수",
-      "link": "https://www.blockmedia.co.kr/archives/1172369?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796068279000
     },
     {
       "title": "Micropayments could make spam economically irrational",
