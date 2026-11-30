@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T15:34:19.526Z",
+  "updated": "2026-11-30T16:38:36.919Z",
   "fng": {
     "value": 19,
     "label": "Extreme Fear",
@@ -7,10 +7,10 @@
     "prev": 11
   },
   "nasdaq": {
-    "price": 26988.5,
-    "chg": 2.71
+    "price": 27043.5,
+    "chg": 2.92
   },
-  "altseason": 53,
+  "altseason": 55,
   "news": [
     {
       "title": "저점 대비 33% 솟구친 앤트로픽… AI주 온기에 장중 7%대 반등",
