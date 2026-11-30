@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T19:45:57.369Z",
+  "updated": "2026-11-30T20:36:17.668Z",
   "fng": {
     "value": 19,
     "label": "Extreme Fear",
@@ -7,11 +7,41 @@
     "prev": 11
   },
   "nasdaq": {
-    "price": 27148.75,
-    "chg": 3.32
+    "price": 27131.25,
+    "chg": 3.26
   },
   "altseason": 55,
   "news": [
+    {
+      "title": "비트코인 5만8000달러 무너졌는데 채굴주는 14% 급등…AI에 쏠린 매수세",
+      "link": "https://www.blockmedia.co.kr/archives/1172382?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796070821000
+    },
+    {
+      "title": "AI 쇼핑 에이전트 결제 115배 폭증…구매 비중은 아직 1% 미만",
+      "link": "https://www.blockmedia.co.kr/archives/1172381?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796070564000
+    },
+    {
+      "title": "이스라엘에 GPU 20만개 태운다…엔비디아, 4개사와 대형 AI 인프라 구축",
+      "link": "https://www.blockmedia.co.kr/archives/1172373?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796069851000
+    },
+    {
+      "title": "스페이스X·테슬라 합병 추진…BTC 18억달러 보유 기업 부상 (종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1172371?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796069091000
+    },
+    {
+      "title": "코인 하락 장기화에 DAT 평가손실 360억달러…일부 사업 철수",
+      "link": "https://www.blockmedia.co.kr/archives/1172369?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796068279000
+    },
     {
       "title": "“USDT에 VAT 22%”…러시아 증권사들 디지털자산 거래 지원 보류",
       "link": "https://www.blockmedia.co.kr/archives/1172367?utm_source=general&utm_medium=rss",
@@ -29,36 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1172354?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796065923000
-    },
-    {
-      "title": "앤트로픽 암호학 연구 논란… “BTC·ETH 현행 암호체계 영향 없다”(종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1172333?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796065827000
-    },
-    {
-      "title": "말레이시아 첫 비트코인 현물 ETF 등장⋯이슬람 금융시장 공략",
-      "link": "https://www.blockmedia.co.kr/archives/1172318?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796065650000
-    },
-    {
-      "title": "러시아, 비우호국 디지털자산 거래 6개월 제한",
-      "link": "https://www.blockmedia.co.kr/archives/1172316?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796065539000
-    },
-    {
-      "title": "코어사이언티픽, 11억2500만달러 대출 확보… AI 데이터센터 확장 박차",
-      "link": "https://www.blockmedia.co.kr/archives/1172310?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796065428000
-    },
-    {
-      "title": "인도 ED, 400억루피 규모 스테이블코인 불법 송금 수사 착수",
-      "link": "https://www.blockmedia.co.kr/archives/1172360?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796065387000
     },
     {
       "title": "Micropayments could make spam economically irrational",
