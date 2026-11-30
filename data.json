@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T09:36:23.894Z",
+  "updated": "2026-11-30T10:53:07.957Z",
   "fng": {
     "value": 19,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 11
   },
   "nasdaq": {
-    "price": 26998.75,
-    "chg": 2.75
+    "price": 27045.25,
+    "chg": 2.93
   },
   "altseason": 55,
   "news": [
+    {
+      "title": "11월 비트코인 ‘역대급 하락’은 세금 때문?…”연말 절세 매도로 폭락 가능성”",
+      "link": "https://www.blockmedia.co.kr/archives/1172004?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796034619000
+    },
+    {
+      "title": "스페인 우파 승리, 비트코인에 ‘유럽발 호재’ 될까…세금·규제 변화 주목",
+      "link": "https://www.blockmedia.co.kr/archives/1172150?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796032810000
+    },
     {
       "title": "[퇴근길시황] 코스피 5200선 단숨에 탈환⋯비트코인 6만달러 하회·ETF 4.6억달러 이탈",
       "link": "https://www.blockmedia.co.kr/archives/1172155?utm_source=general&utm_medium=rss",
@@ -53,18 +65,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1172124?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796021653000
-    },
-    {
-      "title": "캐시 우드 “비트코인, AI 해킹에도 더 강해질 것…폐쇄형 은행 시스템보다 유리”",
-      "link": "https://www.blockmedia.co.kr/archives/1172091?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796020222000
-    },
-    {
-      "title": "비트코인·이더리움 ETF서 하루 4.5억달러 이탈…XRP는 ‘나홀로 순유입’",
-      "link": "https://www.blockmedia.co.kr/archives/1172076?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796018400000
     },
     {
       "title": "Switzerland picks 57 crypto tax partners for 2028",
