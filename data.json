@@ -1,17 +1,41 @@
 {
-  "updated": "2026-11-30T23:48:27.734Z",
+  "updated": "2026-12-01T01:02:35.170Z",
   "fng": {
-    "value": 19,
+    "value": 12,
     "label": "Extreme Fear",
-    "ts": 1795996800000,
-    "prev": 11
+    "ts": 1796083200000,
+    "prev": 19
   },
   "nasdaq": {
-    "price": 27169.5,
-    "chg": 3.4
+    "price": 27093.25,
+    "chg": 3.11
   },
   "altseason": 55,
   "news": [
+    {
+      "title": "모건스탠리는 왜 지금 주식을 사라고 할까?",
+      "link": "https://www.blockmedia.co.kr/archives/1172472?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796084740000
+    },
+    {
+      "title": "[개장시황] 코스피, 외인 매수에 1%대 상승 출발…하이닉스 강세",
+      "link": "https://www.blockmedia.co.kr/archives/1172457?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796084165000
+    },
+    {
+      "title": "앤트로픽 미공개 AI, 양자내성암호 공격법 발견…암호학계 긴장",
+      "link": "https://www.blockmedia.co.kr/archives/1172449?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796083501000
+    },
+    {
+      "title": "비트코인 ETF 11월에만 58억달러 이탈… “매도세 멈춰야 반등”",
+      "link": "https://www.blockmedia.co.kr/archives/1172426?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796083040000
+    },
     {
       "title": "트럼프 미디어, 1.4조원 부채 상환하려 보유 비트코인 매각… 추가 처분도 시사",
       "link": "https://www.blockmedia.co.kr/archives/1172439?utm_source=general&utm_medium=rss",
@@ -35,30 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1172413?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796077643000
-    },
-    {
-      "title": "코스모스, ATOM 인플레이션 10% 환원 추진…과도한 발행량 제동",
-      "link": "https://www.blockmedia.co.kr/archives/1172386?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796076332000
-    },
-    {
-      "title": "로빈후드, 내년 1월부터 美 주식 주말 거래 추진…‘24시간·365일’ 시대 성큼",
-      "link": "https://www.blockmedia.co.kr/archives/1172404?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796075460000
-    },
-    {
-      "title": "[뉴욕 금·채권·달러] 연준 12월 금리 인상론에 미 국채금리·달러 동반 상승",
-      "link": "https://www.blockmedia.co.kr/archives/1172407?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796075419000
-    },
-    {
-      "title": "리플 스테이블코인 28억달러 돌파…정작 75%는 이더리움서 유통",
-      "link": "https://www.blockmedia.co.kr/archives/1172385?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796074258000
     },
     {
       "title": "Micropayments could make spam economically irrational",
