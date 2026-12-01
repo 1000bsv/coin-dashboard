@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T14:47:54.454Z",
+  "updated": "2026-12-01T16:41:52.871Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,11 +7,29 @@
     "prev": 19
   },
   "nasdaq": {
-    "price": 27165.5,
-    "chg": 4.08
+    "price": 27459.75,
+    "chg": 5.21
   },
-  "altseason": 53,
+  "altseason": 51,
   "news": [
+    {
+      "title": "미 10월 구인 770만건…전년비 57만건↑",
+      "link": "https://www.blockmedia.co.kr/archives/1172848?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796140882000
+    },
+    {
+      "title": "미 11월 제조업 PMI 55.4%…4년래 최고치 근접",
+      "link": "https://www.blockmedia.co.kr/archives/1172846?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796140149000
+    },
+    {
+      "title": "젠슨 황 “앨리스 황 간첩 아냐”… 우회 수출·기밀 유출 부인",
+      "link": "https://www.blockmedia.co.kr/archives/1172823?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796138590000
+    },
     {
       "title": "‘엔비디아 밀반출 의혹’ 메가스피드, 133억달러 거래 유출-로이터",
       "link": "https://www.blockmedia.co.kr/archives/1172785?utm_source=general&utm_medium=rss",
@@ -47,24 +65,6 @@
       "link": "https://coingeek.com/tether-significant-russian-investor-watchdog-seeks-bo-hines/",
       "source": "Coingeek",
       "ts": 1796126400000
-    },
-    {
-      "title": "“오버위캔은 없다” 주식도 코인 거래처럼…월가의 ’24시간·7일’ 거래 실험",
-      "link": "https://www.blockmedia.co.kr/archives/1172545?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796124656000
-    },
-    {
-      "title": "비트코인, 6만달러도 위태롭다…윈터뮤트 “반등 이끌 신규 매수세 없어”",
-      "link": "https://www.blockmedia.co.kr/archives/1172554?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796121026000
-    },
-    {
-      "title": "“17일 연속 1달러 실패” XRP, 역대 최악의 11월 보냈는데⋯10억개 락업 해제",
-      "link": "https://www.blockmedia.co.kr/archives/1172684?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796119248000
     },
     {
       "title": "Trump’s crypto ventures on the ropes as tokens tank",
