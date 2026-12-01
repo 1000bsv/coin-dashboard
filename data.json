@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T10:25:01.261Z",
+  "updated": "2026-12-01T12:37:40.796Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,11 +7,35 @@
     "prev": 19
   },
   "nasdaq": {
-    "price": 27204,
-    "chg": 4.23
+    "price": 27312.75,
+    "chg": 4.65
   },
-  "altseason": 51,
+  "altseason": 53,
   "news": [
+    {
+      "title": "DWF 랩스 “2027년 디지털자산 시장, 양극화 심화된다…중산층 사라질 것”",
+      "link": "https://www.blockmedia.co.kr/archives/1172509?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796128232000
+    },
+    {
+      "title": "Tether’s ‘significant’ Russian investor; watchdog seeks Bo Hines",
+      "link": "https://coingeek.com/tether-significant-russian-investor-watchdog-seeks-bo-hines/",
+      "source": "Coingeek",
+      "ts": 1796126400000
+    },
+    {
+      "title": "“오버위캔은 없다” 주식도 코인 거래처럼…월가의 ’24시간·7일’ 거래 실험",
+      "link": "https://www.blockmedia.co.kr/archives/1172545?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796124656000
+    },
+    {
+      "title": "비트코인, 6만달러도 위태롭다…윈터뮤트 “반등 이끌 신규 매수세 없어”",
+      "link": "https://www.blockmedia.co.kr/archives/1172554?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796121026000
+    },
     {
       "title": "“17일 연속 1달러 실패” XRP, 역대 최악의 11월 보냈는데⋯10억개 락업 해제",
       "link": "https://www.blockmedia.co.kr/archives/1172684?utm_source=general&utm_medium=rss",
@@ -49,28 +73,10 @@
       "ts": 1796113856000
     },
     {
-      "title": "비트코인 고래들 ‘매도 압력’ 줄었나⋯바이낸스 고래 입금 비중 11개월 만 최저",
-      "link": "https://www.blockmedia.co.kr/archives/1172671?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796112901000
-    },
-    {
       "title": "BSV gives AI agents a rulebook for building apps",
       "link": "https://coingeek.com/bsv-gives-ai-agents-a-rulebook-for-building-apps/",
       "source": "Coingeek",
       "ts": 1796112000000
-    },
-    {
-      "title": "비트코인·이더리움 ETF서 하루 5.5억달러 증발⋯블랙록 ‘역대급 엑소더스’",
-      "link": "https://www.blockmedia.co.kr/archives/1172647?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796110257000
-    },
-    {
-      "title": "AI에 돈 몰리며 ‘찬밥’됐나⋯ 블랙록 “자본 확보 경쟁, 비트코인 가격에 부담”",
-      "link": "https://www.blockmedia.co.kr/archives/1172640?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796108408000
     },
     {
       "title": "Micropayments could make spam economically irrational",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/ukraine-passes-crypto-law-as-snb-world-bank-expand-trials/",
       "source": "Coingeek",
       "ts": 1795773600000
-    },
-    {
-      "title": "Tokens can represent rights, not just assets",
-      "link": "https://coingeek.com/tokens-can-represent-rights-not-just-assets/",
-      "source": "Coingeek",
-      "ts": 1795766400000
     }
   ]
 }
