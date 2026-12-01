@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T05:34:55.792Z",
+  "updated": "2026-12-01T07:50:54.221Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,58 +7,58 @@
     "prev": 19
   },
   "nasdaq": {
-    "price": 27144.5,
-    "chg": 4
+    "price": 27091.75,
+    "chg": 3.8
   },
-  "altseason": 55,
+  "altseason": 53,
   "news": [
     {
-      "title": "저스틴 드레이크 “2027~2028년 타원곡선 암호 붕괴 가능성도”…이더리움 보안 로드맵 가속 시사",
-      "link": "https://www.blockmedia.co.kr/archives/1172561?utm_source=general&utm_medium=rss",
+      "title": "비트코인·이더리움 ETF서 하루 5.5억달러 증발⋯블랙록 ‘역대급 엑소더스’",
+      "link": "https://www.blockmedia.co.kr/archives/1172647?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796101827000
+      "ts": 1796110257000
     },
     {
-      "title": "한경협, 디지털자산기본법 우려… “거래소 지분 제한, 경영권 침해 소지”",
-      "link": "https://www.blockmedia.co.kr/archives/1172562?utm_source=general&utm_medium=rss",
+      "title": "디지털자산법, 지분 제한 암초에 공청회부터 삐걱…1월 입법 ‘안갯속’",
+      "link": "https://www.blockmedia.co.kr/archives/1172583?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796099535000
+      "ts": 1796109097000
     },
     {
-      "title": "스카이, 갤럭시 등에 1억달러 규모 SKY 장외 매각…stUSDS 유동성 위기 해결책 모색",
-      "link": "https://www.blockmedia.co.kr/archives/1172540?utm_source=general&utm_medium=rss",
+      "title": "AI에 돈 몰리며 ‘찬밥’됐나⋯ 블랙록 “자본 확보 경쟁, 비트코인 가격에 부담”",
+      "link": "https://www.blockmedia.co.kr/archives/1172640?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796096715000
+      "ts": 1796108408000
     },
     {
-      "title": "트럼프가 모은 구리, 중국이 가져간다…AI 패권 풍향계 요동(종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1172482?utm_source=general&utm_medium=rss",
+      "title": "[마감시황] 코스피, 5200선 안착…4거래일 연속 상승",
+      "link": "https://www.blockmedia.co.kr/archives/1172652?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796087202000
+      "ts": 1796107973000
     },
     {
-      "title": "모건스탠리는 왜 지금 주식을 사라고 할까?",
-      "link": "https://www.blockmedia.co.kr/archives/1172472?utm_source=general&utm_medium=rss",
+      "title": "‘AI 제왕’ 오픈AI의 굴욕…몸값 낮춰도 자금 조달 난항, 상장도 내년으로",
+      "link": "https://www.blockmedia.co.kr/archives/1172595?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796084740000
+      "ts": 1796107514000
     },
     {
-      "title": "[개장시황] 코스피, 외인 매수에 1%대 상승 출발…하이닉스 강세",
-      "link": "https://www.blockmedia.co.kr/archives/1172457?utm_source=general&utm_medium=rss",
+      "title": "베리에이셔널, VAR 토큰 출시 임박?…공식 문서 면책 조항 추가",
+      "link": "https://www.blockmedia.co.kr/archives/1172585?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796084165000
+      "ts": 1796106653000
     },
     {
-      "title": "앤트로픽 미공개 AI, 양자내성암호 공격법 발견…암호학계 긴장",
-      "link": "https://www.blockmedia.co.kr/archives/1172449?utm_source=general&utm_medium=rss",
+      "title": "XRP, 0.70달러까지 밀리나…“횡보하며 바닥부터 다져야 상승 가능”",
+      "link": "https://www.blockmedia.co.kr/archives/1172594?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796083501000
+      "ts": 1796104834000
     },
     {
-      "title": "비트코인 ETF 11월에만 58억달러 이탈… “매도세 멈춰야 반등”",
-      "link": "https://www.blockmedia.co.kr/archives/1172426?utm_source=general&utm_medium=rss",
+      "title": "미국 FDIC 의장, 지니어스법 개정 촉구…”스테이블코인 발행사 파산 규정 허점”",
+      "link": "https://www.blockmedia.co.kr/archives/1172575?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796083040000
+      "ts": 1796103359000
     },
     {
       "title": "Micropayments could make spam economically irrational",
