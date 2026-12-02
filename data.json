@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T13:28:01.356Z",
+  "updated": "2026-12-02T15:40:50.637Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,11 +7,35 @@
     "prev": 12
   },
   "nasdaq": {
-    "price": 27414,
-    "chg": 5.03
+    "price": 27310.25,
+    "chg": 4.64
   },
-  "altseason": 55,
+  "altseason": 57,
   "news": [
+    {
+      "title": "젠슨 황, AI 칩 중국 유입 인정⋯미 의회 “국가안보 신뢰 타격”",
+      "link": "https://www.blockmedia.co.kr/archives/1173307?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796223378000
+    },
+    {
+      "title": "미 11월 민간고용 7.6만명↑⋯예상 밑돌고 BTC 6만달러 하회",
+      "link": "https://www.blockmedia.co.kr/archives/1173276?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796219929000
+    },
+    {
+      "title": "미 법원, 칼시에 “21세 미만 스포츠 베팅 중단” 명령",
+      "link": "https://www.blockmedia.co.kr/archives/1173270?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796219130000
+    },
+    {
+      "title": "비트코인, AI발 금리 상승에 고전⋯연준 긴축도 부담",
+      "link": "https://www.blockmedia.co.kr/archives/1173262?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796218135000
+    },
     {
       "title": "트럼프 일가 USD1 디페깅⋯미 OCC, 월드리버티 들여다본다",
       "link": "https://www.blockmedia.co.kr/archives/1173260?utm_source=general&utm_medium=rss",
@@ -43,40 +67,16 @@
       "ts": 1796211058000
     },
     {
-      "title": "비트코인, 큰 상승장 앞두고 ‘숨 고르기’?…전문가 “지금은 팔지 말고 인내할 때”",
-      "link": "https://www.blockmedia.co.kr/archives/1173107?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796207445000
-    },
-    {
-      "title": "“잠들지 않는 월가” NYSE 아카, 6일부터 23시간 거래…다음 목표는 ‘주말 거래’",
-      "link": "https://www.blockmedia.co.kr/archives/1173186?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796205611000
-    },
-    {
       "title": "Hut 8 kicks out Trump-linked miner ABTC to focus on AI",
       "link": "https://coingeek.com/hut-8-kicks-out-trump-linked-miner-abtc-to-focus-on-ai/",
       "source": "Coingeek",
       "ts": 1796205600000
     },
     {
-      "title": "[퇴근길시황] 코스피 5300선 탈환⋯비트코인 6만달러 턱걸이·ETF 3억달러 이탈",
-      "link": "https://www.blockmedia.co.kr/archives/1173198?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796202351000
-    },
-    {
       "title": "Trump crypto projects finding little love on Capitol Hill",
       "link": "https://coingeek.com/trump-crypto-projects-finding-little-love-on-capitol-hill/",
       "source": "Coingeek",
       "ts": 1796198400000
-    },
-    {
-      "title": "XRP, 급락세 딛고 반등하자 차익실현 ‘봇물’…1달러 회복 제동 걸리나",
-      "link": "https://www.blockmedia.co.kr/archives/1173165?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796197239000
     },
     {
       "title": "Russia, Japan and Spain move to control ‘crypto’ access",
