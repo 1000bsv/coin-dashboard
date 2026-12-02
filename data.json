@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T02:12:43.317Z",
+  "updated": "2026-12-02T04:29:14.088Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,11 +7,41 @@
     "prev": 12
   },
   "nasdaq": {
-    "price": 27465,
-    "chg": 5.23
+    "price": 27343,
+    "chg": 4.76
   },
   "altseason": 59,
   "news": [
+    {
+      "title": "보먼 연준 부의장 “1월18일까지 지니어스법 최종 규칙 마련 어려워”",
+      "link": "https://www.blockmedia.co.kr/archives/1173082?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796183402000
+    },
+    {
+      "title": "러트닉 미 상무장관, 엔비디아 청문회 출석 번복…공화당도 강제 소환 예고",
+      "link": "https://www.blockmedia.co.kr/archives/1173065?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796179538000
+    },
+    {
+      "title": "국힘 박성훈 “디지털자산법 79% 하위법령 위임…당국 재량 과도”",
+      "link": "https://www.blockmedia.co.kr/archives/1173058?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796179094000
+    },
+    {
+      "title": "미 OCC 청장, USD1 디페깅 사태 들여다본다…”발행사 들여다볼 것”",
+      "link": "https://www.blockmedia.co.kr/archives/1173037?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796178003000
+    },
+    {
+      "title": "내일 모든 에어드랍이 종료된다면, 어디에서 거래할 것인가? – 071 Labs",
+      "link": "https://www.blockmedia.co.kr/archives/1173023?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796177735000
+    },
     {
       "title": "33% 폭등한 트럼프 코인 WLFI…‘청산 폭탄’ 피했지만 위기는 여전",
       "link": "https://www.blockmedia.co.kr/archives/1173044?utm_source=general&utm_medium=rss",
@@ -29,36 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1173003?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796170809000
-    },
-    {
-      "title": "[개장시황] 코스피, 美 AI주·수출 호조에 2%대 상승 출발…5400선 돌파",
-      "link": "https://www.blockmedia.co.kr/archives/1173000?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796170679000
-    },
-    {
-      "title": "[속보] ‘투자의 귀재’ 워런 버핏 별세…향년 96세",
-      "link": "https://www.blockmedia.co.kr/archives/1172992?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796167809000
-    },
-    {
-      "title": "[코인시황] 비트코인, 6만1000달러 돌파했지만…유가·국채금리 급등에 뒷걸음",
-      "link": "https://www.blockmedia.co.kr/archives/1172986?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796167683000
-    },
-    {
-      "title": "렉트캐피털 “비트코인 6만1400달러 돌파 실패…약세 패턴 반복”",
-      "link": "https://www.blockmedia.co.kr/archives/1172954?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796166091000
-    },
-    {
-      "title": "美 구인 건수 30개월 만에 최대치 찍었지만 채용은 감소… 금리·코인 시장 ‘촉각’",
-      "link": "https://www.blockmedia.co.kr/archives/1172938?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796164755000
     },
     {
       "title": "Tether’s ‘significant’ Russian investor; watchdog seeks Bo Hines",
