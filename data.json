@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T15:40:50.637Z",
+  "updated": "2026-12-02T17:35:46.188Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 12
   },
   "nasdaq": {
-    "price": 27310.25,
-    "chg": 4.64
+    "price": 27439,
+    "chg": 5.13
   },
   "altseason": 57,
   "news": [
+    {
+      "title": "엔비디아 사태 미 행정부로 번지나⋯러트닉 청문회 일정 재조정",
+      "link": "https://www.blockmedia.co.kr/archives/1173346?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796228776000
+    },
+    {
+      "title": "비트코인 6만달러 하회⋯ “하락 시 4만9000달러까지 밀릴 수도”(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1173331?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796226958000
+    },
     {
       "title": "젠슨 황, AI 칩 중국 유입 인정⋯미 의회 “국가안보 신뢰 타격”",
       "link": "https://www.blockmedia.co.kr/archives/1173307?utm_source=general&utm_medium=rss",
@@ -37,7 +49,7 @@
       "ts": 1796218135000
     },
     {
-      "title": "트럼프 일가 USD1 디페깅⋯미 OCC, 월드리버티 들여다본다",
+      "title": "트럼프 일가 USD1 디페깅⋯미 OCC, 월드리버티 들여다본다(종합)",
       "link": "https://www.blockmedia.co.kr/archives/1173260?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796217196000
@@ -49,22 +61,10 @@
       "ts": 1796215936000
     },
     {
-      "title": "비트파이넥스 “비트코인, 4만7000달러대까지 밀릴 수도” 추가 하락 경고",
-      "link": "https://www.blockmedia.co.kr/archives/1173048?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796214650000
-    },
-    {
       "title": "Is your data safe? AI is raising the stakes for Philippine cybersecurity",
       "link": "https://coingeek.com/is-your-data-safe-ai-is-raising-the-stakes-for-philippine-cybersecurity-video/",
       "source": "Coingeek",
       "ts": 1796212800000
-    },
-    {
-      "title": "‘찐반등’ 신호 떴다?…월가 레버리지 헤지펀드, 비트코인 숏 포지션 88% 정리",
-      "link": "https://www.blockmedia.co.kr/archives/1173143?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796211058000
     },
     {
       "title": "Hut 8 kicks out Trump-linked miner ABTC to focus on AI",
