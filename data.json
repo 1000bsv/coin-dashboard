@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T13:49:28.008Z",
+  "updated": "2026-12-03T16:18:01.228Z",
   "fng": {
     "value": 13,
     "label": "Extreme Fear",
@@ -7,28 +7,58 @@
     "prev": 12
   },
   "nasdaq": {
-    "price": 27197.75,
-    "chg": 0.36
+    "price": 27724.75,
+    "chg": 2.3
   },
-  "altseason": 61,
+  "altseason": 67,
   "news": [
     {
-      "title": "비트코인 15% 하락할 때 금 2.83% 상승⋯안전자산 부각",
-      "link": "https://www.blockmedia.co.kr/archives/1173973?utm_source=general&utm_medium=rss",
+      "title": "[속보] 젠슨 황 “엘리스 황은 2024년말에 만나서 2026년초에 관계를 끝냈다”",
+      "link": "https://www.blockmedia.co.kr/archives/1174094?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796305154000
+      "ts": 1796314599000
     },
     {
-      "title": "NSA·빅테크 “AI 암호위협” 경고에 비트코인 15% 하락",
-      "link": "https://www.blockmedia.co.kr/archives/1173960?utm_source=general&utm_medium=rss",
+      "title": "[속보] 젠슨 황 “메가스피드가 제품을 우회 공급하고 있다는 사실을 지난해 알게 돼”",
+      "link": "https://www.blockmedia.co.kr/archives/1174082?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796303525000
+      "ts": 1796313548000
     },
     {
-      "title": "리플, XRP 대출 서비스 출시 직전 ‘급제동’⋯보안 문제에 찬성표 30개→12개",
-      "link": "https://www.blockmedia.co.kr/archives/1173713?utm_source=general&utm_medium=rss",
+      "title": "[속보] 젠슨 황 “트럼프 대통령이 자신의 개인적 이익에 대한 문제는 언급한 적 없어”",
+      "link": "https://www.blockmedia.co.kr/archives/1174080?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796301032000
+      "ts": 1796313164000
+    },
+    {
+      "title": "[속보] 젠슨 황 “시스템 제조업체 직원들이 엔비디아 칩이 탑재된 컴퓨터를 중국으로 빼돌리려한 것을 알고 있다”",
+      "link": "https://www.blockmedia.co.kr/archives/1174078?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796312572000
+    },
+    {
+      "title": "[속보] 젠슨 황 “메가스피드의 계열사들은 자세하게 잘 모르지만 현재 연구중에 있다”",
+      "link": "https://www.blockmedia.co.kr/archives/1174066?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796312332000
+    },
+    {
+      "title": "[속보] 젠슨 황 “메가스피드가 중국으로 칩을 보낸 것으로 생각하지 않는다”",
+      "link": "https://www.blockmedia.co.kr/archives/1174063?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796311816000
+    },
+    {
+      "title": "[속보] 젠슨 황 “반도체 칩이 중국으로 밀수되는 것은 복잡한 공급망 때문”",
+      "link": "https://www.blockmedia.co.kr/archives/1174060?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796311612000
+    },
+    {
+      "title": "[속보] 젠슨 황 “엘리스 황에게 민감하거나 기밀에 해당하는 제공한 적이 단 한번도 없었다”",
+      "link": "https://www.blockmedia.co.kr/archives/1174058?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796311453000
     },
     {
       "title": "Russian stock exchange crypto trading debut a dudnik",
@@ -37,40 +67,10 @@
       "ts": 1796299200000
     },
     {
-      "title": "고래는 사는데 기관은 판다⋯크립토퀀트 “비트코인 5만달러까지 밀릴 수도”",
-      "link": "https://www.blockmedia.co.kr/archives/1173521?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796297453000
-    },
-    {
-      "title": "톰 리 “공포에 시장 떠나면 더 큰 상승 놓친다”⋯내년 S&P500 8900 전망",
-      "link": "https://www.blockmedia.co.kr/archives/1173554?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796293841000
-    },
-    {
-      "title": "네이버·두나무 합병 ‘안갯속’…두나무 창업자 사의에 네이버 내부도 이견",
-      "link": "https://www.blockmedia.co.kr/archives/1173820?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796293115000
-    },
-    {
       "title": "SEC urged to tweak tokenization exemption to boost adoption",
       "link": "https://coingeek.com/sec-urged-to-tweak-tokenization-exemption-to-boost-adoption/",
       "source": "Coingeek",
       "ts": 1796292000000
-    },
-    {
-      "title": "[JJ 칼럼] 2년전 그날 여의도, 오늘 여의도",
-      "link": "https://www.blockmedia.co.kr/archives/1173764?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796289086000
-    },
-    {
-      "title": "[퇴근길시황] 코스피 5500선 탈환·‘두나무 합병 제동’ 네이버 소폭 상승⋯비트코인 7% 하락",
-      "link": "https://www.blockmedia.co.kr/archives/1173833?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796288440000
     },
     {
       "title": "The Internet of Agents needs addresses, record of what it did",
