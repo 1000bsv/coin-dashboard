@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T06:36:53.990Z",
+  "updated": "2026-12-03T09:21:05.808Z",
   "fng": {
     "value": 13,
     "label": "Extreme Fear",
@@ -7,64 +7,70 @@
     "prev": 12
   },
   "nasdaq": {
-    "price": 27516.5,
-    "chg": 1.54
+    "price": 27440.25,
+    "chg": 1.25
   },
   "altseason": 59,
   "news": [
     {
-      "title": "왜 유독 보험업은 토큰화 시장과 거리가 멀까?",
-      "link": "https://www.blockmedia.co.kr/archives/1173667?utm_source=general&utm_medium=rss",
+      "title": "[JJ 칼럼] 2년전 그날 여의도, 오늘 여의도",
+      "link": "https://www.blockmedia.co.kr/archives/1173764?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796279710000
+      "ts": 1796289086000
     },
     {
-      "title": "與 내부서도 “규제 치중” 반발…디지털자산법 연내 처리 ‘빨간불’",
-      "link": "https://www.blockmedia.co.kr/archives/1173726?utm_source=general&utm_medium=rss",
+      "title": "[퇴근길시황] 코스피 5500선 탈환·‘두나무 합병 제동’ 네이버 소폭 상승⋯비트코인 7% 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1173833?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796279213000
+      "ts": 1796288440000
     },
     {
-      "title": "中 국유기업 상환 차질에 ‘채권 투매’…ETF 자금 이탈 사상 최대",
-      "link": "https://www.blockmedia.co.kr/archives/1173648?utm_source=general&utm_medium=rss",
+      "title": "플레어: XRP에 숨을 불어넣다.",
+      "link": "https://www.blockmedia.co.kr/archives/1173674?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796278617000
+      "ts": 1796287548000
     },
     {
-      "title": "에이프코인, 약 130억원 규모 해킹 피해…에이프체인 가동 중단",
-      "link": "https://www.blockmedia.co.kr/archives/1173664?utm_source=general&utm_medium=rss",
+      "title": "AI 서 빠진 돈, 바이오로 몰린다…헬스케어, 기술주 수익률 35%p 추월",
+      "link": "https://www.blockmedia.co.kr/archives/1173660?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796278537000
+      "ts": 1796287195000
     },
     {
-      "title": "연 14% 수익 기대했는데⋯게임스퀘어, 이더리움 보유량 97% 팔았다",
-      "link": "https://www.blockmedia.co.kr/archives/1173691?utm_source=general&utm_medium=rss",
+      "title": "디지털자산 시장, 비트코인 급락에도 올해 178억달러 유치⋯예측시장 선두",
+      "link": "https://www.blockmedia.co.kr/archives/1173805?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796277631000
+      "ts": 1796286643000
+    },
+    {
+      "title": "김형년 두나무 부회장 전격 사의… “직함 내려놓고 불합리한 규제와 싸울 것”",
+      "link": "https://www.blockmedia.co.kr/archives/1173787?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796284948000
+    },
+    {
+      "title": "The Internet of Agents needs addresses, record of what it did",
+      "link": "https://coingeek.com/the-internet-of-agents-needs-addresses-record-of-what-it-did/",
+      "source": "Coingeek",
+      "ts": 1796284800000
+    },
+    {
+      "title": "비트코인, 5만6000달러마저 붕괴⋯ ‘5만달러 하락 경고’ 현실화하나",
+      "link": "https://www.blockmedia.co.kr/archives/1173783?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796284162000
+    },
+    {
+      "title": "월가 ETF가 블록체인으로⋯토큰화 시장 올해만 585% ‘폭풍 성장’",
+      "link": "https://www.blockmedia.co.kr/archives/1173770?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796283930000
     },
     {
       "title": "Asian central banks open door to tokenization but keep the keys",
       "link": "https://coingeek.com/asian-central-banks-open-door-to-tokenization-but-keep-the-keys/",
       "source": "Coingeek",
       "ts": 1796277600000
-    },
-    {
-      "title": "디지털자산법 공청회 ‘거래소 지분 제한’ 위헌 격론…원화 스테이블코인 논의는 뒷전(종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1173688?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796277205000
-    },
-    {
-      "title": "비트코인 5만7000달러로 급락…30분 만에 1억달러 롱 청산",
-      "link": "https://www.blockmedia.co.kr/archives/1173714?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796276953000
-    },
-    {
-      "title": "비트코인 ETF 10거래일 순유출 흐름 끊어…1억9020만달러 유입",
-      "link": "https://www.blockmedia.co.kr/archives/1173686?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796276722000
     },
     {
       "title": "Is your data safe? AI is raising the stakes for Philippine cybersecurity",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/trump-crypto-ventures-on-the-ropes-as-tokens-tank/",
       "source": "Coingeek",
       "ts": 1796119200000
-    },
-    {
-      "title": "BSV gives AI agents a rulebook for building apps",
-      "link": "https://coingeek.com/bsv-gives-ai-agents-a-rulebook-for-building-apps/",
-      "source": "Coingeek",
-      "ts": 1796112000000
     }
   ]
 }
