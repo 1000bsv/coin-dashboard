@@ -1,17 +1,41 @@
 {
-  "updated": "2026-12-02T23:31:33.721Z",
+  "updated": "2026-12-03T01:36:04.003Z",
   "fng": {
-    "value": 12,
+    "value": 13,
     "label": "Extreme Fear",
-    "ts": 1796169600000,
+    "ts": 1796256000000,
     "prev": 12
   },
   "nasdaq": {
-    "price": 27272,
-    "chg": 4.49
+    "price": 27386.5,
+    "chg": 4.93
   },
   "altseason": 59,
   "news": [
+    {
+      "title": "블랙록 우선주 ETF, 스트라이브 우선주 1억달러 보유…비트코인 간접 투자 확대",
+      "link": "https://www.blockmedia.co.kr/archives/1173522?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796261595000
+    },
+    {
+      "title": "디지털자산법, 시행령과 가이드라인에 달렸다–비트플래닛",
+      "link": "https://www.blockmedia.co.kr/archives/1173529?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796261141000
+    },
+    {
+      "title": "[개장시황] 코스피, 외인 매수에 강보합 출발…코스닥 1%대 상승",
+      "link": "https://www.blockmedia.co.kr/archives/1173503?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796256295000
+    },
+    {
+      "title": "비트코인 장기 보유 비중 30% 회복… “지금은 다음 상승장 준비하는 구간”",
+      "link": "https://www.blockmedia.co.kr/archives/1173452?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796255759000
+    },
     {
       "title": "[코인시황] 비트코인, 엔비디아 악재에 6만달러 하회…美 고용지표 앞두고 경계감 확대",
       "link": "https://www.blockmedia.co.kr/archives/1173484?utm_source=general&utm_medium=rss",
@@ -35,30 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1173445?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796251044000
-    },
-    {
-      "title": "[AI 거품의 경고음②] 현금 말라가는 빅테크, 내년 AI 투자 1조달러…월가의 부채 경고",
-      "link": "https://www.blockmedia.co.kr/archives/1173436?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796249035000
-    },
-    {
-      "title": "[AI 거품의 경고음①] 엔비디아 신용등급은 AA, 시장은 BB급…AI 거품의 ‘탄광 속 카나리아’",
-      "link": "https://www.blockmedia.co.kr/archives/1173419?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796249024000
-    },
-    {
-      "title": "[뉴욕 금·채권·달러] 금리 인상 경계에 달러·국채금리 상승…금값도 1.45% 올라",
-      "link": "https://www.blockmedia.co.kr/archives/1173449?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796248086000
-    },
-    {
-      "title": "[뉴욕증시 마감] 엔비디아 칩 중국 유입 인정 파장⋯3% 급락에 기술주 약세",
-      "link": "https://www.blockmedia.co.kr/archives/1173431?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796246055000
     },
     {
       "title": "Is your data safe? AI is raising the stakes for Philippine cybersecurity",
