@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T20:30:54.569Z",
+  "updated": "2026-12-03T22:19:30.924Z",
   "fng": {
     "value": 13,
     "label": "Extreme Fear",
@@ -7,58 +7,58 @@
     "prev": 12
   },
   "nasdaq": {
-    "price": 27656.5,
+    "price": 27655.75,
     "chg": 2.05
   },
   "altseason": 71,
   "news": [
     {
-      "title": "보안 위협부터 정치 리스크까지⋯비트코인 흔드는 6대 악재",
-      "link": "https://www.blockmedia.co.kr/archives/1174219?utm_source=general&utm_medium=rss",
+      "title": "비트코인 720만개 ‘양자컴퓨터 위협’ 노출…전체 유통량의 3분의 1(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1174267?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796328847000
+      "ts": 1796335222000
     },
     {
-      "title": "AI가 AI 평가시험 오류 잡았다⋯오답 처리된 정답 무더기 발견",
-      "link": "https://www.blockmedia.co.kr/archives/1174212?utm_source=general&utm_medium=rss",
+      "title": "[뉴욕 금·채권·달러] 금리 인상 전망에 달러·국채금리 상승…금값도 2%↑",
+      "link": "https://www.blockmedia.co.kr/archives/1174271?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796328342000
+      "ts": 1796334719000
     },
     {
-      "title": "머스크의 테슬라·스페이스X, 성탄절 전 합병 추진",
-      "link": "https://www.blockmedia.co.kr/archives/1174206?utm_source=general&utm_medium=rss",
+      "title": "JP모건, 비트코인·금 반등 가능성 주목…“매도 압력 완화”",
+      "link": "https://www.blockmedia.co.kr/archives/1174254?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796327143000
+      "ts": 1796334214000
     },
     {
-      "title": "“젠슨 황은 시작일 뿐”⋯슈머 원내대표, 엔비디아 국가안보 조사 강행",
-      "link": "https://www.blockmedia.co.kr/archives/1174203?utm_source=general&utm_medium=rss",
+      "title": "비트코인 3만5000개 빠져나간 바빌론…신규 대출 담보 한도는 20BTC?",
+      "link": "https://www.blockmedia.co.kr/archives/1174248?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796326585000
+      "ts": 1796332914000
     },
     {
-      "title": "스트래티지 비트코인 손실 200억달러 육박",
-      "link": "https://www.blockmedia.co.kr/archives/1174195?utm_source=general&utm_medium=rss",
+      "title": "[뉴욕증시 마감] 앤트로픽 8.3%↑ 증시 혼조⋯나스닥 상승",
+      "link": "https://www.blockmedia.co.kr/archives/1174249?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796325837000
+      "ts": 1796332347000
     },
     {
-      "title": "윈터뮤트·알파카, 미 토큰화 주식 24시간 발행·상환 개시-더블록",
-      "link": "https://www.blockmedia.co.kr/archives/1174028?utm_source=general&utm_medium=rss",
+      "title": "[뉴욕 코인시황/마감] AI·양자컴퓨터 공포에 비트코인 13.2%↓…투매 속 바닥론 고개",
+      "link": "https://www.blockmedia.co.kr/archives/1174238?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796324481000
+      "ts": 1796331338000
     },
     {
-      "title": "젠슨 황 미 상원 청문회 출석⋯”중국 반도체 밀수 가능성 인정”(종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1174190?utm_source=general&utm_medium=rss",
+      "title": "비트코인 급락에도 지캐시 15% 급등…‘양자내성 암호’ 개발 속도",
+      "link": "https://www.blockmedia.co.kr/archives/1174236?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796322897000
+      "ts": 1796330755000
     },
     {
-      "title": "[속보] 젠슨 황 “칩 밀수 관련해서 미 당국으로부터 조사받은 기억은 없다”",
-      "link": "https://www.blockmedia.co.kr/archives/1174186?utm_source=general&utm_medium=rss",
+      "title": "AI 보안 공포에 무너진 비트코인…6만달러 회복 조건은",
+      "link": "https://www.blockmedia.co.kr/archives/1174221?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796321112000
+      "ts": 1796329987000
     },
     {
       "title": "Russian stock exchange crypto trading debut a dudnik",
