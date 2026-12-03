@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T09:21:05.808Z",
+  "updated": "2026-12-03T11:49:38.278Z",
   "fng": {
     "value": 13,
     "label": "Extreme Fear",
@@ -7,11 +7,35 @@
     "prev": 12
   },
   "nasdaq": {
-    "price": 27440.25,
-    "chg": 1.25
+    "price": 27127.5,
+    "chg": 0.1
   },
-  "altseason": 59,
+  "altseason": 61,
   "news": [
+    {
+      "title": "고래는 사는데 기관은 판다⋯크립토퀀트 “비트코인 5만달러까지 밀릴 수도”",
+      "link": "https://www.blockmedia.co.kr/archives/1173521?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796297453000
+    },
+    {
+      "title": "톰 리 “공포에 시장 떠나면 더 큰 상승 놓친다”⋯내년 S&P500 8900 전망",
+      "link": "https://www.blockmedia.co.kr/archives/1173554?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796293841000
+    },
+    {
+      "title": "네이버·두나무 합병 ‘안갯속’…두나무 창업자 사의에 네이버 내부도 이견",
+      "link": "https://www.blockmedia.co.kr/archives/1173820?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796293115000
+    },
+    {
+      "title": "SEC urged to tweak tokenization exemption to boost adoption",
+      "link": "https://coingeek.com/sec-urged-to-tweak-tokenization-exemption-to-boost-adoption/",
+      "source": "Coingeek",
+      "ts": 1796292000000
+    },
     {
       "title": "[JJ 칼럼] 2년전 그날 여의도, 오늘 여의도",
       "link": "https://www.blockmedia.co.kr/archives/1173764?utm_source=general&utm_medium=rss",
@@ -43,28 +67,10 @@
       "ts": 1796286643000
     },
     {
-      "title": "김형년 두나무 부회장 전격 사의… “직함 내려놓고 불합리한 규제와 싸울 것”",
-      "link": "https://www.blockmedia.co.kr/archives/1173787?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796284948000
-    },
-    {
       "title": "The Internet of Agents needs addresses, record of what it did",
       "link": "https://coingeek.com/the-internet-of-agents-needs-addresses-record-of-what-it-did/",
       "source": "Coingeek",
       "ts": 1796284800000
-    },
-    {
-      "title": "비트코인, 5만6000달러마저 붕괴⋯ ‘5만달러 하락 경고’ 현실화하나",
-      "link": "https://www.blockmedia.co.kr/archives/1173783?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796284162000
-    },
-    {
-      "title": "월가 ETF가 블록체인으로⋯토큰화 시장 올해만 585% ‘폭풍 성장’",
-      "link": "https://www.blockmedia.co.kr/archives/1173770?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796283930000
     },
     {
       "title": "Asian central banks open door to tokenization but keep the keys",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/tether-significant-russian-investor-watchdog-seeks-bo-hines/",
       "source": "Coingeek",
       "ts": 1796126400000
-    },
-    {
-      "title": "Trump’s crypto ventures on the ropes as tokens tank",
-      "link": "https://coingeek.com/trump-crypto-ventures-on-the-ropes-as-tokens-tank/",
-      "source": "Coingeek",
-      "ts": 1796119200000
     }
   ]
 }
