@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:39:56.825Z",
+  "updated": "2026-12-04T12:47:29.751Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,29 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 27145,
-    "chg": 0.16
+    "price": 27226.25,
+    "chg": 0.46
   },
   "altseason": 63,
   "news": [
+    {
+      "title": "메타플래닛, 연내 비트코인 10만개 목표 철회…’보유량 15% 매각’ 길 열었다",
+      "link": "https://www.blockmedia.co.kr/archives/1174452?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796387517000
+    },
+    {
+      "title": "[뉴욕 개장전] 비트코인 50K 흔들⋯PQC 논란 · 오픈AI 매출 부진 여파",
+      "link": "https://www.blockmedia.co.kr/archives/1174665?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796386871000
+    },
+    {
+      "title": "Trump’s $450 million crypto bailout from Coinbase, Blockchain.com",
+      "link": "https://coingeek.com/trump-450-million-crypto-bailout-from-coinbase-blockchain-com/",
+      "source": "Coingeek",
+      "ts": 1796385600000
+    },
     {
       "title": "리플 CEO “2028년은 너무 늦다”…XRPL 양자내성암호 전환 앞당긴다",
       "link": "https://www.blockmedia.co.kr/archives/1174527?utm_source=general&utm_medium=rss",
@@ -61,18 +79,6 @@
       "ts": 1796367621000
     },
     {
-      "title": "[마감시황] 코스피, 오픈AI 매출 둔화 우려에 5% 급락…5200선으로 후퇴",
-      "link": "https://www.blockmedia.co.kr/archives/1174528?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796366420000
-    },
-    {
-      "title": "‘시행령 만능주의’에 갇힌 디지털자산법…규제 해소커녕 새 족쇄 될까",
-      "link": "https://www.blockmedia.co.kr/archives/1174476?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796364825000
-    },
-    {
       "title": "South Korea’s education in peril amid AI exam cheating uproar",
       "link": "https://coingeek.com/south-korea-education-in-peril-amid-ai-exam-cheating-uproar/",
       "source": "Coingeek",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/asian-central-banks-open-door-to-tokenization-but-keep-the-keys/",
       "source": "Coingeek",
       "ts": 1796277600000
-    },
-    {
-      "title": "Is your data safe? AI is raising the stakes for Philippine cybersecurity",
-      "link": "https://coingeek.com/is-your-data-safe-ai-is-raising-the-stakes-for-philippine-cybersecurity-video/",
-      "source": "Coingeek",
-      "ts": 1796212800000
     }
   ]
 }
