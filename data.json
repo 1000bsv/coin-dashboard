@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T22:16:45.344Z",
+  "updated": "2026-12-04T23:21:10.287Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -10,8 +10,20 @@
     "price": 26925,
     "chg": -0.65
   },
-  "altseason": 67,
+  "altseason": 47,
   "news": [
+    {
+      "title": "디지털자산 강제청산 13억달러…롱 포지션 집중 타격",
+      "link": "https://www.blockmedia.co.kr/archives/1174880?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796426209000
+    },
+    {
+      "title": "[속보]비트코인 4만6000달러도 붕괴–투매 지속",
+      "link": "https://www.blockmedia.co.kr/archives/1174884?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796425442000
+    },
     {
       "title": "[뉴욕 금·채권·달러] 미 고용 쇼크에 국채금리·달러 하락…금 3786달러 급반등",
       "link": "https://www.blockmedia.co.kr/archives/1174877?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1174820?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796412254000
-    },
-    {
-      "title": "번스타인, 스페이스X 목표가 268달러 제시… “우주 데이터센터가 성장 동력”",
-      "link": "https://www.blockmedia.co.kr/archives/1174821?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796411836000
-    },
-    {
-      "title": "CFTC ‘게임’ 정의 명확화… “베팅·도박 아닌 스포츠 경기 자체”",
-      "link": "https://www.blockmedia.co.kr/archives/1174784?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796411738000
     },
     {
       "title": "Trump’s $450 million crypto loan from Coinbase, Blockchain.com",
