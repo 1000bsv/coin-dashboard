@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:22:40.575Z",
+  "updated": "2026-12-04T19:37:51.386Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,62 +7,62 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 26914.5,
-    "chg": -0.69
+    "price": 27016.5,
+    "chg": -0.31
   },
-  "altseason": 61,
+  "altseason": 65,
   "news": [
     {
-      "title": "엔비디아 8% 하락에 나스닥 2%↓…비트코인 4.9만달러대",
-      "link": "https://www.blockmedia.co.kr/archives/1174806?utm_source=general&utm_medium=rss",
+      "title": "OECD, 올해 세계 성장률 3.2%로 상향⋯ “AI가 성장 동력이자 최대 위험”",
+      "link": "https://www.blockmedia.co.kr/archives/1174820?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796408031000
+      "ts": 1796412254000
     },
     {
-      "title": "[속보] 비트코인 5만달러대 하락",
-      "link": "https://www.blockmedia.co.kr/archives/1174770?utm_source=general&utm_medium=rss",
+      "title": "번스타인, 스페이스X 목표가 268달러 제시… “우주 데이터센터가 성장 동력”",
+      "link": "https://www.blockmedia.co.kr/archives/1174821?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796403638000
+      "ts": 1796411836000
     },
     {
-      "title": "지캐시, ‘양자 공포’ 뚫고 900달러 회복⋯1000달러 가나",
-      "link": "https://www.blockmedia.co.kr/archives/1174761?utm_source=general&utm_medium=rss",
+      "title": "CFTC ‘게임’ 정의 명확화… “베팅·도박 아닌 스포츠 경기 자체”",
+      "link": "https://www.blockmedia.co.kr/archives/1174784?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796401472000
+      "ts": 1796411738000
     },
     {
-      "title": "엔비디아, SEC 분기 보고서 제출 지연 소식에 주가 9% 하락",
-      "link": "https://www.blockmedia.co.kr/archives/1174742?utm_source=general&utm_medium=rss",
+      "title": "호스킨슨 “사토시 나카모토의 110만BTC, 결국 양자컴퓨터에 탈취될 것”",
+      "link": "https://www.blockmedia.co.kr/archives/1174782?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796399734000
+      "ts": 1796411571000
     },
     {
-      "title": "미 고용 둔화에 국채금리 하락⋯비트코인 5.2만달러 회복(종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1174708?utm_source=general&utm_medium=rss",
+      "title": "SC, 양자 위협에 비트코인 목표가 반토막…2030년 25만달러 조정",
+      "link": "https://www.blockmedia.co.kr/archives/1174764?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796393767000
+      "ts": 1796411452000
     },
     {
-      "title": "미국 11월 비농업 고용 6000명 감소⋯예상치 대폭 하회(상보)",
-      "link": "https://www.blockmedia.co.kr/archives/1174700?utm_source=general&utm_medium=rss",
+      "title": "하이퍼리퀴드, 양자내성 전자서명 전환 추진…내년 1분기 제안서 공개",
+      "link": "https://www.blockmedia.co.kr/archives/1174748?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796392209000
+      "ts": 1796411263000
     },
     {
-      "title": "[속보] 미국 11월 실업률 4.0%…예상치 하회",
-      "link": "https://www.blockmedia.co.kr/archives/1174683?utm_source=general&utm_medium=rss",
+      "title": "아크인베스트, ‘13% 급등’ 클라우드플레어 2170만달러 매도해 차익 실현",
+      "link": "https://www.blockmedia.co.kr/archives/1174732?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796391226000
+      "ts": 1796411139000
     },
     {
-      "title": "비트코인, 양자 위협·강달러·AI 하락 ‘삼중고’",
-      "link": "https://www.blockmedia.co.kr/archives/1174681?utm_source=general&utm_medium=rss",
+      "title": "NSA, 오픈AI·앤트로픽에 “암호학 연구 중단” 요청…미공개 연구 파장",
+      "link": "https://www.blockmedia.co.kr/archives/1174717?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796389833000
+      "ts": 1796410981000
     },
     {
-      "title": "Trump’s $450 million crypto bailout from Coinbase, Blockchain.com",
-      "link": "https://coingeek.com/trump-450-million-crypto-bailout-from-coinbase-blockchain-com/",
+      "title": "Trump’s $450 million crypto loan from Coinbase, Blockchain.com",
+      "link": "https://coingeek.com/trump-450-million-crypto-loan-from-coinbase-blockchain-com/",
       "source": "Coingeek",
       "ts": 1796385600000
     },
