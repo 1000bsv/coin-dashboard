@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T08:25:59.763Z",
+  "updated": "2026-12-04T09:42:44.424Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 27022.5,
-    "chg": -0.29
+    "price": 27061,
+    "chg": -0.15
   },
-  "altseason": 65,
+  "altseason": 61,
   "news": [
+    {
+      "title": "[퇴근길시황] ‘오픈AI 쇼크’ 코스피 5% 급락⋯비트코인 5만달러 위태·ETF 8.7억달러 이탈",
+      "link": "https://www.blockmedia.co.kr/archives/1174616?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796374831000
+    },
     {
       "title": "비트코인 급락에 투심 얼어붙었다…공포·탐욕 지수 ‘6’ 2월 이후 최저",
       "link": "https://www.blockmedia.co.kr/archives/1174553?utm_source=general&utm_medium=rss",
@@ -65,12 +71,6 @@
       "link": "https://coingeek.com/south-korea-education-in-peril-amid-ai-exam-cheating-uproar/",
       "source": "Coingeek",
       "ts": 1796364000000
-    },
-    {
-      "title": "[PQC 논란③] 양자공격에 은행은 계좌를 동결할 수 있다…비트코인은 어떻게 살아남을까",
-      "link": "https://www.blockmedia.co.kr/archives/1174440?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796361785000
     },
     {
       "title": "Russian stock exchange crypto trading debut a dudnik",
