@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:20:28.616Z",
+  "updated": "2026-12-04T22:16:45.344Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 26867,
-    "chg": -0.86
+    "price": 26925,
+    "chg": -0.65
   },
   "altseason": 67,
   "news": [
+    {
+      "title": "[뉴욕 금·채권·달러] 미 고용 쇼크에 국채금리·달러 하락…금 3786달러 급반등",
+      "link": "https://www.blockmedia.co.kr/archives/1174877?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796421195000
+    },
     {
       "title": "[뉴욕증시 마감] ‘고용 마이너스’에도 금리 인상론…증시 일제히 하락",
       "link": "https://www.blockmedia.co.kr/archives/1174867?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1174784?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796411738000
-    },
-    {
-      "title": "호스킨슨 “사토시 나카모토의 110만BTC, 결국 양자컴퓨터에 탈취될 것”",
-      "link": "https://www.blockmedia.co.kr/archives/1174782?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796411571000
     },
     {
       "title": "Trump’s $450 million crypto loan from Coinbase, Blockchain.com",
