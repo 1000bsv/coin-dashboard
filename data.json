@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:02:42.405Z",
+  "updated": "2026-12-04T15:16:11.921Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 27259.25,
-    "chg": 0.59
+    "price": 26959.5,
+    "chg": -0.52
   },
-  "altseason": 59,
+  "altseason": 57,
   "news": [
+    {
+      "title": "미 고용 둔화에 국채금리 하락⋯비트코인 5.2만달러 회복(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1174708?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796393767000
+    },
     {
       "title": "미국 11월 비농업 고용 6000명 감소⋯예상치 대폭 하회(상보)",
       "link": "https://www.blockmedia.co.kr/archives/1174700?utm_source=general&utm_medium=rss",
@@ -65,12 +71,6 @@
       "link": "https://coingeek.com/blockchain-id-shariah-bitcoin-etf-and-a-reserve-that-wasnt/",
       "source": "Coingeek",
       "ts": 1796378400000
-    },
-    {
-      "title": "[퇴근길시황] ‘오픈AI 쇼크’ 코스피 5% 급락⋯비트코인 5만달러 위태·ETF 8.7억달러 이탈",
-      "link": "https://www.blockmedia.co.kr/archives/1174616?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796374831000
     },
     {
       "title": "If transactions become cheap, logging becomes an economic activity",
