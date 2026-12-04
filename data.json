@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:28:50.430Z",
+  "updated": "2026-12-04T21:20:28.616Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 26932.25,
-    "chg": -0.62
+    "price": 26867,
+    "chg": -0.86
   },
   "altseason": 67,
   "news": [
+    {
+      "title": "[뉴욕증시 마감] ‘고용 마이너스’에도 금리 인상론…증시 일제히 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1174867?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796418661000
+    },
+    {
+      "title": "[뉴욕 코인시황/마감] 비트코인 4.8만달러대…양자컴퓨터 공포·ETF 자금 이탈",
+      "link": "https://www.blockmedia.co.kr/archives/1174856?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796418132000
+    },
     {
       "title": "사토시 110만BTC 동결 논쟁 재점화⋯테더·스트라이브 반대(종합)",
       "link": "https://www.blockmedia.co.kr/archives/1174840?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1174782?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796411571000
-    },
-    {
-      "title": "SC, 양자 위협에 비트코인 목표가 반토막…2030년 25만달러 조정",
-      "link": "https://www.blockmedia.co.kr/archives/1174764?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796411452000
-    },
-    {
-      "title": "하이퍼리퀴드, 양자내성 전자서명 전환 추진…내년 1분기 제안서 공개",
-      "link": "https://www.blockmedia.co.kr/archives/1174748?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796411263000
     },
     {
       "title": "Trump’s $450 million crypto loan from Coinbase, Blockchain.com",
