@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T00:09:30.563Z",
+  "updated": "2026-12-04T02:22:59.961Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,35 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 27623,
-    "chg": 1.93
+    "price": 27562.75,
+    "chg": 1.71
   },
   "altseason": 61,
   "news": [
+    {
+      "title": "‘루나 폭락 적중’ GCR, 2년 만에 등장… “비트코인 5만달러는 매력적”",
+      "link": "https://www.blockmedia.co.kr/archives/1174373?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796350294000
+    },
+    {
+      "title": "17년 잠든 3700 비트코인 이동… 사토시 시대 채굴 물량 움직였다",
+      "link": "https://www.blockmedia.co.kr/archives/1174362?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796346702000
+    },
+    {
+      "title": "[PQC 논란①] 美 NSA의 긴급 경고…AI는 왜 기존 암호체계의 위협이 됐나",
+      "link": "https://www.blockmedia.co.kr/archives/1174316?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796346055000
+    },
+    {
+      "title": "[개장시황] 코스피, 외인 매수에 1%대 상승 출발…5600선 돌파",
+      "link": "https://www.blockmedia.co.kr/archives/1174329?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796343239000
+    },
     {
       "title": "트럼프, 젠슨 황 지지 철회 가능성 시사",
       "link": "https://www.blockmedia.co.kr/archives/1174328?utm_source=general&utm_medium=rss",
@@ -35,30 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1174267?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796335222000
-    },
-    {
-      "title": "[뉴욕 금·채권·달러] 금리 인상 전망에 달러·국채금리 상승…금값도 2%↑",
-      "link": "https://www.blockmedia.co.kr/archives/1174271?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796334719000
-    },
-    {
-      "title": "JP모건, 비트코인·금 반등 가능성 주목…“매도 압력 완화”",
-      "link": "https://www.blockmedia.co.kr/archives/1174254?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796334214000
-    },
-    {
-      "title": "비트코인 3만5000개 빠져나간 바빌론…신규 대출 담보 한도는 20BTC?",
-      "link": "https://www.blockmedia.co.kr/archives/1174248?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796332914000
-    },
-    {
-      "title": "[뉴욕증시 마감] 앤트로픽 8.3%↑ 증시 혼조⋯나스닥 상승",
-      "link": "https://www.blockmedia.co.kr/archives/1174249?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796332347000
     },
     {
       "title": "Russian stock exchange crypto trading debut a dudnik",
