@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T12:47:29.751Z",
+  "updated": "2026-12-04T14:02:42.405Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,29 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 27226.25,
-    "chg": 0.46
+    "price": 27259.25,
+    "chg": 0.59
   },
-  "altseason": 63,
+  "altseason": 59,
   "news": [
+    {
+      "title": "미국 11월 비농업 고용 6000명 감소⋯예상치 대폭 하회(상보)",
+      "link": "https://www.blockmedia.co.kr/archives/1174700?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796392209000
+    },
+    {
+      "title": "[속보] 미국 11월 실업률 4.0%…예상치 하회",
+      "link": "https://www.blockmedia.co.kr/archives/1174683?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796391226000
+    },
+    {
+      "title": "비트코인, 양자 위협·강달러·AI 하락 ‘삼중고’",
+      "link": "https://www.blockmedia.co.kr/archives/1174681?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796389833000
+    },
     {
       "title": "메타플래닛, 연내 비트코인 10만개 목표 철회…’보유량 15% 매각’ 길 열었다",
       "link": "https://www.blockmedia.co.kr/archives/1174452?utm_source=general&utm_medium=rss",
@@ -55,28 +73,10 @@
       "ts": 1796374831000
     },
     {
-      "title": "비트코인 급락에 투심 얼어붙었다…공포·탐욕 지수 ‘6’ 2월 이후 최저",
-      "link": "https://www.blockmedia.co.kr/archives/1174553?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796372113000
-    },
-    {
       "title": "If transactions become cheap, logging becomes an economic activity",
       "link": "https://coingeek.com/if-transactions-become-cheap-logging-becomes-an-economic-activity/",
       "source": "Coingeek",
       "ts": 1796371200000
-    },
-    {
-      "title": "AI 암호체계 위협 속 비트코인 전문 운용사, 양자내성 금고 실증 성공",
-      "link": "https://www.blockmedia.co.kr/archives/1174496?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796368525000
-    },
-    {
-      "title": "’50K 버티기’ 비트코인, 3년9개월 만에 ‘평균 매입가’ 무너졌다…바닥 신호일까",
-      "link": "https://www.blockmedia.co.kr/archives/1174515?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796367621000
     },
     {
       "title": "South Korea’s education in peril amid AI exam cheating uproar",
