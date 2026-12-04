@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T19:37:51.386Z",
+  "updated": "2026-12-04T20:28:50.430Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 27016.5,
-    "chg": -0.31
+    "price": 26932.25,
+    "chg": -0.62
   },
-  "altseason": 65,
+  "altseason": 67,
   "news": [
+    {
+      "title": "사토시 110만BTC 동결 논쟁 재점화⋯테더·스트라이브 반대(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1174840?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796413787000
+    },
+    {
+      "title": "오픈AI, IPO 앞두고 ‘매출 우선’ 전략 전환… ‘시간할인 매출’ 지표 도입-블룸버그",
+      "link": "https://www.blockmedia.co.kr/archives/1174834?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796413101000
+    },
     {
       "title": "OECD, 올해 세계 성장률 3.2%로 상향⋯ “AI가 성장 동력이자 최대 위험”",
       "link": "https://www.blockmedia.co.kr/archives/1174820?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1174748?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796411263000
-    },
-    {
-      "title": "아크인베스트, ‘13% 급등’ 클라우드플레어 2170만달러 매도해 차익 실현",
-      "link": "https://www.blockmedia.co.kr/archives/1174732?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796411139000
-    },
-    {
-      "title": "NSA, 오픈AI·앤트로픽에 “암호학 연구 중단” 요청…미공개 연구 파장",
-      "link": "https://www.blockmedia.co.kr/archives/1174717?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796410981000
     },
     {
       "title": "Trump’s $450 million crypto loan from Coinbase, Blockchain.com",
