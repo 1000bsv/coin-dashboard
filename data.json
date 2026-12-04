@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T09:42:44.424Z",
+  "updated": "2026-12-04T10:39:11.066Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 27061,
-    "chg": -0.15
+    "price": 27156.75,
+    "chg": 0.21
   },
-  "altseason": 61,
+  "altseason": 63,
   "news": [
+    {
+      "title": "17년 버틴 비트코인 고래들이 움직인다…’RSA 보안 위협’ 미리 알았나",
+      "link": "https://www.blockmedia.co.kr/archives/1174420?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796380259000
+    },
+    {
+      "title": "Blockchain ID, Shariah Bitcoin ETF and a reserve that wasn’t",
+      "link": "https://coingeek.com/blockchain-id-shariah-bitcoin-etf-and-a-reserve-that-wasnt/",
+      "source": "Coingeek",
+      "ts": 1796378400000
+    },
     {
       "title": "[퇴근길시황] ‘오픈AI 쇼크’ 코스피 5% 급락⋯비트코인 5만달러 위태·ETF 8.7억달러 이탈",
       "link": "https://www.blockmedia.co.kr/archives/1174616?utm_source=general&utm_medium=rss",
@@ -61,12 +73,6 @@
       "ts": 1796364798000
     },
     {
-      "title": "인도, 기준금리 0.5%p ‘깜짝 인상’…물가 압력에 글로벌 긴축 확산",
-      "link": "https://www.blockmedia.co.kr/archives/1174502?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796364078000
-    },
-    {
       "title": "South Korea’s education in peril amid AI exam cheating uproar",
       "link": "https://coingeek.com/south-korea-education-in-peril-amid-ai-exam-cheating-uproar/",
       "source": "Coingeek",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/is-your-data-safe-ai-is-raising-the-stakes-for-philippine-cybersecurity-video/",
       "source": "Coingeek",
       "ts": 1796212800000
-    },
-    {
-      "title": "Hut 8 kicks out Trump-linked miner ABTC to focus on AI",
-      "link": "https://coingeek.com/hut-8-kicks-out-trump-linked-miner-abtc-to-focus-on-ai/",
-      "source": "Coingeek",
-      "ts": 1796205600000
     }
   ]
 }
