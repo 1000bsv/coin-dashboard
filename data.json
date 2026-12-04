@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:28:42.849Z",
+  "updated": "2026-12-04T17:27:20.185Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 27049.75,
-    "chg": -0.19
+    "price": 27057.5,
+    "chg": -0.16
   },
-  "altseason": 57,
+  "altseason": 61,
   "news": [
+    {
+      "title": "[속보] 비트코인 5만달러대 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1174770?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796403638000
+    },
     {
       "title": "지캐시, ‘양자 공포’ 뚫고 900달러 회복⋯1000달러 가나",
       "link": "https://www.blockmedia.co.kr/archives/1174761?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1174452?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796387517000
-    },
-    {
-      "title": "[뉴욕 개장전] 비트코인 50K 흔들⋯PQC 논란 · 오픈AI 매출 부진 여파",
-      "link": "https://www.blockmedia.co.kr/archives/1174665?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796386871000
     },
     {
       "title": "Trump’s $450 million crypto bailout from Coinbase, Blockchain.com",
