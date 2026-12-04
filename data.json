@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T04:59:02.653Z",
+  "updated": "2026-12-04T05:55:49.864Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 27173.5,
-    "chg": 0.27
+    "price": 27000.75,
+    "chg": -0.37
   },
   "altseason": 63,
   "news": [
+    {
+      "title": "[PQC 논란③] 양자공격에 은행은 계좌를 동결할 수 있다…비트코인은 어떻게 살아남을까",
+      "link": "https://www.blockmedia.co.kr/archives/1174440?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796361785000
+    },
+    {
+      "title": "[속보] 코스피 4.8% 급락에 매도 사이드카 발동",
+      "link": "https://www.blockmedia.co.kr/archives/1174490?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796361553000
+    },
     {
       "title": "[PQC 논란②] 비트코인 무너지면 은행은 안전할까…글로벌 금융망도 ‘양자 위협’ 사정권",
       "link": "https://www.blockmedia.co.kr/archives/1174447?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1174423?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796353816000
-    },
-    {
-      "title": "일론 머스크 “비트코인 장기 전망 밝다…희소성 설계 탁월”",
-      "link": "https://www.blockmedia.co.kr/archives/1174396?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796353077000
-    },
-    {
-      "title": "SEC, 클라우드플레어 CEO의 시장조작 의혹에 “논평 거부”",
-      "link": "https://www.blockmedia.co.kr/archives/1174389?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796351451000
     },
     {
       "title": "Russian stock exchange crypto trading debut a dudnik",
