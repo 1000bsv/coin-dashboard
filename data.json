@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T10:39:11.066Z",
+  "updated": "2026-12-04T11:39:56.825Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 27156.75,
-    "chg": 0.21
+    "price": 27145,
+    "chg": 0.16
   },
   "altseason": 63,
   "news": [
+    {
+      "title": "리플 CEO “2028년은 너무 늦다”…XRPL 양자내성암호 전환 앞당긴다",
+      "link": "https://www.blockmedia.co.kr/archives/1174527?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796382233000
+    },
     {
       "title": "17년 버틴 비트코인 고래들이 움직인다…’RSA 보안 위협’ 미리 알았나",
       "link": "https://www.blockmedia.co.kr/archives/1174420?utm_source=general&utm_medium=rss",
@@ -65,12 +71,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1174476?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796364825000
-    },
-    {
-      "title": "“비트코인 채굴보다 AI가 돈 된다면?”…마크 큐반·댄 헬드, 채굴 산업 놓고 설전",
-      "link": "https://www.blockmedia.co.kr/archives/1174475?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796364798000
     },
     {
       "title": "South Korea’s education in peril amid AI exam cheating uproar",
