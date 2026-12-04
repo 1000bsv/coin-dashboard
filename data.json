@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T15:16:11.921Z",
+  "updated": "2026-12-04T16:28:42.849Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 26959.5,
-    "chg": -0.52
+    "price": 27049.75,
+    "chg": -0.19
   },
   "altseason": 57,
   "news": [
+    {
+      "title": "지캐시, ‘양자 공포’ 뚫고 900달러 회복⋯1000달러 가나",
+      "link": "https://www.blockmedia.co.kr/archives/1174761?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796401472000
+    },
+    {
+      "title": "엔비디아, SEC 분기 보고서 제출 지연 소식에 주가 9% 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1174742?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796399734000
+    },
     {
       "title": "미 고용 둔화에 국채금리 하락⋯비트코인 5.2만달러 회복(종합)",
       "link": "https://www.blockmedia.co.kr/archives/1174708?utm_source=general&utm_medium=rss",
@@ -53,18 +65,6 @@
       "link": "https://coingeek.com/trump-450-million-crypto-bailout-from-coinbase-blockchain-com/",
       "source": "Coingeek",
       "ts": 1796385600000
-    },
-    {
-      "title": "리플 CEO “2028년은 너무 늦다”…XRPL 양자내성암호 전환 앞당긴다",
-      "link": "https://www.blockmedia.co.kr/archives/1174527?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796382233000
-    },
-    {
-      "title": "17년 버틴 비트코인 고래들이 움직인다…’RSA 보안 위협’ 미리 알았나",
-      "link": "https://www.blockmedia.co.kr/archives/1174420?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796380259000
     },
     {
       "title": "Blockchain ID, Shariah Bitcoin ETF and a reserve that wasn’t",
