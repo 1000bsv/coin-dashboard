@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T19:27:11.545Z",
+  "updated": "2026-12-05T20:17:57.422Z",
   "fng": {
     "value": 9,
     "label": "Extreme Fear",
@@ -12,6 +12,30 @@
   },
   "altseason": 59,
   "news": [
+    {
+      "title": "“인간 해커 수준 넘어섰다”… FBI, AI 활용 데이터 탈취 위험 경고",
+      "link": "https://www.blockmedia.co.kr/archives/1175248?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796501663000
+    },
+    {
+      "title": "양자·AI 암호 위협 공포에 엑스알피 0.68달러 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1175243?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796500853000
+    },
+    {
+      "title": "‘7년 이상 휴면’ 비트코인 지갑 1200개 깨어났다⋯12억달러 이동(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1175241?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796500020000
+    },
+    {
+      "title": "패러다임 매트 황 “AI가 밝힌 암호 취약점, 타원곡선 암호와 연관”",
+      "link": "https://www.blockmedia.co.kr/archives/1175239?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796499222000
+    },
     {
       "title": "바이낸스, 양자컴퓨터 위협 대응에 최소 1000만달러 투입",
       "link": "https://www.blockmedia.co.kr/archives/1175237?utm_source=general&utm_medium=rss",
@@ -35,30 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1175190?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796480110000
-    },
-    {
-      "title": "아캄 “사토시 비트코인 이동 아닐 가능성 커⋯ 해킹설도 가짜뉴스”",
-      "link": "https://www.blockmedia.co.kr/archives/1175187?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796479032000
-    },
-    {
-      "title": "‘양자 패닉’ 10년전 비트코인도 이동⋯4만1000달러선 급락(상보)",
-      "link": "https://www.blockmedia.co.kr/archives/1175178?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796477425000
-    },
-    {
-      "title": "[속보] 비트코인 4만1000달러선으로 급락",
-      "link": "https://www.blockmedia.co.kr/archives/1175172?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796476728000
-    },
-    {
-      "title": "[PQC 논란④] ‘카더라’가 만든 비트코인 급락, 오픈AI 연구원도 “우리 연구 아니다” 부인",
-      "link": "https://www.blockmedia.co.kr/archives/1175035?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796451231000
     },
     {
       "title": "Trump’s $450 million crypto loan from Coinbase, Blockchain.com",
