@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T22:40:53.165Z",
+  "updated": "2026-12-05T23:24:19.314Z",
   "fng": {
     "value": 9,
     "label": "Extreme Fear",
@@ -12,6 +12,12 @@
   },
   "altseason": 65,
   "news": [
+    {
+      "title": "8일 국회 정무위 법안소위⋯디지털자산법 논의 주목",
+      "link": "https://www.blockmedia.co.kr/archives/1175268?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796512450000
+    },
     {
       "title": "톰 리 “2027년 주식·디지털자산 강장 전망… 20년 만의 6가지 호재 결합”(종합)",
       "link": "https://www.blockmedia.co.kr/archives/1175262?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1175248?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796501663000
-    },
-    {
-      "title": "양자·AI 암호 위협 공포에 엑스알피 장중 0.68달러 하락",
-      "link": "https://www.blockmedia.co.kr/archives/1175243?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796500853000
     },
     {
       "title": "Trump’s $450 million crypto loan from Coinbase, Blockchain.com",
