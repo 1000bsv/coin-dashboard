@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:17:57.422Z",
+  "updated": "2026-12-05T21:14:18.240Z",
   "fng": {
     "value": 9,
     "label": "Extreme Fear",
@@ -13,13 +13,31 @@
   "altseason": 59,
   "news": [
     {
+      "title": "오픈AI·앤트로픽, 인터넷 암호체계 취약점 발견⋯양자내성암호 전환 앞당긴다",
+      "link": "https://www.blockmedia.co.kr/archives/1175256?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796504697000
+    },
+    {
+      "title": "BIS “달러 스테이블코인, 미 단기 국채 금리 낮추고 달러 강세 이끌어”",
+      "link": "https://www.blockmedia.co.kr/archives/1175254?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796504101000
+    },
+    {
+      "title": "[뉴욕 코인시황] 암호화 보안 우려·기관 이탈·47억달러 청산…비트코인 4만달러선 위협",
+      "link": "https://www.blockmedia.co.kr/archives/1175251?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796503186000
+    },
+    {
       "title": "“인간 해커 수준 넘어섰다”… FBI, AI 활용 데이터 탈취 위험 경고",
       "link": "https://www.blockmedia.co.kr/archives/1175248?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796501663000
     },
     {
-      "title": "양자·AI 암호 위협 공포에 엑스알피 0.68달러 하락",
+      "title": "양자·AI 암호 위협 공포에 엑스알피 장중 0.68달러 하락",
       "link": "https://www.blockmedia.co.kr/archives/1175243?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796500853000
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1175237?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796498240000
-    },
-    {
-      "title": "[PQC 논란⑤] 레저 CTO “개인키 하나 해독에 8600억달러 든다⋯ 패닉 이유 없다”",
-      "link": "https://www.blockmedia.co.kr/archives/1175213?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796484246000
-    },
-    {
-      "title": "사토시 시대 비트코인 6550개 이동⋯양자 위협 대비인가, 패닉 매도 전조인가",
-      "link": "https://www.blockmedia.co.kr/archives/1175201?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796481768000
-    },
-    {
-      "title": "비트코인 MVRV 0.86으로 하락⋯ ‘절대 매수 구간’ 진입했나",
-      "link": "https://www.blockmedia.co.kr/archives/1175190?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796480110000
     },
     {
       "title": "Trump’s $450 million crypto loan from Coinbase, Blockchain.com",
