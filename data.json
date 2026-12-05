@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T05:49:46.338Z",
+  "updated": "2026-12-05T06:52:14.511Z",
   "fng": {
     "value": 9,
     "label": "Extreme Fear",
@@ -10,8 +10,14 @@
     "price": 26937.75,
     "chg": -0.6
   },
-  "altseason": 61,
+  "altseason": 63,
   "news": [
+    {
+      "title": "[PQC 논란④] ‘카더라’가 만든 비트코인 급락, 오픈AI 연구원도 “우리 연구 아니다” 부인",
+      "link": "https://www.blockmedia.co.kr/archives/1175035?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796451231000
+    },
     {
       "title": "비트코인 창시자 사토시, “양자컴 나와도 대비 가능” 시사⋯ 2010년 문답 재조명",
       "link": "https://www.blockmedia.co.kr/archives/1175027?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1174951?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796430851000
-    },
-    {
-      "title": "비트코인, 양자 쇼크에 휘청⋯ 월가가 주목하는 ‘승자와 패자’",
-      "link": "https://www.blockmedia.co.kr/archives/1174936?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796429297000
     },
     {
       "title": "Trump’s $450 million crypto loan from Coinbase, Blockchain.com",
