@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T01:55:55.955Z",
+  "updated": "2026-12-05T02:50:55.740Z",
   "fng": {
     "value": 9,
     "label": "Extreme Fear",
@@ -10,8 +10,26 @@
     "price": 26925,
     "chg": -0.65
   },
-  "altseason": 59,
+  "altseason": 61,
   "news": [
+    {
+      "title": "비트코인 · 엑스알피 폭락에 마진콜 확산⋯메이플파이낸스 CEO “차입자들 모두 대응 중”(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1175007?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796437244000
+    },
+    {
+      "title": "호르무즈서 美 전투기 추락⋯ 이란 공격 여부 촉각",
+      "link": "https://www.blockmedia.co.kr/archives/1174999?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796436784000
+    },
+    {
+      "title": "[블미뷰] AI로 강해지는 기업, 첫 취업도 힘들어지는 청년들",
+      "link": "https://www.blockmedia.co.kr/archives/1174347?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796436031000
+    },
     {
       "title": "엑스알피, 강제청산 0.70달러 마지노선⋯메이플파이낸스 9660만달러 대출 비상",
       "link": "https://www.blockmedia.co.kr/archives/1174985?utm_source=general&utm_medium=rss",
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1174907?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796426614000
-    },
-    {
-      "title": "디지털자산 강제청산 13억달러…롱 포지션 집중 타격",
-      "link": "https://www.blockmedia.co.kr/archives/1174880?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796426209000
-    },
-    {
-      "title": "[속보]비트코인 4만6000달러도 붕괴–투매 지속",
-      "link": "https://www.blockmedia.co.kr/archives/1174884?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796425442000
-    },
-    {
-      "title": "[뉴욕 금·채권·달러] 미 고용 쇼크에 국채금리·달러 하락…금 3786달러 급반등",
-      "link": "https://www.blockmedia.co.kr/archives/1174877?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796421195000
     },
     {
       "title": "Trump’s $450 million crypto loan from Coinbase, Blockchain.com",
