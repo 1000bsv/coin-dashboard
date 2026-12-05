@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T12:35:31.628Z",
+  "updated": "2026-12-05T13:49:50.871Z",
   "fng": {
     "value": 9,
     "label": "Extreme Fear",
@@ -10,8 +10,20 @@
     "price": 26937.75,
     "chg": -0.6
   },
-  "altseason": 63,
+  "altseason": 61,
   "news": [
+    {
+      "title": "‘양자 패닉’ 10년전 비트코인도 이동⋯4만1000달러선 급락(상보)",
+      "link": "https://www.blockmedia.co.kr/archives/1175178?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796477425000
+    },
+    {
+      "title": "[속보] 비트코인 4만1000달러선으로 급락",
+      "link": "https://www.blockmedia.co.kr/archives/1175172?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796476728000
+    },
     {
       "title": "[PQC 논란④] ‘카더라’가 만든 비트코인 급락, 오픈AI 연구원도 “우리 연구 아니다” 부인",
       "link": "https://www.blockmedia.co.kr/archives/1175035?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1174347?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796436031000
-    },
-    {
-      "title": "엑스알피, 강제청산 0.70달러 마지노선⋯메이플파이낸스 9660만달러 대출 비상",
-      "link": "https://www.blockmedia.co.kr/archives/1174985?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796434844000
-    },
-    {
-      "title": "트럼프미디어 마진콜 당해, 2500만달러 긴급 투입…비트코인 매도 압력 가중",
-      "link": "https://www.blockmedia.co.kr/archives/1174951?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796430851000
     },
     {
       "title": "Trump’s $450 million crypto loan from Coinbase, Blockchain.com",
