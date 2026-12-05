@@ -1,17 +1,35 @@
 {
-  "updated": "2026-12-04T23:21:10.287Z",
+  "updated": "2026-12-05T00:21:08.011Z",
   "fng": {
-    "value": 6,
+    "value": 9,
     "label": "Extreme Fear",
-    "ts": 1796342400000,
-    "prev": 13
+    "ts": 1796428800000,
+    "prev": 6
   },
   "nasdaq": {
     "price": 26925,
     "chg": -0.65
   },
-  "altseason": 47,
+  "altseason": 55,
   "news": [
+    {
+      "title": "비트코인, 양자 쇼크에 휘청⋯ 월가가 주목하는 ‘승자와 패자’",
+      "link": "https://www.blockmedia.co.kr/archives/1174936?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796429297000
+    },
+    {
+      "title": "비트코인, 30분만에 19억달러 청산 폭탄… 4만2000달러까지 추락(상보)",
+      "link": "https://www.blockmedia.co.kr/archives/1174911?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796427192000
+    },
+    {
+      "title": "머스크 “비트코인 아직 안전”⋯내년 1월 양자내성암호 마련 움직임(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1174907?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796426614000
+    },
     {
       "title": "디지털자산 강제청산 13억달러…롱 포지션 집중 타격",
       "link": "https://www.blockmedia.co.kr/archives/1174880?utm_source=general&utm_medium=rss",
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1174856?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796418132000
-    },
-    {
-      "title": "사토시 110만BTC 동결 논쟁 재점화⋯테더·스트라이브 반대(종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1174840?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796413787000
-    },
-    {
-      "title": "오픈AI, IPO 앞두고 ‘매출 우선’ 전략 전환… ‘시간할인 매출’ 지표 도입-블룸버그",
-      "link": "https://www.blockmedia.co.kr/archives/1174834?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796413101000
-    },
-    {
-      "title": "OECD, 올해 세계 성장률 3.2%로 상향⋯ “AI가 성장 동력이자 최대 위험”",
-      "link": "https://www.blockmedia.co.kr/archives/1174820?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796412254000
     },
     {
       "title": "Trump’s $450 million crypto loan from Coinbase, Blockchain.com",
