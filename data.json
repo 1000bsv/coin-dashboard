@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T13:49:50.871Z",
+  "updated": "2026-12-05T14:37:36.320Z",
   "fng": {
     "value": 9,
     "label": "Extreme Fear",
@@ -10,8 +10,20 @@
     "price": 26937.75,
     "chg": -0.6
   },
-  "altseason": 61,
+  "altseason": 65,
   "news": [
+    {
+      "title": "비트코인 MVRV 0.86으로 하락⋯ ‘절대 매수 구간’ 진입했나",
+      "link": "https://www.blockmedia.co.kr/archives/1175190?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796480110000
+    },
+    {
+      "title": "아캄 “사토시 비트코인 이동 아닐 가능성 커⋯ 해킹설도 가짜뉴스”",
+      "link": "https://www.blockmedia.co.kr/archives/1175187?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796479032000
+    },
     {
       "title": "‘양자 패닉’ 10년전 비트코인도 이동⋯4만1000달러선 급락(상보)",
       "link": "https://www.blockmedia.co.kr/archives/1175178?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1175007?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796437244000
-    },
-    {
-      "title": "호르무즈서 美 전투기 추락⋯ 이란 공격 여부 촉각",
-      "link": "https://www.blockmedia.co.kr/archives/1174999?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796436784000
-    },
-    {
-      "title": "[블미뷰] AI로 강해지는 기업, 첫 취업도 힘들어지는 청년들",
-      "link": "https://www.blockmedia.co.kr/archives/1174347?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796436031000
     },
     {
       "title": "Trump’s $450 million crypto loan from Coinbase, Blockchain.com",
