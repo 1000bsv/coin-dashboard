@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T09:32:55.273Z",
+  "updated": "2026-12-06T10:34:45.351Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -12,6 +12,24 @@
   },
   "altseason": 71,
   "news": [
+    {
+      "title": "“양자내성 비트코인 64일이면 전환 가능”–에스프레소 CEO",
+      "link": "https://www.blockmedia.co.kr/archives/1175307?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796552746000
+    },
+    {
+      "title": "양자 내성 비트코인 거래 시작했다⋯앤트풀 등 채굴풀 블록 생성",
+      "link": "https://www.blockmedia.co.kr/archives/1175301?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796552094000
+    },
+    {
+      "title": "[코인 크라임] 슈퍼컴으로 핵무기 만들랬더니 비트코인 채굴…’간 큰’ 러시아 엔지니어들",
+      "link": "https://www.blockmedia.co.kr/archives/1174576?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796551205000
+    },
     {
       "title": "머스크 “비트코인은 극도로 안전” 주장에 동의⋯양자 패닉 진화 동참",
       "link": "https://www.blockmedia.co.kr/archives/1175297?utm_source=general&utm_medium=rss",
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1175268?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796512450000
-    },
-    {
-      "title": "톰 리 “2027년 주식·디지털자산 강장 전망… 20년 만의 6가지 호재 결합”(종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1175262?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796507714000
-    },
-    {
-      "title": "영국 MI6 수장 “AI 통제 불능 위험…암호체계 위협 가능성 경고”",
-      "link": "https://www.blockmedia.co.kr/archives/1175260?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796506812000
-    },
-    {
-      "title": "크라켄 모회사 페이워드, 미 신탁은행 조건부 인가 획득",
-      "link": "https://www.blockmedia.co.kr/archives/1175258?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796505600000
     },
     {
       "title": "Trump’s $450 million crypto loan from Coinbase, Blockchain.com",
