@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T04:30:37.591Z",
+  "updated": "2026-12-06T05:37:17.641Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -8,9 +8,9 @@
   },
   "nasdaq": {
     "price": 26937.75,
-    "chg": -0.6
+    "chg": -2.27
   },
-  "altseason": 69,
+  "altseason": 65,
   "news": [
     {
       "title": "[PQC 논란⑥] ‘카더라’가 불러온 패닉…오픈AI · 앤트로픽, 공동성명 내며 진화",
