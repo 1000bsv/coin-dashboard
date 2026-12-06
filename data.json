@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:30:29.431Z",
+  "updated": "2026-12-06T22:27:56.243Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -12,6 +12,36 @@
   },
   "altseason": 65,
   "news": [
+    {
+      "title": "월가 “AI 거품 터지는 게 아니라 빠지는 중”…기술주 떠난 자금 어디로",
+      "link": "https://www.blockmedia.co.kr/archives/1175386?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796595849000
+    },
+    {
+      "title": "트럼프, FOMC 앞두고 금리 인하 압박…“소폭 아닌 대폭 내려야”",
+      "link": "https://www.blockmedia.co.kr/archives/1175389?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796595089000
+    },
+    {
+      "title": "비트코인 MVRV 비율 Z스코어 -2 근접…2018·2022년 약세장 바닥 수준",
+      "link": "https://www.blockmedia.co.kr/archives/1175381?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796594589000
+    },
+    {
+      "title": "델파이디지털 “비트코인 첫 실존적 위기…사토시 보유 110만BTC도 동결 가능성”",
+      "link": "https://www.blockmedia.co.kr/archives/1175379?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796593388000
+    },
+    {
+      "title": "비트코인 코어 개발자 “양자내성 서명 최우선 과제”…내년 1월까지 초안 마련",
+      "link": "https://www.blockmedia.co.kr/archives/1175376?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796592596000
+    },
     {
       "title": "비트코인 공포지수 8…윌리 우도 기요사키도 팔았다",
       "link": "https://www.blockmedia.co.kr/archives/1175373?utm_source=general&utm_medium=rss",
@@ -29,36 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1175365?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796588981000
-    },
-    {
-      "title": "비트코인 46K 터치, 양자 패닉셀 벗어나나⋯ 저점 대비 14.7% 반등(상보)",
-      "link": "https://www.blockmedia.co.kr/archives/1175345?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796565049000
-    },
-    {
-      "title": "[속보] 비트코인 4만6000달러선 회복…저가 매수세 유입",
-      "link": "https://www.blockmedia.co.kr/archives/1175329?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796561073000
-    },
-    {
-      "title": "9년 묵은 비트코인 3955개 이동…10배 수익 실현",
-      "link": "https://www.blockmedia.co.kr/archives/1175326?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796558489000
-    },
-    {
-      "title": "WSJ “엔비디아 회계 문제 이제 시작일 수도” …회계 부정 ‘엔론 사태’ 소환",
-      "link": "https://www.blockmedia.co.kr/archives/1175322?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796555854000
-    },
-    {
-      "title": "“사토시, 양자 패닉에 직접 나서줘요”⋯ NYT 기자 “아담 백이 그렇게 하고 있다”",
-      "link": "https://www.blockmedia.co.kr/archives/1175312?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796554519000
     },
     {
       "title": "Trump’s $450 million crypto loan from Coinbase, Blockchain.com",
