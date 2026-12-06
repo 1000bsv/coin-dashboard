@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T10:34:45.351Z",
+  "updated": "2026-12-06T11:30:09.370Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -10,10 +10,28 @@
     "price": 26937.75,
     "chg": -2.27
   },
-  "altseason": 71,
+  "altseason": 69,
   "news": [
     {
-      "title": "“양자내성 비트코인 64일이면 전환 가능”–에스프레소 CEO",
+      "title": "WSJ “엔비디아 회계 문제 이제 시작일 수도” …회계 부정 ‘엔론 사태’ 소환",
+      "link": "https://www.blockmedia.co.kr/archives/1175322?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796555854000
+    },
+    {
+      "title": "“사토시, 양자 패닉에 직접 나서줘요”⋯ NYT 기자 “아담 백이 그렇게 하고 있다”",
+      "link": "https://www.blockmedia.co.kr/archives/1175312?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796554519000
+    },
+    {
+      "title": "미 하원 소위, 인공지능·암호학 리스크 청문회 연다",
+      "link": "https://www.blockmedia.co.kr/archives/1175311?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796553350000
+    },
+    {
+      "title": "“양자 내성 비트코인 64일이면 전환 가능”–에스프레소 CEO",
       "link": "https://www.blockmedia.co.kr/archives/1175307?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796552746000
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1175292?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796541190000
-    },
-    {
-      "title": "7년 이상 잠든 비트코인 3만8955개 이동⋯ 주기영 “거래소로 간 것은 2%뿐”",
-      "link": "https://www.blockmedia.co.kr/archives/1175284?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796539950000
-    },
-    {
-      "title": "[PQC 논란⑥] ‘카더라’가 불러온 패닉…오픈AI · 앤트로픽, 공동성명 내며 진화",
-      "link": "https://www.blockmedia.co.kr/archives/1175270?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796516216000
-    },
-    {
-      "title": "8일 국회 정무위 법안소위⋯디지털자산법 논의 주목",
-      "link": "https://www.blockmedia.co.kr/archives/1175268?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796512450000
     },
     {
       "title": "Trump’s $450 million crypto loan from Coinbase, Blockchain.com",
