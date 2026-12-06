@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:13:17.375Z",
+  "updated": "2026-12-06T23:55:53.699Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 9
   },
   "nasdaq": {
-    "price": 26937.75,
-    "chg": -2.27
+    "price": 27049.25,
+    "chg": -1.86
   },
   "altseason": 65,
   "news": [
+    {
+      "title": "[코인시황] 비트코인, 암호체계 위협 논란 속 4.6만달러 회복…불확실성은 여전",
+      "link": "https://www.blockmedia.co.kr/archives/1175415?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796599225000
+    },
     {
       "title": "美주식 오늘부터 하루 23시간 거래…서학개미 낮에도 엔비디아 사고판다",
       "link": "https://www.blockmedia.co.kr/archives/1175394?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1175376?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796592596000
-    },
-    {
-      "title": "비트코인 공포지수 8…윌리 우도 기요사키도 팔았다",
-      "link": "https://www.blockmedia.co.kr/archives/1175373?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796591422000
     },
     {
       "title": "Trump’s $450 million crypto loan from Coinbase, Blockchain.com",
