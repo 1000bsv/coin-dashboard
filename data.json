@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-05T23:24:19.314Z",
+  "updated": "2026-12-06T00:06:33.870Z",
   "fng": {
-    "value": 9,
+    "value": 8,
     "label": "Extreme Fear",
-    "ts": 1796428800000,
-    "prev": 6
+    "ts": 1796515200000,
+    "prev": 9
   },
   "nasdaq": {
     "price": 26937.75,
