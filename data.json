@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T05:43:51.540Z",
+  "updated": "2026-12-07T06:58:03.903Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,47 @@
     "prev": 8
   },
   "nasdaq": {
-    "price": 26741.25,
-    "chg": -2.46
+    "price": 26754,
+    "chg": -2.41
   },
-  "altseason": 65,
+  "altseason": 59,
   "news": [
+    {
+      "title": "빅테크 ‘장부 밖 부채’ 4조5000억달러… “리먼 사태 때와 닮았다”",
+      "link": "https://www.blockmedia.co.kr/archives/1175564?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796626414000
+    },
+    {
+      "title": "[마감시황] 코스피, 장중 등락 끝 0.34% 하락…5200선은 지켜",
+      "link": "https://www.blockmedia.co.kr/archives/1175635?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796626201000
+    },
+    {
+      "title": "AI 암호 해독 능력 어디까지 왔길래…美 NSA 요청에 구글·오픈AI·앤트로픽 연구 중단",
+      "link": "https://www.blockmedia.co.kr/archives/1175580?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796624274000
+    },
+    {
+      "title": "폼플리아노 “AI는 공격, 비트코인은 방어⋯향후 10년 두 기술 상호보완”",
+      "link": "https://www.blockmedia.co.kr/archives/1175613?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796623248000
+    },
+    {
+      "title": "세일러 “비트코인도 팔 수 있다”…스트래티지, 실용주의 자본관리 전환",
+      "link": "https://www.blockmedia.co.kr/archives/1175566?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796623244000
+    },
+    {
+      "title": "비트코인 반등에도 ‘3만5000달러 바닥론’ 부상…전문가들, 추가 하락 경계",
+      "link": "https://www.blockmedia.co.kr/archives/1175553?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796623228000
+    },
     {
       "title": "머스크 “비트코인 보안 걱정 없다…비트 수 늘리면 초지능도 해독 불가, 공포 빠질 이유 없어”",
       "link": "https://www.blockmedia.co.kr/archives/1175597?utm_source=general&utm_medium=rss",
@@ -23,42 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1175588?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796621620000
-    },
-    {
-      "title": "[비트코인, 존립의 시험대 ②] “비트코인 시대 끝났다” vs “아직 죽지 않았다”…월가·업계 전망 충돌",
-      "link": "https://www.blockmedia.co.kr/archives/1175563?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796620232000
-    },
-    {
-      "title": "[비트코인, 존립의 시험대 ①] 사토시의 110만 비트코인, 동결할 것인가…양자컴퓨터가 던진 난제",
-      "link": "https://www.blockmedia.co.kr/archives/1175524?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796619646000
-    },
-    {
-      "title": "NHN클라우드 국가 AI 데이터센터 해킹…엔비디아 GPU 보안 취약점 악용",
-      "link": "https://www.blockmedia.co.kr/archives/1175569?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796618841000
-    },
-    {
-      "title": "비트코인 급락에 테더 자본 75% 감소 추정…갤럭시 “BTC 매도 증거 없어”",
-      "link": "https://www.blockmedia.co.kr/archives/1175551?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796617801000
-    },
-    {
-      "title": "[속보] 비트코인 4만7000달러 돌파",
-      "link": "https://www.blockmedia.co.kr/archives/1175544?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796615496000
-    },
-    {
-      "title": "내 비트코인은 안전할까…a16z가 제시한 양자 위협 대응법",
-      "link": "https://www.blockmedia.co.kr/archives/1175511?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796614245000
     },
     {
       "title": "Trump’s $450 million crypto loan from Coinbase, Blockchain.com",
