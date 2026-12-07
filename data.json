@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T03:05:58.009Z",
+  "updated": "2026-12-07T04:21:15.747Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 8
   },
   "nasdaq": {
-    "price": 26839.25,
-    "chg": -2.63
+    "price": 26791.5,
+    "chg": -2.8
   },
   "altseason": 65,
   "news": [
+    {
+      "title": "[속보] 비트코인 4만7000달러 돌파",
+      "link": "https://www.blockmedia.co.kr/archives/1175544?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796615496000
+    },
+    {
+      "title": "내 비트코인은 안전할까…a16z가 제시한 양자 위협 대응법",
+      "link": "https://www.blockmedia.co.kr/archives/1175511?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796614245000
+    },
     {
       "title": "소프트뱅크 CDS 585bp로 치솟아…2009년 금융위기 이후 최고",
       "link": "https://www.blockmedia.co.kr/archives/1175512?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1175434?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796602339000
-    },
-    {
-      "title": "美 금리 인상은 기정사실…월가, 내년 금리 4~5%대 놓고 엇갈려",
-      "link": "https://www.blockmedia.co.kr/archives/1175397?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796601486000
-    },
-    {
-      "title": "[코인시황] 비트코인, 암호체계 위협 논란 속 4.6만달러 회복…불확실성은 여전",
-      "link": "https://www.blockmedia.co.kr/archives/1175415?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796599225000
     },
     {
       "title": "Trump’s $450 million crypto loan from Coinbase, Blockchain.com",
