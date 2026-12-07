@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T22:08:06.994Z",
+  "updated": "2026-12-07T23:12:34.602Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,47 @@
     "prev": 8
   },
   "nasdaq": {
-    "price": 26490.75,
-    "chg": -3.37
+    "price": 26503.5,
+    "chg": -3.32
   },
   "altseason": 57,
   "news": [
+    {
+      "title": "빅테크가 돈 빨아들이자 국채시장도 비상…BIS “각국 정부 조달 비용 우려”",
+      "link": "https://www.blockmedia.co.kr/archives/1175973?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796684752000
+    },
+    {
+      "title": "[개장 전 시그널] 현대차 무기한 선물 0.9% 하락…오늘 시초가 방향은",
+      "link": "https://www.blockmedia.co.kr/archives/1175984?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796684341000
+    },
+    {
+      "title": "[개장 전 시그널] SK하이닉스 무기한 선물 2.0% 하락…오늘 시초가 방향은",
+      "link": "https://www.blockmedia.co.kr/archives/1175981?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796684233000
+    },
+    {
+      "title": "[개장 전 시그널] 삼성전자 무기한 선물 1.4% 하락…오늘 시초가 방향은",
+      "link": "https://www.blockmedia.co.kr/archives/1175982?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796684137000
+    },
+    {
+      "title": "“비트코인 얼마나 더 싸져야 하나”…AI가 바꾼 월가의 가치 평가",
+      "link": "https://www.blockmedia.co.kr/archives/1175969?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796683397000
+    },
+    {
+      "title": "“비트코인 보유 땐 56% 손실, 샤프 신호 따라 매매 땐 40% 수익”–글래스노드",
+      "link": "https://www.blockmedia.co.kr/archives/1175959?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796682068000
+    },
     {
       "title": "[뉴욕 금·채권·달러] 미 국채금리·달러 하락…연준 금리 결정 앞두고 관망세",
       "link": "https://www.blockmedia.co.kr/archives/1175965?utm_source=general&utm_medium=rss",
@@ -23,42 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1175954?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796680354000
-    },
-    {
-      "title": "법무책임자 “젠슨 황 중국 방문 시 행동 이해 불가”…경영 체계 우려 증폭",
-      "link": "https://www.blockmedia.co.kr/archives/1175967?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796679970000
-    },
-    {
-      "title": "비트와이즈, 비트코인 ETF 지갑 주소 공개…“누구나 보유량 검증”",
-      "link": "https://www.blockmedia.co.kr/archives/1175951?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796678743000
-    },
-    {
-      "title": "[뉴욕증시 마감] 테슬라·엔비디아 동반 하락에 증시 휘청…나스닥 1.49%↓",
-      "link": "https://www.blockmedia.co.kr/archives/1175956?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796677911000
-    },
-    {
-      "title": "비트코인 매집의 74%는 스트래티지…자금 조달 의존도 커져",
-      "link": "https://www.blockmedia.co.kr/archives/1175947?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796677580000
-    },
-    {
-      "title": "[뉴욕 코인시황/마감] BTC, 양자 우려 완화 속 저가 매수세 반등",
-      "link": "https://www.blockmedia.co.kr/archives/1175949?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796677005000
-    },
-    {
-      "title": "블랙록·피델리티, 비트코인 양자내성 전환 지원…내년 1월까지 개선안 마련",
-      "link": "https://www.blockmedia.co.kr/archives/1175944?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796675841000
     },
     {
       "title": "What do you actually own when you buy something in a video game?",
