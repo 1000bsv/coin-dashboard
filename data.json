@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:39:18.759Z",
+  "updated": "2026-12-07T18:38:13.519Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 8
   },
   "nasdaq": {
-    "price": 26433.75,
-    "chg": -3.58
+    "price": 26472.5,
+    "chg": -3.44
   },
   "altseason": 57,
   "news": [
+    {
+      "title": "증시·코인 동반 약세…합병 무산·양자 우려 완화 속 혼조",
+      "link": "https://www.blockmedia.co.kr/archives/1175906?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796666187000
+    },
     {
       "title": "미 금리 인상 확률 94.6%⋯시장은 워시의 ‘침묵’을 더 두려워한다",
       "link": "https://www.blockmedia.co.kr/archives/1175900?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1175792?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796649711000
-    },
-    {
-      "title": "비트코인 역대 최대 투매 발생…사흘 새 180억달러 손실, ‘바닥 신호’일까",
-      "link": "https://www.blockmedia.co.kr/archives/1175621?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796646645000
     },
     {
       "title": "What do you actually own when you buy something in a video game?",
