@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T11:00:17.868Z",
+  "updated": "2026-12-07T11:54:42.063Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 8
   },
   "nasdaq": {
-    "price": 26808.5,
-    "chg": -2.21
+    "price": 26889.5,
+    "chg": -1.92
   },
-  "altseason": 63,
+  "altseason": 61,
   "news": [
+    {
+      "title": "비트코인 7% 반등에도 안심 못 한다…미 국채·금리·물가 ‘삼중 시험대’",
+      "link": "https://www.blockmedia.co.kr/archives/1175579?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796643040000
+    },
     {
       "title": "16년 잠든 비트코인 1만7950개 깨어났다…‘양자 엑소더스’ 시작됐나",
       "link": "https://www.blockmedia.co.kr/archives/1175492?utm_source=general&utm_medium=rss",
@@ -65,12 +71,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1175635?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796626201000
-    },
-    {
-      "title": "AI 암호 해독 능력 어디까지 왔길래…美 NSA 요청에 구글·오픈AI·앤트로픽 연구 중단",
-      "link": "https://www.blockmedia.co.kr/archives/1175580?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796624274000
     },
     {
       "title": "Trump’s $450 million crypto loan from Coinbase, Blockchain.com",
