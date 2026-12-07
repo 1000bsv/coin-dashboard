@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:09:09.323Z",
+  "updated": "2026-12-07T21:03:09.123Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,35 @@
     "prev": 8
   },
   "nasdaq": {
-    "price": 26389,
-    "chg": -3.74
+    "price": 26498.25,
+    "chg": -3.34
   },
   "altseason": 57,
   "news": [
+    {
+      "title": "[뉴욕 코인시황/마감] BTC, 양자 우려 완화 속 저가 매수세 반등",
+      "link": "https://www.blockmedia.co.kr/archives/1175949?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796677005000
+    },
+    {
+      "title": "블랙록·피델리티, 비트코인 양자내성 전환 지원…내년 1월까지 개선안 마련",
+      "link": "https://www.blockmedia.co.kr/archives/1175944?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796675841000
+    },
+    {
+      "title": "엔비디아·오픈AI·MS, AI 에이전트 연합 결성⋯데이터 상호운용성 확대",
+      "link": "https://www.blockmedia.co.kr/archives/1175940?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796675030000
+    },
+    {
+      "title": "2009년 채굴 50BTC 이동에 사토시 지갑 논란…폴리마켓 정산 지연(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1175938?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796674439000
+    },
     {
       "title": "칼시 “CFTC 규정 개정 중…대법원 개입 시기상조”",
       "link": "https://www.blockmedia.co.kr/archives/1175936?utm_source=general&utm_medium=rss",
@@ -35,30 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1175925?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796671164000
-    },
-    {
-      "title": "NYSE 모회사 ICE, USDC 증거금 도입",
-      "link": "https://www.blockmedia.co.kr/archives/1175911?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796670643000
-    },
-    {
-      "title": "비트코인 비축기업 122만BTC 보유에도 위기…조달·희석 부담",
-      "link": "https://www.blockmedia.co.kr/archives/1175885?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796670453000
-    },
-    {
-      "title": "메타, 호주 청소년 SNS 금지법 시행 후 계정 153만개 차단",
-      "link": "https://www.blockmedia.co.kr/archives/1175917?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796670385000
-    },
-    {
-      "title": "인도 증권당국 “AI 사이버 위협은 현실…금융기관 공격 확산” 경고",
-      "link": "https://www.blockmedia.co.kr/archives/1175878?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796670312000
     },
     {
       "title": "What do you actually own when you buy something in a video game?",
