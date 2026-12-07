@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T04:21:15.747Z",
+  "updated": "2026-12-07T05:43:51.540Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,47 @@
     "prev": 8
   },
   "nasdaq": {
-    "price": 26791.5,
-    "chg": -2.8
+    "price": 26741.25,
+    "chg": -2.46
   },
   "altseason": 65,
   "news": [
+    {
+      "title": "머스크 “비트코인 보안 걱정 없다…비트 수 늘리면 초지능도 해독 불가, 공포 빠질 이유 없어”",
+      "link": "https://www.blockmedia.co.kr/archives/1175597?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796622060000
+    },
+    {
+      "title": "비트코인 현물 ETF, 일주일 새 18억달러 순유출…역대 두 번째 규모",
+      "link": "https://www.blockmedia.co.kr/archives/1175588?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796621620000
+    },
+    {
+      "title": "[비트코인, 존립의 시험대 ②] “비트코인 시대 끝났다” vs “아직 죽지 않았다”…월가·업계 전망 충돌",
+      "link": "https://www.blockmedia.co.kr/archives/1175563?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796620232000
+    },
+    {
+      "title": "[비트코인, 존립의 시험대 ①] 사토시의 110만 비트코인, 동결할 것인가…양자컴퓨터가 던진 난제",
+      "link": "https://www.blockmedia.co.kr/archives/1175524?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796619646000
+    },
+    {
+      "title": "NHN클라우드 국가 AI 데이터센터 해킹…엔비디아 GPU 보안 취약점 악용",
+      "link": "https://www.blockmedia.co.kr/archives/1175569?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796618841000
+    },
+    {
+      "title": "비트코인 급락에 테더 자본 75% 감소 추정…갤럭시 “BTC 매도 증거 없어”",
+      "link": "https://www.blockmedia.co.kr/archives/1175551?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796617801000
+    },
     {
       "title": "[속보] 비트코인 4만7000달러 돌파",
       "link": "https://www.blockmedia.co.kr/archives/1175544?utm_source=general&utm_medium=rss",
@@ -23,42 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1175511?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796614245000
-    },
-    {
-      "title": "소프트뱅크 CDS 585bp로 치솟아…2009년 금융위기 이후 최고",
-      "link": "https://www.blockmedia.co.kr/archives/1175512?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796611989000
-    },
-    {
-      "title": "국민의힘, 거래소 대주주 지분 제한 반대…“사실상 국유화 시도”",
-      "link": "https://www.blockmedia.co.kr/archives/1175497?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796610644000
-    },
-    {
-      "title": "비트코인 4만달러까지 추락…유명 강세론자들 매도 러시가 방아쇠 됐나",
-      "link": "https://www.blockmedia.co.kr/archives/1175478?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796608469000
-    },
-    {
-      "title": "미 NSA, AI 암호학 연구 전방위 규제 검토…주요 랩 연구 중단",
-      "link": "https://www.blockmedia.co.kr/archives/1175451?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796606621000
-    },
-    {
-      "title": "코베이시 “양자 매도세에 비트코인 사망 아냐… 단기 압력 지속”",
-      "link": "https://www.blockmedia.co.kr/archives/1175450?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796605144000
-    },
-    {
-      "title": "[개장시황] 코스피, 개인·기관 매수에 1%대 상승…5300선 회복",
-      "link": "https://www.blockmedia.co.kr/archives/1175434?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796602339000
     },
     {
       "title": "Trump’s $450 million crypto loan from Coinbase, Blockchain.com",
