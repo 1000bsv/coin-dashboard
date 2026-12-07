@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T16:39:47.753Z",
+  "updated": "2026-12-07T17:39:18.759Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -12,6 +12,18 @@
   },
   "altseason": 57,
   "news": [
+    {
+      "title": "미 금리 인상 확률 94.6%⋯시장은 워시의 ‘침묵’을 더 두려워한다",
+      "link": "https://www.blockmedia.co.kr/archives/1175900?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796664030000
+    },
+    {
+      "title": "BTC 4.7만달러 회복에도 극단 공포…물량 61% 손실권",
+      "link": "https://www.blockmedia.co.kr/archives/1175897?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796662954000
+    },
     {
       "title": "비트마인, 이더리움 8623개 추가 매입⋯전체 공급량 4.99% 확보",
       "link": "https://www.blockmedia.co.kr/archives/1175866?utm_source=general&utm_medium=rss",
@@ -53,18 +65,6 @@
       "link": "https://coingeek.com/what-do-you-actually-own-when-you-buy-something-in-a-video-game/",
       "source": "Coingeek",
       "ts": 1796644800000
-    },
-    {
-      "title": "비트코인 7% 반등에도 안심 못 한다…미 국채·금리·물가 ‘삼중 시험대’",
-      "link": "https://www.blockmedia.co.kr/archives/1175579?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796643040000
-    },
-    {
-      "title": "16년 잠든 비트코인 1만7950개 깨어났다…‘양자 엑소더스’ 시작됐나",
-      "link": "https://www.blockmedia.co.kr/archives/1175492?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796639441000
     },
     {
       "title": "US warns AI could break encryption as bank hacks mount",
