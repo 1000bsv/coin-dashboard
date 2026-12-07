@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:03:09.123Z",
+  "updated": "2026-12-07T22:08:06.994Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,47 @@
     "prev": 8
   },
   "nasdaq": {
-    "price": 26498.25,
-    "chg": -3.34
+    "price": 26490.75,
+    "chg": -3.37
   },
   "altseason": 57,
   "news": [
+    {
+      "title": "[뉴욕 금·채권·달러] 미 국채금리·달러 하락…연준 금리 결정 앞두고 관망세",
+      "link": "https://www.blockmedia.co.kr/archives/1175965?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796680501000
+    },
+    {
+      "title": "갤럭시 “비트코인 66% 하락에도 역대 낙폭 가장 작아…시장 공포 과도”",
+      "link": "https://www.blockmedia.co.kr/archives/1175954?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796680354000
+    },
+    {
+      "title": "법무책임자 “젠슨 황 중국 방문 시 행동 이해 불가”…경영 체계 우려 증폭",
+      "link": "https://www.blockmedia.co.kr/archives/1175967?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796679970000
+    },
+    {
+      "title": "비트와이즈, 비트코인 ETF 지갑 주소 공개…“누구나 보유량 검증”",
+      "link": "https://www.blockmedia.co.kr/archives/1175951?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796678743000
+    },
+    {
+      "title": "[뉴욕증시 마감] 테슬라·엔비디아 동반 하락에 증시 휘청…나스닥 1.49%↓",
+      "link": "https://www.blockmedia.co.kr/archives/1175956?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796677911000
+    },
+    {
+      "title": "비트코인 매집의 74%는 스트래티지…자금 조달 의존도 커져",
+      "link": "https://www.blockmedia.co.kr/archives/1175947?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796677580000
+    },
     {
       "title": "[뉴욕 코인시황/마감] BTC, 양자 우려 완화 속 저가 매수세 반등",
       "link": "https://www.blockmedia.co.kr/archives/1175949?utm_source=general&utm_medium=rss",
@@ -23,42 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1175944?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796675841000
-    },
-    {
-      "title": "엔비디아·오픈AI·MS, AI 에이전트 연합 결성⋯데이터 상호운용성 확대",
-      "link": "https://www.blockmedia.co.kr/archives/1175940?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796675030000
-    },
-    {
-      "title": "2009년 채굴 50BTC 이동에 사토시 지갑 논란…폴리마켓 정산 지연(종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1175938?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796674439000
-    },
-    {
-      "title": "칼시 “CFTC 규정 개정 중…대법원 개입 시기상조”",
-      "link": "https://www.blockmedia.co.kr/archives/1175936?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796673502000
-    },
-    {
-      "title": "윌리 우·기요사키 떠난 비트코인 시장⋯CZ는 한 달간 분할 매수(종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1175932?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796672838000
-    },
-    {
-      "title": "이탈리아 재무장관 “미 빅테크 AI 대출 급증, 2008년 금융위기 재판 위험”",
-      "link": "https://www.blockmedia.co.kr/archives/1175929?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796672008000
-    },
-    {
-      "title": "지캐시, 48시간 내 양자내성 테스트넷 출시…NU8 착수",
-      "link": "https://www.blockmedia.co.kr/archives/1175925?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796671164000
     },
     {
       "title": "What do you actually own when you buy something in a video game?",
