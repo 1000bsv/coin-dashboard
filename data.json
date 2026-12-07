@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T02:01:51.945Z",
+  "updated": "2026-12-07T03:05:58.009Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 8
   },
   "nasdaq": {
-    "price": 26828.75,
-    "chg": -2.66
+    "price": 26839.25,
+    "chg": -2.63
   },
-  "altseason": 67,
+  "altseason": 65,
   "news": [
+    {
+      "title": "소프트뱅크 CDS 585bp로 치솟아…2009년 금융위기 이후 최고",
+      "link": "https://www.blockmedia.co.kr/archives/1175512?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796611989000
+    },
+    {
+      "title": "국민의힘, 거래소 대주주 지분 제한 반대…“사실상 국유화 시도”",
+      "link": "https://www.blockmedia.co.kr/archives/1175497?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796610644000
+    },
     {
       "title": "비트코인 4만달러까지 추락…유명 강세론자들 매도 러시가 방아쇠 됐나",
       "link": "https://www.blockmedia.co.kr/archives/1175478?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1175415?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796599225000
-    },
-    {
-      "title": "美주식 오늘부터 하루 23시간 거래…서학개미 낮에도 엔비디아 사고판다",
-      "link": "https://www.blockmedia.co.kr/archives/1175394?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796598437000
-    },
-    {
-      "title": "美 “이란 인근 F-16 전투기 추락, 이란군 아닌 아군 오인 사격 때문”",
-      "link": "https://www.blockmedia.co.kr/archives/1175384?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796596892000
     },
     {
       "title": "Trump’s $450 million crypto loan from Coinbase, Blockchain.com",
