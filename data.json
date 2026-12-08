@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:34:39.139Z",
+  "updated": "2026-12-08T03:40:29.779Z",
   "fng": {
     "value": 7,
     "label": "Extreme Fear",
@@ -7,11 +7,29 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26554.75,
-    "chg": -3.14
+    "price": 26609.5,
+    "chg": -2.94
   },
-  "altseason": 61,
+  "altseason": 63,
   "news": [
+    {
+      "title": "돌아온 젠슨 황, 또 물러나나…칼시서 ‘1년 안 퇴진 확률’ 50% 돌파",
+      "link": "https://www.blockmedia.co.kr/archives/1176100?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796700656000
+    },
+    {
+      "title": "월가 은행은 “독자 블록체인 구축”, 코인업계는 “돈 안 돼”",
+      "link": "https://www.blockmedia.co.kr/archives/1176086?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796699741000
+    },
+    {
+      "title": "오픈AI·앤트로픽, 현대 수학 난제 ‘4차원 푸앵카레 추측’ 반증…외부 검증도 통과",
+      "link": "https://www.blockmedia.co.kr/archives/1176083?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796697796000
+    },
     {
       "title": "AI 투자發 강달러의 역설…빅테크·비트코인 동반 하락 부추긴다",
       "link": "https://www.blockmedia.co.kr/archives/1176087?utm_source=general&utm_medium=rss",
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1176020?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796687498000
-    },
-    {
-      "title": "[코인시황] 비트코인, 20% 폭락 뒤 4.7만달러 회복…美 추가 긴축 경계는 여전",
-      "link": "https://www.blockmedia.co.kr/archives/1176002?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796685378000
-    },
-    {
-      "title": "빅테크가 돈 빨아들이자 국채시장도 비상…BIS “각국 정부 조달 비용 우려”",
-      "link": "https://www.blockmedia.co.kr/archives/1175973?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796684752000
-    },
-    {
-      "title": "[개장 전 시그널] 현대차 무기한 선물 0.9% 하락…오늘 시초가 방향은",
-      "link": "https://www.blockmedia.co.kr/archives/1175984?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796684341000
     },
     {
       "title": "What do you actually own when you buy something in a video game?",
