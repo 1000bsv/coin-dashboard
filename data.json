@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:51:50.047Z",
+  "updated": "2026-12-08T16:56:01.876Z",
   "fng": {
     "value": 7,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26520.5,
-    "chg": -4.11
+    "price": 26550.25,
+    "chg": -4
   },
-  "altseason": 65,
+  "altseason": 67,
   "news": [
+    {
+      "title": "연준 결정 앞두고 거래소 BTC 2024년 수준 폭증⋯매도 압력 경보",
+      "link": "https://www.blockmedia.co.kr/archives/1176434?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796746143000
+    },
     {
       "title": "FOMC 앞두고 반등한 비트코인⋯4만7000달러 사수",
       "link": "https://www.blockmedia.co.kr/archives/1176392?utm_source=general&utm_medium=rss",
@@ -59,12 +65,6 @@
       "link": "https://coingeek.com/ai-agents-need-spending-policies-not-just-wallets/",
       "source": "Coingeek",
       "ts": 1796731200000
-    },
-    {
-      "title": "비트코인 미결제약정 급감에 숏 스퀴즈 기대감…복병은 ‘고래 매도 압력’",
-      "link": "https://www.blockmedia.co.kr/archives/1176107?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796729403000
     },
     {
       "title": "S.Korea, Kazakhstan split on tax; Stablecoins boost dollar",
