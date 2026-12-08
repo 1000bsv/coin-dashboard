@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T03:40:29.779Z",
+  "updated": "2026-12-08T04:41:57.168Z",
   "fng": {
     "value": 7,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26609.5,
-    "chg": -2.94
+    "price": 26634.25,
+    "chg": -2.85
   },
   "altseason": 63,
   "news": [
+    {
+      "title": "이더리움 재단 “BN254 암호체계 안전하지 않아”…토네이도캐시 5000억원 유출",
+      "link": "https://www.blockmedia.co.kr/archives/1176129?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796704558000
+    },
+    {
+      "title": "아담 백 “비트코인 2028년 양자내성 서명 도입 가능”…탭루트 v2 구상 공개",
+      "link": "https://www.blockmedia.co.kr/archives/1176121?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796703195000
+    },
     {
       "title": "돌아온 젠슨 황, 또 물러나나…칼시서 ‘1년 안 퇴진 확률’ 50% 돌파",
       "link": "https://www.blockmedia.co.kr/archives/1176100?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1176035?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796691554000
-    },
-    {
-      "title": "[개장시황] 코스피, 美 AI주 약세에 하락 출발…삼전·하이닉스 동반 하락",
-      "link": "https://www.blockmedia.co.kr/archives/1176042?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796688654000
-    },
-    {
-      "title": "美 국무부, 해킹에 글로벌 결제망 가동 중단…해외 공관 송금 차질",
-      "link": "https://www.blockmedia.co.kr/archives/1176020?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796687498000
     },
     {
       "title": "What do you actually own when you buy something in a video game?",
