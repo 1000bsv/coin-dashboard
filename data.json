@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:56:01.876Z",
+  "updated": "2026-12-08T17:48:36.186Z",
   "fng": {
     "value": 7,
     "label": "Extreme Fear",
@@ -7,10 +7,10 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26550.25,
-    "chg": -4
+    "price": 26653.25,
+    "chg": -3.63
   },
-  "altseason": 67,
+  "altseason": 65,
   "news": [
     {
       "title": "연준 결정 앞두고 거래소 BTC 2024년 수준 폭증⋯매도 압력 경보",
