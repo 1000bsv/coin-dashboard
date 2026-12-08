@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:03:49.365Z",
+  "updated": "2026-12-08T09:16:00.806Z",
   "fng": {
     "value": 7,
     "label": "Extreme Fear",
@@ -7,16 +7,40 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26690.25,
-    "chg": -3.49
+    "price": 26727.75,
+    "chg": -3.36
   },
-  "altseason": 65,
+  "altseason": 63,
   "news": [
+    {
+      "title": "[퇴근길시황] ‘이차전지 랠리’ 코스피 2% 반등⋯비트코인 4만7000달러·공포지수 3점",
+      "link": "https://www.blockmedia.co.kr/archives/1176274?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796720438000
+    },
+    {
+      "title": "수이, 양자내성 거래 메인넷 도입 ‘초읽기’…활성화 코드 반영",
+      "link": "https://www.blockmedia.co.kr/archives/1176234?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796719500000
+    },
+    {
+      "title": "1980억달러 규모 AI 데이터센터 사업 차질…메타·아마존·MS 결국 물러섰다",
+      "link": "https://www.blockmedia.co.kr/archives/1176165?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796717788000
+    },
     {
       "title": "양자컴퓨터발 ‘교체 쇼크’…JP모건 “미국 기업 서버 40% 이상 손봐야”",
       "link": "https://www.blockmedia.co.kr/archives/1176218?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796716823000
+    },
+    {
+      "title": "True Bitcoin SV: How a forex trader found his way back to Bitcoin",
+      "link": "https://coingeek.com/true-bitcoin-sv-how-a-forex-trader-found-his-way-back-to-bitcoin/",
+      "source": "Coingeek",
+      "ts": 1796716800000
     },
     {
       "title": "GPU 담보대출 2250억달러 시장 열린다⋯AI 인프라 금융 부상",
@@ -41,24 +65,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1176223?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796712710000
-    },
-    {
-      "title": "코인베이스, 비트코인 양자내성암호 연구에 100만달러 지원",
-      "link": "https://www.blockmedia.co.kr/archives/1176187?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796711611000
-    },
-    {
-      "title": "비트코인 ETF 순유입 전환, 2.1억달러 흡수…이더리움은 15거래일째 ‘썰물’",
-      "link": "https://www.blockmedia.co.kr/archives/1176188?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796711450000
-    },
-    {
-      "title": "비탈릭 “내년 6월까지 양자내성 영지식증명 도입하자”…이더리움 업그레이드 가속",
-      "link": "https://www.blockmedia.co.kr/archives/1176180?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796709614000
     },
     {
       "title": "What do you actually own when you buy something in a video game?",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/south-korea-education-in-peril-amid-ai-exam-cheating-uproar/",
       "source": "Coingeek",
       "ts": 1796364000000
-    },
-    {
-      "title": "Russian stock exchange crypto trading debut a dudnik",
-      "link": "https://coingeek.com/russian-stock-exchange-crypto-trading-debut-a-dudnik/",
-      "source": "Coingeek",
-      "ts": 1796299200000
     }
   ]
 }
