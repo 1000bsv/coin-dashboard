@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T13:49:44.461Z",
+  "updated": "2026-12-08T14:52:23.160Z",
   "fng": {
     "value": 7,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26614,
-    "chg": -3.77
+    "price": 26682.5,
+    "chg": -3.52
   },
   "altseason": 65,
   "news": [
+    {
+      "title": "테더, 써클의 디파이 시장 입지 넘본다⋯에테나 투자 추진",
+      "link": "https://www.blockmedia.co.kr/archives/1176370?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796740160000
+    },
+    {
+      "title": "오스트리아, 쿠코인 영업 금지⋯쿠코인 법적 대응",
+      "link": "https://www.blockmedia.co.kr/archives/1176360?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796738304000
+    },
     {
       "title": "AI 성장 신뢰 흔들린다⋯기술주 밸류에이션 급락",
       "link": "https://www.blockmedia.co.kr/archives/1176356?utm_source=general&utm_medium=rss",
@@ -55,22 +67,10 @@
       "ts": 1796725810000
     },
     {
-      "title": "비트코인 반등의 함정?…고래 22만개 이탈에 “3만6000달러 추락” 경고",
-      "link": "https://www.blockmedia.co.kr/archives/1176247?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796724043000
-    },
-    {
       "title": "S.Korea, Kazakhstan split on tax; Stablecoins boost dollar",
       "link": "https://coingeek.com/s-korea-kazakhstan-split-on-tax-stablecoins-boost-dollar/",
       "source": "Coingeek",
       "ts": 1796724000000
-    },
-    {
-      "title": "[퇴근길시황] ‘이차전지 랠리’ 코스피 2% 반등⋯비트코인 4만7000달러·공포지수 3점",
-      "link": "https://www.blockmedia.co.kr/archives/1176274?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796720438000
     },
     {
       "title": "True Bitcoin SV: How a forex trader found his way back to Bitcoin",
