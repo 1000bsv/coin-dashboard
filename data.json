@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T19:50:18.641Z",
+  "updated": "2026-12-08T20:42:03.881Z",
   "fng": {
     "value": 7,
     "label": "Extreme Fear",
@@ -7,11 +7,35 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26691.25,
-    "chg": -3.49
+    "price": 26741.25,
+    "chg": -3.31
   },
-  "altseason": 67,
+  "altseason": 65,
   "news": [
+    {
+      "title": "머스크 “AI·로봇이 부의 판도 바꾼다”…누구나 부유층보다 나은 삶 누릴 것",
+      "link": "https://www.blockmedia.co.kr/archives/1176528?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796761878000
+    },
+    {
+      "title": "디파이 대출, 무법시대 끝나나⋯2027년 월가식 리스크 관리 본격화",
+      "link": "https://www.blockmedia.co.kr/archives/1176530?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796761361000
+    },
+    {
+      "title": "양자내성 추진·ETF 유입⋯비트코인 5만달러 시험대",
+      "link": "https://www.blockmedia.co.kr/archives/1176527?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796760650000
+    },
+    {
+      "title": "“암호 해독 막는다” 앤트로픽, 차세대 암호·수학 연구 전면 금지",
+      "link": "https://www.blockmedia.co.kr/archives/1176521?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796759914000
+    },
     {
       "title": "AI 보안 우려에 디지털자산 떠난 기요사키⋯ “사실 바뀌면 다시 투자”",
       "link": "https://www.blockmedia.co.kr/archives/1176514?utm_source=general&utm_medium=rss",
@@ -35,30 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1176468?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796757021000
-    },
-    {
-      "title": "“총격 수개월 전 위험 파악했다”⋯ 오픈AI, 챗GPT 경고 방치 논란-WSJ",
-      "link": "https://www.blockmedia.co.kr/archives/1176456?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796756821000
-    },
-    {
-      "title": "월가 공룡들, 내년 키워드로 ‘토큰화·스테이블코인’ 제시",
-      "link": "https://www.blockmedia.co.kr/archives/1176444?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796756757000
-    },
-    {
-      "title": "트럼프 집권 직후 SEC, ‘월드리버티’ 예비조사 종결⋯민주당 반발",
-      "link": "https://www.blockmedia.co.kr/archives/1176492?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796756704000
-    },
-    {
-      "title": "미국 5개주, 앤트로픽 지수 편입 연기 요구⋯스페이스X 변동성 우려-로이터",
-      "link": "https://www.blockmedia.co.kr/archives/1176442?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796756595000
     },
     {
       "title": "AI agents need spending policies, not just wallets",
