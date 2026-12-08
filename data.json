@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:44:53.673Z",
+  "updated": "2026-12-08T19:50:18.641Z",
   "fng": {
     "value": 7,
     "label": "Extreme Fear",
@@ -7,58 +7,58 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26653.5,
-    "chg": -3.63
+    "price": 26691.25,
+    "chg": -3.49
   },
-  "altseason": 69,
+  "altseason": 67,
   "news": [
     {
-      "title": "증시 상승에도 디지털자산은 약세⋯연준 금리 경계감",
-      "link": "https://www.blockmedia.co.kr/archives/1176481?utm_source=general&utm_medium=rss",
+      "title": "AI 보안 우려에 디지털자산 떠난 기요사키⋯ “사실 바뀌면 다시 투자”",
+      "link": "https://www.blockmedia.co.kr/archives/1176514?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796752537000
+      "ts": 1796759277000
     },
     {
-      "title": "연준 결정 앞두고 거래소 BTC 2024년 수준 폭증⋯매도 압력 경보",
-      "link": "https://www.blockmedia.co.kr/archives/1176434?utm_source=general&utm_medium=rss",
+      "title": "양자보안 공포부터 엔비디아 스캔들까지⋯무기한선물 시장 달군 5개 자산",
+      "link": "https://www.blockmedia.co.kr/archives/1176509?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796746143000
+      "ts": 1796758246000
     },
     {
-      "title": "FOMC 앞두고 반등한 비트코인⋯4만7000달러 사수",
-      "link": "https://www.blockmedia.co.kr/archives/1176392?utm_source=general&utm_medium=rss",
+      "title": "갤럭시-UBS, 비트코인 현금화 없이 ETP 전환 지원",
+      "link": "https://www.blockmedia.co.kr/archives/1176505?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796742141000
+      "ts": 1796757451000
     },
     {
-      "title": "테더, 써클의 디파이 시장 입지 넘본다⋯에테나 투자 추진",
-      "link": "https://www.blockmedia.co.kr/archives/1176370?utm_source=general&utm_medium=rss",
+      "title": "“양자컴퓨터보다 AI가 먼저 암호 깬다”⋯MS, 보안법 마련 촉구",
+      "link": "https://www.blockmedia.co.kr/archives/1176468?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796740160000
+      "ts": 1796757021000
     },
     {
-      "title": "오스트리아, 쿠코인 영업 금지⋯쿠코인 법적 대응",
-      "link": "https://www.blockmedia.co.kr/archives/1176360?utm_source=general&utm_medium=rss",
+      "title": "“총격 수개월 전 위험 파악했다”⋯ 오픈AI, 챗GPT 경고 방치 논란-WSJ",
+      "link": "https://www.blockmedia.co.kr/archives/1176456?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796738304000
+      "ts": 1796756821000
     },
     {
-      "title": "AI 성장 신뢰 흔들린다⋯기술주 밸류에이션 급락",
-      "link": "https://www.blockmedia.co.kr/archives/1176356?utm_source=general&utm_medium=rss",
+      "title": "월가 공룡들, 내년 키워드로 ‘토큰화·스테이블코인’ 제시",
+      "link": "https://www.blockmedia.co.kr/archives/1176444?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796737237000
+      "ts": 1796756757000
     },
     {
-      "title": "엔비디아, 회계보고서 추가 연기 가능성⋯젠슨 황 피소",
-      "link": "https://www.blockmedia.co.kr/archives/1176344?utm_source=general&utm_medium=rss",
+      "title": "트럼프 집권 직후 SEC, ‘월드리버티’ 예비조사 종결⋯민주당 반발",
+      "link": "https://www.blockmedia.co.kr/archives/1176492?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796736327000
+      "ts": 1796756704000
     },
     {
-      "title": "비트코인 4분기 43% 하락⋯달러 강세에 바닥론 흔들",
-      "link": "https://www.blockmedia.co.kr/archives/1176334?utm_source=general&utm_medium=rss",
+      "title": "미국 5개주, 앤트로픽 지수 편입 연기 요구⋯스페이스X 변동성 우려-로이터",
+      "link": "https://www.blockmedia.co.kr/archives/1176442?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1796735387000
+      "ts": 1796756595000
     },
     {
       "title": "AI agents need spending policies, not just wallets",
