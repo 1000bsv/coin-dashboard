@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T10:27:25.705Z",
+  "updated": "2026-12-09T12:02:07.281Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 7
   },
   "nasdaq": {
-    "price": 26419.75,
-    "chg": -1.92
+    "price": 26468,
+    "chg": -1.74
   },
-  "altseason": 61,
+  "altseason": 59,
   "news": [
+    {
+      "title": "“다음 강세장엔 10개 코인만 뜬다”…비트와이즈가 꼽은 유망주는",
+      "link": "https://www.blockmedia.co.kr/archives/1176631?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796814143000
+    },
     {
       "title": "코인 가격은 폭락했지만 산업은 성장했다…2027년 돈이 몰릴 5대 분야",
       "link": "https://www.blockmedia.co.kr/archives/1176633?utm_source=general&utm_medium=rss",
@@ -65,12 +71,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1176831?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796799010000
-    },
-    {
-      "title": "“비트코인 띄우며 돈 벌더니 본인은 팔았다” …KOL의 민낯",
-      "link": "https://www.blockmedia.co.kr/archives/1176810?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796798225000
     },
     {
       "title": "Asia Pacific consumers shop smarter, welcome new technologies in the shopping season: Visa’s holiday spending shift survey",
