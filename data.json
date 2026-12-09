@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:49:16.332Z",
+  "updated": "2026-12-09T21:55:54.396Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,41 @@
     "prev": 7
   },
   "nasdaq": {
-    "price": 26526,
-    "chg": -1.53
+    "price": 26974.75,
+    "chg": 0.14
   },
-  "altseason": 55,
+  "altseason": 51,
   "news": [
+    {
+      "title": "[뉴욕 금·채권·달러] 연준 금리 인상에도 국채금리·달러 하락…금값 상승",
+      "link": "https://www.blockmedia.co.kr/archives/1177176?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796852796000
+    },
+    {
+      "title": "[뉴욕증시 마감] 연준 추가 금리 인상 예고에도 낙폭 만회⋯나스닥 0.16% 상승",
+      "link": "https://www.blockmedia.co.kr/archives/1177169?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796850847000
+    },
+    {
+      "title": "“비트코인 죽었다더니”…5만달러 회복에 윙클보스 “어느 때보다 살아있다”",
+      "link": "https://www.blockmedia.co.kr/archives/1177165?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796850634000
+    },
+    {
+      "title": "[속보] 비트코인, 5만달러선 재탈환",
+      "link": "https://www.blockmedia.co.kr/archives/1177161?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796849928000
+    },
+    {
+      "title": "[뉴욕 코인시황/마감] 비트코인 4% 반등…5만달러 문턱서 제동",
+      "link": "https://www.blockmedia.co.kr/archives/1177158?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796849670000
+    },
     {
       "title": "미 연준 만장일치 금리 인상…내년 금리 전망 4.6%로 상향(종합)",
       "link": "https://www.blockmedia.co.kr/archives/1177151?utm_source=general&utm_medium=rss",
@@ -29,36 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1177127?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796846221000
-    },
-    {
-      "title": "[속보] 워시 “사이버 문제 현재 가장 중요한 문제, 악의적인 행위자들의 위험행동을 경계하고 있다”",
-      "link": "https://www.blockmedia.co.kr/archives/1177125?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796846042000
-    },
-    {
-      "title": "[속보] 워시 “주기적으로 대통령과 소통하고 있다”",
-      "link": "https://www.blockmedia.co.kr/archives/1177123?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796845609000
-    },
-    {
-      "title": "[속보] 워시 “나는 대통령의 이메일 받지 못했다. 그 말에 대해선 할말 없다. 현재 대통령과의 관계는 좋다”",
-      "link": "https://www.blockmedia.co.kr/archives/1177121?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796845568000
-    },
-    {
-      "title": "[속보] 워시 “태스크포스 조사결과 몇 주안에 받을 것”",
-      "link": "https://www.blockmedia.co.kr/archives/1177119?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796845448000
-    },
-    {
-      "title": "[속보] 워시 “전반적인 재정여건이 악화됐다고 보기는 어려워”",
-      "link": "https://www.blockmedia.co.kr/archives/1177117?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796845378000
     },
     {
       "title": "KuCoin protests inclusion in EU sanctions package",
