@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T00:37:10.822Z",
+  "updated": "2026-12-09T02:00:52.732Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,29 @@
     "prev": 7
   },
   "nasdaq": {
-    "price": 26683.75,
-    "chg": -3.52
+    "price": 26610,
+    "chg": -3.78
   },
   "altseason": 71,
   "news": [
+    {
+      "title": "달러인덱스 104.4선 등락… “美 금리 인상 선반영, 추가 상승 여력 제한”",
+      "link": "https://www.blockmedia.co.kr/archives/1176673?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796780485000
+    },
+    {
+      "title": "스트래티지 “비트코인 양자내성 전환, 빨라야 내년 6월…휴면 물량 처리가 난제”",
+      "link": "https://www.blockmedia.co.kr/archives/1176616?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796780001000
+    },
+    {
+      "title": "게임스톱, 비트코인 전량 처분…3분기 3억2870만달러 현금화",
+      "link": "https://www.blockmedia.co.kr/archives/1176594?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796777800000
+    },
     {
       "title": "[개장시황] 코스피, FOMC 앞두고 1%대 하락 출발…삼전·하이닉스 약세",
       "link": "https://www.blockmedia.co.kr/archives/1176620?utm_source=general&utm_medium=rss",
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1176591?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796769894000
-    },
-    {
-      "title": "[개장 전 시그널] SK하이닉스 무기한 선물 1.7% 하락…9일 시초가 방향은",
-      "link": "https://www.blockmedia.co.kr/archives/1176587?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796769786000
-    },
-    {
-      "title": "美 연준 0.25%p 금리 인상 유력…시장의 시선은 내년 점도표와 워시의 입에",
-      "link": "https://www.blockmedia.co.kr/archives/1176573?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796769359000
-    },
-    {
-      "title": "영국, USDC 증권 결제 허용…스테이블코인 제도권 금융 진입 확대",
-      "link": "https://www.blockmedia.co.kr/archives/1176552?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796768221000
     },
     {
       "title": "AI agents need spending policies, not just wallets",
