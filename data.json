@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T20:19:47.283Z",
+  "updated": "2026-12-10T21:44:23.256Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,41 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26095,
-    "chg": -1.49
+    "price": 25951,
+    "chg": -2.04
   },
-  "altseason": 67,
+  "altseason": 69,
   "news": [
+    {
+      "title": "잭 말러스 “강달러 오래 못 간다”…내년 비트코인 반등할 것",
+      "link": "https://www.blockmedia.co.kr/archives/1177681?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796938686000
+    },
+    {
+      "title": "“비트코인 장기 수익률, 금 앞선다”던 JP모건…내년 전망엔 AI주·금만",
+      "link": "https://www.blockmedia.co.kr/archives/1177678?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796937329000
+    },
+    {
+      "title": "[뉴욕증시 마감] AI 투자 위축·고물가 긴축 공포에 일제히 하락⋯다우 1580P↓",
+      "link": "https://www.blockmedia.co.kr/archives/1177682?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796937189000
+    },
+    {
+      "title": "[뉴욕 코인시황/마감] 미 긴축·고물가 부담에 비트코인 4만7000달러선 후퇴",
+      "link": "https://www.blockmedia.co.kr/archives/1177671?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796935699000
+    },
+    {
+      "title": "양자컴퓨터 우려에 비트코인 60만개 새 주소로…바이낸스·업비트가 90%",
+      "link": "https://www.blockmedia.co.kr/archives/1177668?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796935643000
+    },
     {
       "title": "트럼프 “연준이 증시 2조3000억달러 날렸다⋯금리 정책 제정신 아냐”",
       "link": "https://www.blockmedia.co.kr/archives/1177658?utm_source=general&utm_medium=rss",
@@ -29,36 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1177651?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796931240000
-    },
-    {
-      "title": "로빈후드, 코인 무기한선물 확대⋯CME·CFTC 소송 결과 촉각",
-      "link": "https://www.blockmedia.co.kr/archives/1177649?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796930462000
-    },
-    {
-      "title": "트럼프 일가의 디파이 사업 구조 드러나⋯예금·대출·이자 수익 동시에",
-      "link": "https://www.blockmedia.co.kr/archives/1177641?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796930251000
-    },
-    {
-      "title": "엔비디아 보증·IPO 지연에 발목 잡힌 엔스케일⋯미 데이터센터 중단-블룸버그",
-      "link": "https://www.blockmedia.co.kr/archives/1177636?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796930121000
-    },
-    {
-      "title": "미 OCC 이어 FDIC도 스테이블코인 규정 확정⋯미 제도화 막바지",
-      "link": "https://www.blockmedia.co.kr/archives/1177619?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796929938000
-    },
-    {
-      "title": "스트래티지·스트라이브 “비트코인 양자 위협에 시장 과잉 반응”",
-      "link": "https://www.blockmedia.co.kr/archives/1177617?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796929849000
     },
     {
       "title": "Europe hates USD stablecoins; Circle not liable for fat-finger folly",
