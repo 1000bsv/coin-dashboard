@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T06:30:46.911Z",
+  "updated": "2026-12-10T08:55:37.821Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,59 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26582.25,
-    "chg": 0.35
+    "price": 26520,
+    "chg": 0.11
   },
   "altseason": 67,
   "news": [
+    {
+      "title": "드래곤플라이 캐피털 “AI발 암호체계 위협, AI로 대응해야”",
+      "link": "https://www.blockmedia.co.kr/archives/1177449?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796892020000
+    },
+    {
+      "title": "Crypto coming to your 401(k); OCC chief begs for compliance",
+      "link": "https://coingeek.com/crypto-coming-to-your-401k-occ-chief-begs-for-compliance/",
+      "source": "Coingeek",
+      "ts": 1796889600000
+    },
+    {
+      "title": "日 리믹스포인트, 비트코인 10억엔어치 매입 이어 최대 5억엔 더 산다",
+      "link": "https://www.blockmedia.co.kr/archives/1177399?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796888247000
+    },
+    {
+      "title": "테더 “초과준비금 60억달러 이상”…갤럭시, 재무건전성 악화 과대평가했나",
+      "link": "https://www.blockmedia.co.kr/archives/1177424?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796888116000
+    },
+    {
+      "title": "비트코인·이더리움 ETF에 1.8억달러 순유입⋯피델리티·블랙록 ‘쌍끌이’",
+      "link": "https://www.blockmedia.co.kr/archives/1177432?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796888100000
+    },
+    {
+      "title": "비탈릭 “100년간 바꾸지 않을 암호체계 만들자”…이더리움, 128비트 넘어 보안 강화",
+      "link": "https://www.blockmedia.co.kr/archives/1177405?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796886956000
+    },
+    {
+      "title": "크립토퀀트 “비트코인 ‘양자 방패’ 구축 2027년 넘길 수도”⋯업계 공동 대응",
+      "link": "https://www.blockmedia.co.kr/archives/1177382?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796886055000
+    },
+    {
+      "title": "[마감시황] 삼성전자·SK하이닉스 강세에 코스피 1.71% 상승…5351 마감",
+      "link": "https://www.blockmedia.co.kr/archives/1177413?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796885069000
+    },
     {
       "title": "삼성전자, 美 데이터센터 냉각업체 19조원에 인수…역대 최대 M&A",
       "link": "https://www.blockmedia.co.kr/archives/1177294?utm_source=general&utm_medium=rss",
@@ -19,52 +67,10 @@
       "ts": 1796883901000
     },
     {
-      "title": "“이번엔 진짜?” 비트코인, 4년 만에 ‘바닥 신호’ 떴다⋯역사상 네 번째",
-      "link": "https://www.blockmedia.co.kr/archives/1177381?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796883403000
-    },
-    {
       "title": "Nvidia loses $1T as Apple tops 2026 market value gains",
       "link": "https://coingeek.com/nvidia-loses-1t-as-apple-tops-2026-market-value-gains/",
       "source": "Coingeek",
       "ts": 1796882400000
-    },
-    {
-      "title": "비트코인 4만달러 추락 예측한 분석가 “2029년 16만달러 간다”",
-      "link": "https://www.blockmedia.co.kr/archives/1177309?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796881554000
-    },
-    {
-      "title": "제타체인, 솔라나 기반 AI 금융 앱 ‘제타랩스’ 출시⋯ZETA 이전 추진",
-      "link": "https://www.blockmedia.co.kr/archives/1177376?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796881220000
-    },
-    {
-      "title": "‘다이먼의 2인자’ JP모건 떠난다…퇴직 앞두고 보너스는 1500억원대",
-      "link": "https://www.blockmedia.co.kr/archives/1177311?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796880680000
-    },
-    {
-      "title": "루미스 의원, 비트코인 하드포크 대비 ‘HOLD 법안’ 발의…”ETF 운용사 자산 처분 제한”",
-      "link": "https://www.blockmedia.co.kr/archives/1177348?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796879403000
-    },
-    {
-      "title": "“양자컴퓨터 없이도 암호 해독”…앤트로픽, 공격 비용 수억~수십억달러 추산",
-      "link": "https://www.blockmedia.co.kr/archives/1177276?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796878363000
-    },
-    {
-      "title": "비트코인, 직전 사이클 고점보다 41% 하락…“역대급 할인 구간”",
-      "link": "https://www.blockmedia.co.kr/archives/1177278?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796874302000
     },
     {
       "title": "KuCoin protests inclusion in EU sanctions package",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/ai-agents-need-spending-policies-not-just-wallets/",
       "source": "Coingeek",
       "ts": 1796731200000
-    },
-    {
-      "title": "S.Korea, Kazakhstan split on tax; Stablecoins boost dollar",
-      "link": "https://coingeek.com/s-korea-kazakhstan-split-on-tax-stablecoins-boost-dollar/",
-      "source": "Coingeek",
-      "ts": 1796724000000
     }
   ]
 }
