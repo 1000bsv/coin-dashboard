@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T17:43:19.212Z",
+  "updated": "2026-12-10T18:57:41.319Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26310.75,
-    "chg": -0.68
+    "price": 26103,
+    "chg": -1.46
   },
   "altseason": 67,
   "news": [
+    {
+      "title": "비트코인 4만7000달러·다우 1258P 하락⋯미 긴축·AI 우려에 투매",
+      "link": "https://www.blockmedia.co.kr/archives/1177631?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796926295000
+    },
     {
       "title": "젠슨 황 세 번째 미 의회 출석⋯하원 정보위 ‘중국 스파이’ 추궁",
       "link": "https://www.blockmedia.co.kr/archives/1177607?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1177526?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796908402000
-    },
-    {
-      "title": "2009~2010년 채굴된 비트코인 1.98만개 이동시킨 ‘초창기 고래’ 정체는",
-      "link": "https://www.blockmedia.co.kr/archives/1177347?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796905844000
     },
     {
       "title": "Europe hates USD stablecoins; Circle not liable for fat-finger folly",
