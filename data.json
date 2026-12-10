@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T08:55:37.821Z",
+  "updated": "2026-12-10T10:37:03.616Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,53 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26520,
-    "chg": 0.11
+    "price": 26618.25,
+    "chg": 0.48
   },
   "altseason": 67,
   "news": [
+    {
+      "title": "“양자컴퓨터 공포, 되레 비트코인 호재 될 수도”⋯비트와이즈의 역발상",
+      "link": "https://www.blockmedia.co.kr/archives/1177297?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796898609000
+    },
+    {
+      "title": "[종합] 헌정 첫 대법원장 탄핵소추 가결…조희대, 소추 사유 전면 부인",
+      "link": "https://www.blockmedia.co.kr/archives/1177502?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796897039000
+    },
+    {
+      "title": "프랑스, 개인 지갑도 규제한다⋯디지털자산 5만유로 초과 시 신고 의무화 추진",
+      "link": "https://www.blockmedia.co.kr/archives/1177463?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796896839000
+    },
+    {
+      "title": "Remittances face bigger challenge beyond money transfer",
+      "link": "https://coingeek.com/remittances-face-bigger-challenge-beyond-money-transfer/",
+      "source": "Coingeek",
+      "ts": 1796896800000
+    },
+    {
+      "title": "[상보] 사상 첫 ‘대법원장 탄핵안’ 국회 통과… 조희대, 곧 대국민 입장 발표",
+      "link": "https://www.blockmedia.co.kr/archives/1177495?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796894703000
+    },
+    {
+      "title": "[퇴근길시황] ‘반도체 훈풍’ 코스피 5300선 탈환⋯비트코인 5만달러 회복 불발",
+      "link": "https://www.blockmedia.co.kr/archives/1177476?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796893400000
+    },
+    {
+      "title": "미국 하원, 고위 공직자 주식 매수 금지법 통과…디지자산·예측시장은 제외",
+      "link": "https://www.blockmedia.co.kr/archives/1177458?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796893209000
+    },
     {
       "title": "드래곤플라이 캐피털 “AI발 암호체계 위협, AI로 대응해야”",
       "link": "https://www.blockmedia.co.kr/archives/1177449?utm_source=general&utm_medium=rss",
@@ -29,42 +71,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1177399?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796888247000
-    },
-    {
-      "title": "테더 “초과준비금 60억달러 이상”…갤럭시, 재무건전성 악화 과대평가했나",
-      "link": "https://www.blockmedia.co.kr/archives/1177424?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796888116000
-    },
-    {
-      "title": "비트코인·이더리움 ETF에 1.8억달러 순유입⋯피델리티·블랙록 ‘쌍끌이’",
-      "link": "https://www.blockmedia.co.kr/archives/1177432?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796888100000
-    },
-    {
-      "title": "비탈릭 “100년간 바꾸지 않을 암호체계 만들자”…이더리움, 128비트 넘어 보안 강화",
-      "link": "https://www.blockmedia.co.kr/archives/1177405?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796886956000
-    },
-    {
-      "title": "크립토퀀트 “비트코인 ‘양자 방패’ 구축 2027년 넘길 수도”⋯업계 공동 대응",
-      "link": "https://www.blockmedia.co.kr/archives/1177382?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796886055000
-    },
-    {
-      "title": "[마감시황] 삼성전자·SK하이닉스 강세에 코스피 1.71% 상승…5351 마감",
-      "link": "https://www.blockmedia.co.kr/archives/1177413?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796885069000
-    },
-    {
-      "title": "삼성전자, 美 데이터센터 냉각업체 19조원에 인수…역대 최대 M&A",
-      "link": "https://www.blockmedia.co.kr/archives/1177294?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796883901000
     },
     {
       "title": "Nvidia loses $1T as Apple tops 2026 market value gains",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/asia-pacific-consumers-shop-smarter-welcome-new-technologies-in-the-shopping-season-visa-holiday-spending-shift-survey/",
       "source": "Coingeek",
       "ts": 1796796000000
-    },
-    {
-      "title": "AI agents need spending policies, not just wallets",
-      "link": "https://coingeek.com/ai-agents-need-spending-policies-not-just-wallets/",
-      "source": "Coingeek",
-      "ts": 1796731200000
     }
   ]
 }
