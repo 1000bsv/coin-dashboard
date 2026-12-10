@@ -1,17 +1,29 @@
 {
-  "updated": "2026-12-09T23:53:57.372Z",
+  "updated": "2026-12-10T01:07:02.125Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
-    "ts": 1796774400000,
-    "prev": 7
+    "ts": 1796860800000,
+    "prev": 5
   },
   "nasdaq": {
-    "price": 27008.75,
-    "chg": 0.26
+    "price": 26864.5,
+    "chg": -0.27
   },
-  "altseason": 59,
+  "altseason": 61,
   "news": [
+    {
+      "title": "코인베이스 CFO “양자컴퓨터 위협 과장…보관 자산 절반 이상 이미 안전”",
+      "link": "https://www.blockmedia.co.kr/archives/1177224?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796863267000
+    },
+    {
+      "title": "[개장시황] 삼성전자 4%·SK하이닉스 6% 급등…코스피, 외국인 매수에 5400선 돌파",
+      "link": "https://www.blockmedia.co.kr/archives/1177227?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796861655000
+    },
     {
       "title": "“첩보영화 방불케 하는 엔비디아 리스크”…월가가 가장 두려워하는 상황",
       "link": "https://www.blockmedia.co.kr/archives/1177194?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1177187?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796855486000
-    },
-    {
-      "title": "2경원 美 퇴직연금 빗장 풀린다…디지털자산 편입 기대(종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1177186?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796854337000
-    },
-    {
-      "title": "비트코인 약세론자도 매수 전환…벤저민 코웬 “지나친 비관론 경계해야”",
-      "link": "https://www.blockmedia.co.kr/archives/1177168?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796854322000
     },
     {
       "title": "KuCoin protests inclusion in EU sanctions package",
