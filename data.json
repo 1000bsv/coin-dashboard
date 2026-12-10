@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T12:16:28.809Z",
+  "updated": "2026-12-10T14:23:30.248Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,47 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26601.25,
-    "chg": 0.42
+    "price": 26533.25,
+    "chg": 0.16
   },
   "altseason": 67,
   "news": [
+    {
+      "title": "미국 물가 예상치 부합에도 긴축 우려 지속⋯비트코인 4.8만달러대(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1177558?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796912468000
+    },
+    {
+      "title": "미국 11월 CPI 3.7% 상승⋯근원 CPI 2.9%로 예상치 부합(상보)",
+      "link": "https://www.blockmedia.co.kr/archives/1177553?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796910977000
+    },
+    {
+      "title": "[속보] 11월 미국 CPI 전년 대비 3.7% 상승⋯예상치 부합",
+      "link": "https://www.blockmedia.co.kr/archives/1177528?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796909980000
+    },
+    {
+      "title": "비트코인 반등에도 하락 베팅 여전⋯미국 CPI에 쏠린 눈",
+      "link": "https://www.blockmedia.co.kr/archives/1177526?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796908402000
+    },
+    {
+      "title": "2009~2010년 채굴된 비트코인 1.98만개 이동시킨 ‘초창기 고래’ 정체는",
+      "link": "https://www.blockmedia.co.kr/archives/1177347?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796905844000
+    },
+    {
+      "title": "Europe hates USD stablecoins; Circle not liable for fat-finger folly",
+      "link": "https://coingeek.com/europe-hates-usd-stablecoins-circle-not-liable-for-fat-finger-folly/",
+      "source": "Coingeek",
+      "ts": 1796904000000
+    },
     {
       "title": "“과거 급락장과 달라” 비트코인 폭락에도 레버리지 오히려 10% 늘었다⋯ 왜?",
       "link": "https://www.blockmedia.co.kr/archives/1177343?utm_source=general&utm_medium=rss",
@@ -31,40 +67,10 @@
       "ts": 1796897039000
     },
     {
-      "title": "프랑스, 개인 지갑도 규제한다⋯디지털자산 5만유로 초과 시 신고 의무화 추진",
-      "link": "https://www.blockmedia.co.kr/archives/1177463?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796896839000
-    },
-    {
       "title": "Remittances face bigger challenge beyond money transfer",
       "link": "https://coingeek.com/remittances-face-bigger-challenge-beyond-money-transfer/",
       "source": "Coingeek",
       "ts": 1796896800000
-    },
-    {
-      "title": "[상보] 사상 첫 ‘대법원장 탄핵안’ 국회 통과… 조희대, 곧 대국민 입장 발표",
-      "link": "https://www.blockmedia.co.kr/archives/1177495?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796894703000
-    },
-    {
-      "title": "[퇴근길시황] ‘반도체 훈풍’ 코스피 5300선 탈환⋯비트코인 5만달러 회복 불발",
-      "link": "https://www.blockmedia.co.kr/archives/1177476?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796893400000
-    },
-    {
-      "title": "미국 하원, 고위 공직자 주식 매수 금지법 통과…디지자산·예측시장은 제외",
-      "link": "https://www.blockmedia.co.kr/archives/1177458?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796893209000
-    },
-    {
-      "title": "드래곤플라이 캐피털 “AI발 암호체계 위협, AI로 대응해야”",
-      "link": "https://www.blockmedia.co.kr/archives/1177449?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796892020000
     },
     {
       "title": "Crypto coming to your 401(k); OCC chief begs for compliance",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/can-philippine-firms-turn-ai-into-a-competitive-edge/",
       "source": "Coingeek",
       "ts": 1796803200000
-    },
-    {
-      "title": "Asia Pacific consumers shop smarter, welcome new technologies in the shopping season: Visa’s holiday spending shift survey",
-      "link": "https://coingeek.com/asia-pacific-consumers-shop-smarter-welcome-new-technologies-in-the-shopping-season-visa-holiday-spending-shift-survey/",
-      "source": "Coingeek",
-      "ts": 1796796000000
     }
   ]
 }
