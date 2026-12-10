@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T01:07:02.125Z",
+  "updated": "2026-12-10T03:00:14.211Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,47 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26864.5,
-    "chg": -0.27
+    "price": 26535.75,
+    "chg": -1.49
   },
-  "altseason": 61,
+  "altseason": 63,
   "news": [
+    {
+      "title": "구글 “비트코인 암호 해독에 양자컴퓨터 13대 필요”…코인베이스·스트래티지 9% 급등(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1177273?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796871416000
+    },
+    {
+      "title": "모건스탠리 “비트코인 내년 8만7000달러 전망…아직 바닥 확인 안 돼”",
+      "link": "https://www.blockmedia.co.kr/archives/1177252?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796869944000
+    },
+    {
+      "title": "바이낸스서 실시간 거래 내역·포지션 정보 노출됐다⋯”수익률 최대 16.3%p 차이”",
+      "link": "https://www.blockmedia.co.kr/archives/1177279?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796868933000
+    },
+    {
+      "title": "한화투자증권, 시큐리타이즈·핀스트리트와 맞손⋯토큰화 상품 발굴",
+      "link": "https://www.blockmedia.co.kr/archives/1177298?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796868701000
+    },
+    {
+      "title": "美 증시에 비트코인·이더리움 3배 레버리지 상품 등장…SEC 규제 우회",
+      "link": "https://www.blockmedia.co.kr/archives/1177239?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796867574000
+    },
+    {
+      "title": "“양자컴퓨터 공포가 기회로”…프랭클린템플턴, 500조달러 시장 주목",
+      "link": "https://www.blockmedia.co.kr/archives/1177236?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796865467000
+    },
     {
       "title": "코인베이스 CFO “양자컴퓨터 위협 과장…보관 자산 절반 이상 이미 안전”",
       "link": "https://www.blockmedia.co.kr/archives/1177224?utm_source=general&utm_medium=rss",
@@ -23,42 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1177227?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796861655000
-    },
-    {
-      "title": "“첩보영화 방불케 하는 엔비디아 리스크”…월가가 가장 두려워하는 상황",
-      "link": "https://www.blockmedia.co.kr/archives/1177194?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796857095000
-    },
-    {
-      "title": "[개장 전 시그널] 현대차 무기한 선물 2.7% 상승…10일 시초가 방향은",
-      "link": "https://www.blockmedia.co.kr/archives/1177209?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796856568000
-    },
-    {
-      "title": "[개장 전 시그널] 삼성전자 무기한 선물 5.2% 상승…10일 시초가 방향은",
-      "link": "https://www.blockmedia.co.kr/archives/1177206?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796856470000
-    },
-    {
-      "title": "젠슨 황 연봉 1달러로 삭감…엔비디아, 다른 임원엔 1500만달러 보너스",
-      "link": "https://www.blockmedia.co.kr/archives/1177200?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796856384000
-    },
-    {
-      "title": "[개장 전 시그널] SK하이닉스 무기한 선물 6.7% 상승…10일 시초가 방향은",
-      "link": "https://www.blockmedia.co.kr/archives/1177203?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796856374000
-    },
-    {
-      "title": "“젠슨 황 논란에 흔들리는 엔비디아”…美 당국 조사에 내부통제 취약점까지",
-      "link": "https://www.blockmedia.co.kr/archives/1177187?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796855486000
     },
     {
       "title": "KuCoin protests inclusion in EU sanctions package",
