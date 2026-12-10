@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:44:23.256Z",
+  "updated": "2026-12-10T22:57:18.215Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,47 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 25951,
-    "chg": -2.04
+    "price": 25933.75,
+    "chg": -2.1
   },
   "altseason": 69,
   "news": [
+    {
+      "title": "[개장 전 시그널] 현대차 무기한 선물 1.5% 하락…11일 시초가 방향은",
+      "link": "https://www.blockmedia.co.kr/archives/1177736?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796943102000
+    },
+    {
+      "title": "[개장 전 시그널] 삼성전자 무기한 선물 3.1% 하락…11일 시초가 방향은",
+      "link": "https://www.blockmedia.co.kr/archives/1177733?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796943014000
+    },
+    {
+      "title": "[개장 전 시그널] SK하이닉스 무기한 선물 3.9% 하락…11일 시초가 방향은",
+      "link": "https://www.blockmedia.co.kr/archives/1177729?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796942942000
+    },
+    {
+      "title": "연준, 금리 너무 올렸나…엔스케일, 450억달러 AI 데이터센터 건설 연기",
+      "link": "https://www.blockmedia.co.kr/archives/1177697?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796941629000
+    },
+    {
+      "title": "엔비디아, AI 서버 공급해도 소유권 갖는다…중국 우회 반출 차단책",
+      "link": "https://www.blockmedia.co.kr/archives/1177691?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796940198000
+    },
+    {
+      "title": "[뉴욕 금·채권·달러] 긴축 공포에 달러 상승·금 3.83% 하락…미 국채는 매수세",
+      "link": "https://www.blockmedia.co.kr/archives/1177695?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796939945000
+    },
     {
       "title": "잭 말러스 “강달러 오래 못 간다”…내년 비트코인 반등할 것",
       "link": "https://www.blockmedia.co.kr/archives/1177681?utm_source=general&utm_medium=rss",
@@ -23,42 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1177678?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796937329000
-    },
-    {
-      "title": "[뉴욕증시 마감] AI 투자 위축·고물가 긴축 공포에 일제히 하락⋯다우 1580P↓",
-      "link": "https://www.blockmedia.co.kr/archives/1177682?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796937189000
-    },
-    {
-      "title": "[뉴욕 코인시황/마감] 미 긴축·고물가 부담에 비트코인 4만7000달러선 후퇴",
-      "link": "https://www.blockmedia.co.kr/archives/1177671?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796935699000
-    },
-    {
-      "title": "양자컴퓨터 우려에 비트코인 60만개 새 주소로…바이낸스·업비트가 90%",
-      "link": "https://www.blockmedia.co.kr/archives/1177668?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796935643000
-    },
-    {
-      "title": "트럼프 “연준이 증시 2조3000억달러 날렸다⋯금리 정책 제정신 아냐”",
-      "link": "https://www.blockmedia.co.kr/archives/1177658?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796932273000
-    },
-    {
-      "title": "미 17개 주 실업보험 전산망 피격⋯급여 지연·고용지표 왜곡 우려",
-      "link": "https://www.blockmedia.co.kr/archives/1177654?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796931992000
-    },
-    {
-      "title": "“심각한 개인적 실수”⋯젠슨 황, 미 하원 비공개 청문회서 안보 오판 인정",
-      "link": "https://www.blockmedia.co.kr/archives/1177651?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796931240000
     },
     {
       "title": "Europe hates USD stablecoins; Circle not liable for fat-finger folly",
