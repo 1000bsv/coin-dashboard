@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T10:37:03.616Z",
+  "updated": "2026-12-10T12:16:28.809Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26618.25,
-    "chg": 0.48
+    "price": 26601.25,
+    "chg": 0.42
   },
   "altseason": 67,
   "news": [
+    {
+      "title": "“과거 급락장과 달라” 비트코인 폭락에도 레버리지 오히려 10% 늘었다⋯ 왜?",
+      "link": "https://www.blockmedia.co.kr/archives/1177343?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796902232000
+    },
     {
       "title": "“양자컴퓨터 공포, 되레 비트코인 호재 될 수도”⋯비트와이즈의 역발상",
       "link": "https://www.blockmedia.co.kr/archives/1177297?utm_source=general&utm_medium=rss",
@@ -65,12 +71,6 @@
       "link": "https://coingeek.com/crypto-coming-to-your-401k-occ-chief-begs-for-compliance/",
       "source": "Coingeek",
       "ts": 1796889600000
-    },
-    {
-      "title": "日 리믹스포인트, 비트코인 10억엔어치 매입 이어 최대 5억엔 더 산다",
-      "link": "https://www.blockmedia.co.kr/archives/1177399?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796888247000
     },
     {
       "title": "Nvidia loses $1T as Apple tops 2026 market value gains",
