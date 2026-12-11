@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T01:22:51.207Z",
+  "updated": "2026-12-11T03:06:58.376Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,29 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 25852.25,
-    "chg": -2.41
+    "price": 25772.75,
+    "chg": -2.71
   },
   "altseason": 61,
   "news": [
+    {
+      "title": "‘금리 인상’ 뿔난 트럼프, 직접 발탁한 워시까지 비판…“연준에 맞설 용기 없어”",
+      "link": "https://www.blockmedia.co.kr/archives/1177820?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796957136000
+    },
+    {
+      "title": "앤스로픽, AI 재앙 위험 높였다…차세대 모델 개발에 ’14일 브레이크’",
+      "link": "https://www.blockmedia.co.kr/archives/1177777?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796954412000
+    },
+    {
+      "title": "캔코어, CNRX 토큰 공개⋯이용자에 5000만개 배정",
+      "link": "https://www.blockmedia.co.kr/archives/1177804?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796954117000
+    },
     {
       "title": "[개장시황] 코스피 장중 4% 급락해 매도 사이드카…삼성전자 5%·SK하이닉스 7%↓",
       "link": "https://www.blockmedia.co.kr/archives/1177772?utm_source=general&utm_medium=rss",
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1177728?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796944751000
-    },
-    {
-      "title": "“비트코인 만든 사토시는 두 사람”…인터넷 방송인 “2주 안에 증거 공개”",
-      "link": "https://www.blockmedia.co.kr/archives/1177702?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796943439000
-    },
-    {
-      "title": "[개장 전 시그널] 현대차 무기한 선물 1.5% 하락…11일 시초가 방향은",
-      "link": "https://www.blockmedia.co.kr/archives/1177736?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796943102000
-    },
-    {
-      "title": "[개장 전 시그널] 삼성전자 무기한 선물 3.1% 하락…11일 시초가 방향은",
-      "link": "https://www.blockmedia.co.kr/archives/1177733?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796943014000
     },
     {
       "title": "Europe hates USD stablecoins; Circle not liable for fat-finger folly",
