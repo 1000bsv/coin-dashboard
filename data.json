@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T14:46:12.439Z",
+  "updated": "2026-12-11T16:21:14.755Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26085.25,
-    "chg": -1.53
+    "price": 26333.75,
+    "chg": -0.59
   },
-  "altseason": 63,
+  "altseason": 67,
   "news": [
+    {
+      "title": "저스틴 선 “소송비 지급 명령”⋯월드리버티 “또 거짓말”",
+      "link": "https://www.blockmedia.co.kr/archives/1178165?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797000513000
+    },
     {
       "title": "지캐시, 양자내성 서명 테스트넷 적용에도 10% 하락",
       "link": "https://www.blockmedia.co.kr/archives/1178140?utm_source=general&utm_medium=rss",
@@ -59,12 +65,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1177854?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796985021000
-    },
-    {
-      "title": "비트코인 ‘장기 투자자’도 움직였다…거래소 유입 비중 10년 만에 최고",
-      "link": "https://www.blockmedia.co.kr/archives/1177985?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796983225000
     },
     {
       "title": "BSV Q3 2026: Best third-quarter performance in 8 years",
