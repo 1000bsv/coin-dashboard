@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T08:25:08.472Z",
+  "updated": "2026-12-11T10:09:17.833Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 25724.75,
-    "chg": -2.89
+    "price": 25874,
+    "chg": -2.33
   },
   "altseason": 63,
   "news": [
+    {
+      "title": "비트코인 ‘장기 투자자’도 움직였다…거래소 유입 비중 10년 만에 최고",
+      "link": "https://www.blockmedia.co.kr/archives/1177985?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796983225000
+    },
+    {
+      "title": "[퇴근길시황] 코스피 5.36% 급락⋯비트코인 4만6000달러 후퇴·공포지수 4점",
+      "link": "https://www.blockmedia.co.kr/archives/1178010?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796979623000
+    },
     {
       "title": "그레이스케일 “무기한 선물, 내년 美 제도권 진입 전망…하이퍼리퀴드 주목”",
       "link": "https://www.blockmedia.co.kr/archives/1177896?utm_source=general&utm_medium=rss",
@@ -59,18 +71,6 @@
       "link": "https://coingeek.com/na-para-bang-alex-eala-gemini-fifa-world-cup-and-more-top-philippines-2026-google-search-trends/",
       "source": "Coingeek",
       "ts": 1796968800000
-    },
-    {
-      "title": "지캐시, 보안 위협 시 거래 일시 중단에 99.9% 찬성…네트워크 통제권 논란",
-      "link": "https://www.blockmedia.co.kr/archives/1177920?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796968709000
-    },
-    {
-      "title": "코스피 4%·나스닥3% 급락, 비트코인 4.7만달러 후퇴…글로벌 금융시장 ‘검은 금요일’",
-      "link": "https://www.blockmedia.co.kr/archives/1177922?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796968697000
     },
     {
       "title": "Europe hates USD stablecoins; Circle not liable for fat-finger folly",
