@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T16:21:14.755Z",
+  "updated": "2026-12-11T17:56:14.190Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26333.75,
-    "chg": -0.59
+    "price": 26431.25,
+    "chg": -0.22
   },
-  "altseason": 67,
+  "altseason": 61,
   "news": [
+    {
+      "title": "일본 SBI, 엑스알피 비축 기업 투자서 57% 손실⋯에버노스 주가 급락",
+      "link": "https://www.blockmedia.co.kr/archives/1178217?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797008539000
+    },
     {
       "title": "저스틴 선 “소송비 지급 명령”⋯월드리버티 “또 거짓말”",
       "link": "https://www.blockmedia.co.kr/archives/1178165?utm_source=general&utm_medium=rss",
@@ -59,12 +65,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1177878?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796988606000
-    },
-    {
-      "title": "코인베이스, 미 워싱턴주 법원 ‘스테이킹 소송’ 승소…400만달러 벌금 무산",
-      "link": "https://www.blockmedia.co.kr/archives/1177854?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796985021000
     },
     {
       "title": "BSV Q3 2026: Best third-quarter performance in 8 years",
