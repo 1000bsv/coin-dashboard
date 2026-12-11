@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T17:56:14.190Z",
+  "updated": "2026-12-11T18:59:52.578Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26431.25,
-    "chg": -0.22
+    "price": 26462.25,
+    "chg": -0.11
   },
-  "altseason": 61,
+  "altseason": 63,
   "news": [
+    {
+      "title": "뉴욕증시 기술주 반등에도 비트코인 4만6000달러대…10주 연속 하락 위기",
+      "link": "https://www.blockmedia.co.kr/archives/1178231?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797011901000
+    },
     {
       "title": "일본 SBI, 엑스알피 비축 기업 투자서 57% 손실⋯에버노스 주가 급락",
       "link": "https://www.blockmedia.co.kr/archives/1178217?utm_source=general&utm_medium=rss",
@@ -59,12 +65,6 @@
       "link": "https://coingeek.com/what-if-every-payment-carried-its-own-contract/",
       "source": "Coingeek",
       "ts": 1796990400000
-    },
-    {
-      "title": "월가 사로잡은 금융 AI ‘로고’…기업가치 8개월 만에 37억달러로",
-      "link": "https://www.blockmedia.co.kr/archives/1177878?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796988606000
     },
     {
       "title": "BSV Q3 2026: Best third-quarter performance in 8 years",
