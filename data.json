@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T04:45:48.823Z",
+  "updated": "2026-12-11T06:26:33.312Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,53 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 25882.5,
-    "chg": -2.3
+    "price": 25781.5,
+    "chg": -2.68
   },
-  "altseason": 63,
+  "altseason": 65,
   "news": [
+    {
+      "title": "Na Para Bang… Alex Eala, Gemini, FIFA World Cup, and more top Philippines’ 2026 Google Search trends",
+      "link": "https://coingeek.com/na-para-bang-alex-eala-gemini-fifa-world-cup-and-more-top-philippines-2026-google-search-trends/",
+      "source": "Coingeek",
+      "ts": 1796968800000
+    },
+    {
+      "title": "지캐시, 보안 위협 시 거래 일시 중단에 99.9% 찬성…네트워크 통제권 논란",
+      "link": "https://www.blockmedia.co.kr/archives/1177920?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796968709000
+    },
+    {
+      "title": "코스피 4%·나스닥3% 급락, 비트코인 4.7만달러 후퇴…글로벌 금융시장 ‘검은 금요일’",
+      "link": "https://www.blockmedia.co.kr/archives/1177922?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796968697000
+    },
+    {
+      "title": "AI에 밀려난 美 청년 일자리 15만9000개…소비 위축에 GDP도 111억달러 감소",
+      "link": "https://www.blockmedia.co.kr/archives/1177874?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796967781000
+    },
+    {
+      "title": "S&P 다우존스, 18일부터 비트코인 등 일부 디지털 지수 산정 중단…”산정 방식 손상”",
+      "link": "https://www.blockmedia.co.kr/archives/1177905?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796966911000
+    },
+    {
+      "title": "“구형 렛저 지갑 비트코인 탈취 위험”…개발자 긴급 보안 경고",
+      "link": "https://www.blockmedia.co.kr/archives/1177871?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796966216000
+    },
+    {
+      "title": "솔라나, 5% 급락해 58달러 하회…메인넷 프로그램 규격 개편 추진",
+      "link": "https://www.blockmedia.co.kr/archives/1177894?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796964878000
+    },
     {
       "title": "아담 백 “비트코인 양자내성 전환 서두르면 오히려 보안 취약점 생길 수도”",
       "link": "https://www.blockmedia.co.kr/archives/1177866?utm_source=general&utm_medium=rss",
@@ -23,42 +65,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1177868?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796962891000
-    },
-    {
-      "title": "비트코인 ‘극단적 공포’ 속 ETF에 3일간 8억달러 유입… “전형적인 매수 신호”",
-      "link": "https://www.blockmedia.co.kr/archives/1177864?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796962411000
-    },
-    {
-      "title": "비트코인 5만달러 붕괴에 ‘장기 상승론’ 흔들…“수년짜리 조정될 수도”",
-      "link": "https://www.blockmedia.co.kr/archives/1177855?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796960854000
-    },
-    {
-      "title": "‘금리 인상’ 뿔난 트럼프, 직접 발탁한 워시까지 비판…“연준에 맞설 용기 없어”",
-      "link": "https://www.blockmedia.co.kr/archives/1177820?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796957136000
-    },
-    {
-      "title": "앤스로픽, AI 재앙 위험 높였다…차세대 모델 개발에 ’14일 브레이크’",
-      "link": "https://www.blockmedia.co.kr/archives/1177777?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796954412000
-    },
-    {
-      "title": "캔코어, CNRX 토큰 공개⋯이용자에 5000만개 배정",
-      "link": "https://www.blockmedia.co.kr/archives/1177804?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796954117000
-    },
-    {
-      "title": "[개장시황] 코스피 장중 4% 급락해 매도 사이드카…삼성전자 5%·SK하이닉스 7%↓",
-      "link": "https://www.blockmedia.co.kr/archives/1177772?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796949064000
     },
     {
       "title": "Europe hates USD stablecoins; Circle not liable for fat-finger folly",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/sec-ditched-world-liberty-probe-after-trump-white-house-return/",
       "source": "Coingeek",
       "ts": 1796810400000
-    },
-    {
-      "title": "Can Philippine firms turn AI into a competitive edge?",
-      "link": "https://coingeek.com/can-philippine-firms-turn-ai-into-a-competitive-edge/",
-      "source": "Coingeek",
-      "ts": 1796803200000
     }
   ]
 }
