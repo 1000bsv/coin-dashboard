@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T20:23:58.829Z",
+  "updated": "2026-12-11T21:32:10.382Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26288,
-    "chg": -0.77
+    "price": 26360.25,
+    "chg": -0.49
   },
   "altseason": 63,
   "news": [
+    {
+      "title": "[뉴욕증시 마감] AI 불안·연준 긴축 속 증시 혼조…기술주 반등",
+      "link": "https://www.blockmedia.co.kr/archives/1178261?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797023560000
+    },
+    {
+      "title": "[뉴욕 코인시황/마감] 비트코인 4.6만달러 위태…연준 긴축에 극단적 공포 지속",
+      "link": "https://www.blockmedia.co.kr/archives/1178258?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797022478000
+    },
     {
       "title": "월러 연준 이사 “트럼프 ‘금리인하 요구’ 이메일, 읽고 바로 삭제했다”",
       "link": "https://www.blockmedia.co.kr/archives/1178254?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1178205?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797016519000
-    },
-    {
-      "title": "비트코인 양자 내성 강화 추진…소유권 불변 원칙 놓고 갑론을박",
-      "link": "https://www.blockmedia.co.kr/archives/1178242?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797016495000
-    },
-    {
-      "title": "TD코웬, 2027년 비트코인 목표가 10만4000달러로 하향⋯양자 위협 반영",
-      "link": "https://www.blockmedia.co.kr/archives/1178193?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797016335000
     },
     {
       "title": "What if every payment carried its own contract?",
