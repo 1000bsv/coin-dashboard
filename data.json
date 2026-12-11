@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T03:06:58.376Z",
+  "updated": "2026-12-11T04:45:48.823Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,35 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 25772.75,
-    "chg": -2.71
+    "price": 25882.5,
+    "chg": -2.3
   },
-  "altseason": 61,
+  "altseason": 63,
   "news": [
+    {
+      "title": "아담 백 “비트코인 양자내성 전환 서두르면 오히려 보안 취약점 생길 수도”",
+      "link": "https://www.blockmedia.co.kr/archives/1177866?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796964228000
+    },
+    {
+      "title": "AI 투자 불안에 아시아 증시 3% 급락…비트코인 4만6000달러로 밀려",
+      "link": "https://www.blockmedia.co.kr/archives/1177868?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796962891000
+    },
+    {
+      "title": "비트코인 ‘극단적 공포’ 속 ETF에 3일간 8억달러 유입… “전형적인 매수 신호”",
+      "link": "https://www.blockmedia.co.kr/archives/1177864?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796962411000
+    },
+    {
+      "title": "비트코인 5만달러 붕괴에 ‘장기 상승론’ 흔들…“수년짜리 조정될 수도”",
+      "link": "https://www.blockmedia.co.kr/archives/1177855?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1796960854000
+    },
     {
       "title": "‘금리 인상’ 뿔난 트럼프, 직접 발탁한 워시까지 비판…“연준에 맞설 용기 없어”",
       "link": "https://www.blockmedia.co.kr/archives/1177820?utm_source=general&utm_medium=rss",
@@ -35,30 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1177772?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1796949064000
-    },
-    {
-      "title": "[속보] 코스피 급락, 매도 사이드카 발동",
-      "link": "https://www.blockmedia.co.kr/archives/1177762?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796947915000
-    },
-    {
-      "title": "[코인시황] 비트코인, 국내서 6400만원 밑돌아…글로벌 가격도 7% 가까이 하락",
-      "link": "https://www.blockmedia.co.kr/archives/1177754?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796946581000
-    },
-    {
-      "title": "美 셧다운 세 번 중 두 번, 비트코인 10% 하락…예산 시한 다시 코앞",
-      "link": "https://www.blockmedia.co.kr/archives/1177742?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796946083000
-    },
-    {
-      "title": "1달러 턱걸이한 코스모스 ATOM…연간 발행량 1550만개 줄이나",
-      "link": "https://www.blockmedia.co.kr/archives/1177728?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1796944751000
     },
     {
       "title": "Europe hates USD stablecoins; Circle not liable for fat-finger folly",
