@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T05:13:01.001Z",
+  "updated": "2026-12-12T06:39:39.689Z",
   "fng": {
     "value": 7,
     "label": "Extreme Fear",
@@ -12,6 +12,18 @@
   },
   "altseason": 65,
   "news": [
+    {
+      "title": "코인베이스 CEO “시장이 거꾸로 보고 있다…AI 시대 비트코인이 선호 화폐 될 것”",
+      "link": "https://www.blockmedia.co.kr/archives/1178348?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797055754000
+    },
+    {
+      "title": "“텔레그램 채팅방 이전됩니다” 누르지 마세요…계정 탈취 피싱 주의보",
+      "link": "https://www.blockmedia.co.kr/archives/1178338?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797053054000
+    },
     {
       "title": "미국 셧다운 피했다…상원 임시예산안 통과, 이란 전쟁 갈등은 내년으로",
       "link": "https://www.blockmedia.co.kr/archives/1178316?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1178266?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797025250000
-    },
-    {
-      "title": "[뉴욕증시 마감] AI 불안·연준 긴축 속 증시 혼조…기술주 반등",
-      "link": "https://www.blockmedia.co.kr/archives/1178261?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797023560000
-    },
-    {
-      "title": "[뉴욕 코인시황/마감] 비트코인 4.6만달러 위태…연준 긴축에 극단적 공포 지속",
-      "link": "https://www.blockmedia.co.kr/archives/1178258?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797022478000
     },
     {
       "title": "What if every payment carried its own contract?",
