@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T19:56:55.991Z",
+  "updated": "2026-12-12T20:54:21.840Z",
   "fng": {
     "value": 7,
     "label": "Extreme Fear",
@@ -12,6 +12,24 @@
   },
   "altseason": 57,
   "news": [
+    {
+      "title": "톰 리 “미 기술주 저평가, 내년 반등”…1월 CPI·FOMC가 시험대",
+      "link": "https://www.blockmedia.co.kr/archives/1178426?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797107803000
+    },
+    {
+      "title": "‘스테이킹 접고 BTC 담보대출로’…바빌론 방향 전환에 예치금 92% 썰물",
+      "link": "https://www.blockmedia.co.kr/archives/1178424?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797106987000
+    },
+    {
+      "title": "레저 개인키 결함 속 AI가 3760만달러 카스파 전격 이동",
+      "link": "https://www.blockmedia.co.kr/archives/1178422?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797105767000
+    },
     {
       "title": "XRP 1.73% 오른 0.7799달러…거래량 33% 줄어",
       "link": "https://www.blockmedia.co.kr/archives/1178419?utm_source=general&utm_medium=rss",
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1178348?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797055754000
-    },
-    {
-      "title": "“텔레그램 채팅방 이전됩니다” 누르지 마세요…계정 탈취 피싱 주의보",
-      "link": "https://www.blockmedia.co.kr/archives/1178338?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797053054000
-    },
-    {
-      "title": "미국 셧다운 피했다…상원 임시예산안 통과, 이란 전쟁 갈등은 내년으로",
-      "link": "https://www.blockmedia.co.kr/archives/1178316?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797041902000
-    },
-    {
-      "title": "미 연준, 100억달러 국채 매입 재개…단기 자금시장 유동성 공급",
-      "link": "https://www.blockmedia.co.kr/archives/1178298?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797037228000
     },
     {
       "title": "What if every payment carried its own contract?",
