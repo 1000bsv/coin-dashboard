@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T00:40:05.340Z",
+  "updated": "2026-12-12T02:28:32.081Z",
   "fng": {
     "value": 7,
     "label": "Extreme Fear",
@@ -10,8 +10,20 @@
     "price": 26348.5,
     "chg": -0.54
   },
-  "altseason": 63,
+  "altseason": 61,
   "news": [
+    {
+      "title": "미국 셧다운 피했다…상원 임시예산안 통과, 이란 전쟁 갈등은 내년으로",
+      "link": "https://www.blockmedia.co.kr/archives/1178316?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797041902000
+    },
+    {
+      "title": "미 연준, 100억달러 국채 매입 재개…단기 자금시장 유동성 공급",
+      "link": "https://www.blockmedia.co.kr/archives/1178298?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797037228000
+    },
     {
       "title": "“비트코인이 사라지면 XRP가 대체…은행 없는 금융 위한 것” 전 리플 개발자 주장",
       "link": "https://www.blockmedia.co.kr/archives/1178293?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1178258?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797022478000
-    },
-    {
-      "title": "월러 연준 이사 “트럼프 ‘금리인하 요구’ 이메일, 읽고 바로 삭제했다”",
-      "link": "https://www.blockmedia.co.kr/archives/1178254?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797020050000
-    },
-    {
-      "title": "비트고 CEO “사토시 100만BTC 매도돼도 빠른 회복 전망”",
-      "link": "https://www.blockmedia.co.kr/archives/1178250?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797019526000
     },
     {
       "title": "What if every payment carried its own contract?",
