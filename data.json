@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T20:43:58.577Z",
+  "updated": "2026-12-13T21:44:05.889Z",
   "fng": {
     "value": 7,
     "label": "Extreme Fear",
@@ -12,6 +12,24 @@
   },
   "altseason": 61,
   "news": [
+    {
+      "title": "비트코인보다 우선주 사들이는 스트래티지…4분기에 20억달러 투입",
+      "link": "https://www.blockmedia.co.kr/archives/1178521?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797197496000
+    },
+    {
+      "title": "비트코인 옵션시장 ‘패닉’ 진정…하락 베팅 줄었지만 경계감 여전",
+      "link": "https://www.blockmedia.co.kr/archives/1178519?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797196061000
+    },
+    {
+      "title": "비트코인 다음 반감기까지 7만 블록…2028년 신규 공급량 또 반토막",
+      "link": "https://www.blockmedia.co.kr/archives/1178517?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797195068000
+    },
     {
       "title": "비트코인 고래들 투매한 줄 알았더니…바이낸스 지갑 이동이 91%",
       "link": "https://www.blockmedia.co.kr/archives/1178514?utm_source=general&utm_medium=rss",
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1178500?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797164738000
-    },
-    {
-      "title": "“반등에 속지 마라”…애널리스트가 경고한 알트코인 ‘BNB·비텐서·지캐시’",
-      "link": "https://www.blockmedia.co.kr/archives/1178490?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797162810000
-    },
-    {
-      "title": "300달러에 사서 10년 넘게 버틴 투자자도 떠났다…비트코인 ‘존버’ 신화 흔들",
-      "link": "https://www.blockmedia.co.kr/archives/1178506?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797159940000
-    },
-    {
-      "title": "[코인 크라임] 네트워크서 8000억 털어가고 “재미였다”며 돌려준 해커의 정체",
-      "link": "https://www.blockmedia.co.kr/archives/1178315?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797156055000
     },
     {
       "title": "What if every payment carried its own contract?",
