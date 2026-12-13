@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T10:15:48.466Z",
+  "updated": "2026-12-13T11:42:14.139Z",
   "fng": {
     "value": 7,
     "label": "Extreme Fear",
@@ -12,6 +12,12 @@
   },
   "altseason": 63,
   "news": [
+    {
+      "title": "300달러에 사서 10년 넘게 버틴 투자자도 떠났다…비트코인 ‘존버’ 신화 흔들",
+      "link": "https://www.blockmedia.co.kr/archives/1178506?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797159940000
+    },
     {
       "title": "[코인 크라임] 네트워크서 8000억 털어가고 “재미였다”며 돌려준 해커의 정체",
       "link": "https://www.blockmedia.co.kr/archives/1178315?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1178474?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797141756000
-    },
-    {
-      "title": "SK하이닉스 2배 ETF 폭락에 엇갈린 韓·홍콩…한국은 투자 제한, 홍콩은 배율 조정",
-      "link": "https://www.blockmedia.co.kr/archives/1178459?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797140596000
     },
     {
       "title": "What if every payment carried its own contract?",
