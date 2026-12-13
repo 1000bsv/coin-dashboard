@@ -1,17 +1,23 @@
 {
-  "updated": "2026-12-12T23:52:47.317Z",
+  "updated": "2026-12-13T01:12:09.578Z",
   "fng": {
     "value": 7,
     "label": "Extreme Fear",
-    "ts": 1797033600000,
-    "prev": 5
+    "ts": 1797120000000,
+    "prev": 7
   },
   "nasdaq": {
     "price": 26322.5,
     "chg": -0.64
   },
-  "altseason": 59,
+  "altseason": 61,
   "news": [
+    {
+      "title": "비트코인 채굴 난이도 7.18% 하락…채굴업체 수익성 개선되나",
+      "link": "https://www.blockmedia.co.kr/archives/1178445?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797121131000
+    },
     {
       "title": "“양자컴퓨터 없이도 내년 비트코인 암호 뚫릴 수도”…핵심 개발자의 경고",
       "link": "https://www.blockmedia.co.kr/archives/1178442?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1178426?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797107803000
-    },
-    {
-      "title": "‘스테이킹 접고 BTC 담보대출로’…바빌론 방향 전환에 예치금 92% 썰물",
-      "link": "https://www.blockmedia.co.kr/archives/1178424?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797106987000
     },
     {
       "title": "What if every payment carried its own contract?",
