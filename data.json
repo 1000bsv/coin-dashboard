@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:44:05.889Z",
+  "updated": "2026-12-13T22:45:21.093Z",
   "fng": {
     "value": 7,
     "label": "Extreme Fear",
@@ -10,8 +10,26 @@
     "price": 26322.5,
     "chg": -1.46
   },
-  "altseason": 61,
+  "altseason": 63,
   "news": [
+    {
+      "title": "비트코인 폭락에 주가 76% 추락…트럼프 미디어, 이번엔 핵융합에 베팅",
+      "link": "https://www.blockmedia.co.kr/archives/1178529?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797201268000
+    },
+    {
+      "title": "MS 사장 “AI 재앙 터지기 전에 행동해야”…美 의회에 규제 촉구",
+      "link": "https://www.blockmedia.co.kr/archives/1178526?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797199987000
+    },
+    {
+      "title": "이더리움 무너지면 재산 90% 날아가도…부테린 “팔지 않겠다”",
+      "link": "https://www.blockmedia.co.kr/archives/1178523?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797198869000
+    },
     {
       "title": "비트코인보다 우선주 사들이는 스트래티지…4분기에 20억달러 투입",
       "link": "https://www.blockmedia.co.kr/archives/1178521?utm_source=general&utm_medium=rss",
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1178511?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797192369000
-    },
-    {
-      "title": "비트코인 역사적 저평가 구간 진입…5만1700달러 회복이 관건",
-      "link": "https://www.blockmedia.co.kr/archives/1178488?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797171801000
-    },
-    {
-      "title": "라이트코인 한 달 22% 급락했는데…고래 지갑은 180개 늘었다",
-      "link": "https://www.blockmedia.co.kr/archives/1178502?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797168508000
-    },
-    {
-      "title": "XRP 선물 미결제약정 74% 급감…2년 만에 최저치",
-      "link": "https://www.blockmedia.co.kr/archives/1178500?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797164738000
     },
     {
       "title": "What if every payment carried its own contract?",
