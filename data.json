@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T11:42:14.139Z",
+  "updated": "2026-12-13T12:43:34.956Z",
   "fng": {
     "value": 7,
     "label": "Extreme Fear",
@@ -12,6 +12,18 @@
   },
   "altseason": 63,
   "news": [
+    {
+      "title": "XRP 선물 미결제약정 74% 급감…2년 만에 최저치",
+      "link": "https://www.blockmedia.co.kr/archives/1178500?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797164738000
+    },
+    {
+      "title": "“반등에 속지 마라”…애널리스트가 경고한 알트코인 ‘BNB·비텐서·지캐시’",
+      "link": "https://www.blockmedia.co.kr/archives/1178490?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797162810000
+    },
     {
       "title": "300달러에 사서 10년 넘게 버틴 투자자도 떠났다…비트코인 ‘존버’ 신화 흔들",
       "link": "https://www.blockmedia.co.kr/archives/1178506?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1178496?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797145222000
-    },
-    {
-      "title": "AI 거품 꺼지자 가치주로 돈 몰린다…성장주와 수익률 격차 2000년 이후 최대",
-      "link": "https://www.blockmedia.co.kr/archives/1178463?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797143984000
-    },
-    {
-      "title": "아서 헤이즈, 일주일간 토큰 261만달러 매수…HYPE·ENA·UNI 담았다",
-      "link": "https://www.blockmedia.co.kr/archives/1178474?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797141756000
     },
     {
       "title": "What if every payment carried its own contract?",
