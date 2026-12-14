@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T09:02:52.986Z",
+  "updated": "2026-12-14T10:58:32.295Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,47 @@
     "prev": 7
   },
   "nasdaq": {
-    "price": 26460.5,
-    "chg": -1.58
+    "price": 26308.75,
+    "chg": -2.14
   },
-  "altseason": 71,
+  "altseason": 76,
   "news": [
+    {
+      "title": "비트코인, 성탄절 122억달러 옵션 만기…6만4000달러 반등 군불될까",
+      "link": "https://www.blockmedia.co.kr/archives/1178642?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797244251000
+    },
+    {
+      "title": "필즈상 수상자 타오 “AI, 디지털자산 보안 위협하더라도 해결 가능할 것”",
+      "link": "https://www.blockmedia.co.kr/archives/1178761?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797242457000
+    },
+    {
+      "title": "Philippine appeals court goes digital with eCourt PH",
+      "link": "https://coingeek.com/philippine-appeals-court-goes-digital-with-ecourt-ph/",
+      "source": "Coingeek",
+      "ts": 1797242400000
+    },
+    {
+      "title": "[퇴근길시황] 코스피 1.32% 반등⋯비트코인 4만7000달러대·ETF 2600억원 순유출",
+      "link": "https://www.blockmedia.co.kr/archives/1178777?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797241710000
+    },
+    {
+      "title": "한은, 금 투자 늘렸다…KRX금시장에서 현물 매입, 금ETF도 추가(상보)",
+      "link": "https://www.blockmedia.co.kr/archives/1178784?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797240231000
+    },
+    {
+      "title": "[속보] 한은, KRX금시장에서 350킬로 금지금 매입",
+      "link": "https://www.blockmedia.co.kr/archives/1178778?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797239175000
+    },
     {
       "title": "이더스캔도 뚫렸다…마이크로소프트 취약점 2종 악용에 서버 침해",
       "link": "https://www.blockmedia.co.kr/archives/1178743?utm_source=general&utm_medium=rss",
@@ -35,36 +71,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1178728?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797234526000
-    },
-    {
-      "title": "66% 폭등했던 ‘양자내성 코인’의 추락…한 달 수수료 수익 1000원대",
-      "link": "https://www.blockmedia.co.kr/archives/1178731?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797233448000
-    },
-    {
-      "title": "모건스탠리 “미 연준, 내년 1·3·4월 연속 금리 인상 나설 것”",
-      "link": "https://www.blockmedia.co.kr/archives/1178722?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797232472000
-    },
-    {
-      "title": "인스타·페북·뮤즈 동시 접속 장애…메타 “복구 위해 신속 대응”",
-      "link": "https://www.blockmedia.co.kr/archives/1178738?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797232267000
-    },
-    {
-      "title": "[마감시황] 코스피, 외인 매도세에도 5100선 회복…코스닥 3.71% 상승",
-      "link": "https://www.blockmedia.co.kr/archives/1178720?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797230759000
-    },
-    {
-      "title": "[양자내성 전쟁②] 이더리움은 ‘전시 체제’…알트코인, 양자내성 전환 속도전",
-      "link": "https://www.blockmedia.co.kr/archives/1178699?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797229715000
     },
     {
       "title": "Stablecoins in 2026: Rules came, supply fell, banks moved in",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/na-para-bang-alex-eala-gemini-fifa-world-cup-and-more-top-philippines-2026-google-search-trends/",
       "source": "Coingeek",
       "ts": 1796968800000
-    },
-    {
-      "title": "Europe hates USD stablecoins; Circle not liable for fat-finger folly",
-      "link": "https://coingeek.com/europe-hates-usd-stablecoins-circle-not-liable-for-fat-finger-folly/",
-      "source": "Coingeek",
-      "ts": 1796904000000
     }
   ]
 }
