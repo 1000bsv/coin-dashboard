@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T00:41:49.537Z",
+  "updated": "2026-12-14T02:36:29.038Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 7
   },
   "nasdaq": {
-    "price": 26387.75,
-    "chg": -1.22
+    "price": 26449.5,
+    "chg": -0.99
   },
   "altseason": 73,
   "news": [
+    {
+      "title": "이더리움 공동창업자들, AI발 보안 위기에도 자신감…”역사적 전환점 될 것”",
+      "link": "https://www.blockmedia.co.kr/archives/1178615?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797214549000
+    },
+    {
+      "title": "비트코인, 9주 연속 하락 끝 3% 반등…2022년 폭락장 재현 우려도",
+      "link": "https://www.blockmedia.co.kr/archives/1178590?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797209644000
+    },
     {
       "title": "[개장시황] 코스피, 기관 매수에 5100선 회복…코스닥 3%대 상승",
       "link": "https://www.blockmedia.co.kr/archives/1178587?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1178526?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797199987000
-    },
-    {
-      "title": "이더리움 무너지면 재산 90% 날아가도…부테린 “팔지 않겠다”",
-      "link": "https://www.blockmedia.co.kr/archives/1178523?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797198869000
-    },
-    {
-      "title": "비트코인보다 우선주 사들이는 스트래티지…4분기에 20억달러 투입",
-      "link": "https://www.blockmedia.co.kr/archives/1178521?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797197496000
     },
     {
       "title": "What if every payment carried its own contract?",
