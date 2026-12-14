@@ -1,17 +1,29 @@
 {
-  "updated": "2026-12-13T23:39:52.192Z",
+  "updated": "2026-12-14T00:41:49.537Z",
   "fng": {
-    "value": 7,
+    "value": 6,
     "label": "Extreme Fear",
-    "ts": 1797120000000,
+    "ts": 1797206400000,
     "prev": 7
   },
   "nasdaq": {
-    "price": 26446.25,
-    "chg": -1
+    "price": 26387.75,
+    "chg": -1.22
   },
-  "altseason": 67,
+  "altseason": 73,
   "news": [
+    {
+      "title": "[개장시황] 코스피, 기관 매수에 5100선 회복…코스닥 3%대 상승",
+      "link": "https://www.blockmedia.co.kr/archives/1178587?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797208517000
+    },
+    {
+      "title": "美 연준이 돌연 금리 인상에 나선 이유…“서비스 물가까지 번졌다”",
+      "link": "https://www.blockmedia.co.kr/archives/1178535?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797205884000
+    },
     {
       "title": "[코인시황] 비트코인, 파생상품 매수세에 4.8만달러 근접…현물 수요는 여전히 부진",
       "link": "https://www.blockmedia.co.kr/archives/1178564?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1178521?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797197496000
-    },
-    {
-      "title": "비트코인 옵션시장 ‘패닉’ 진정…하락 베팅 줄었지만 경계감 여전",
-      "link": "https://www.blockmedia.co.kr/archives/1178519?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797196061000
-    },
-    {
-      "title": "비트코인 다음 반감기까지 7만 블록…2028년 신규 공급량 또 반토막",
-      "link": "https://www.blockmedia.co.kr/archives/1178517?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797195068000
     },
     {
       "title": "What if every payment carried its own contract?",
