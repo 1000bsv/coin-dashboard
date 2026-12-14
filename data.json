@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T22:55:08.814Z",
+  "updated": "2026-12-14T23:58:59.434Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 7
   },
   "nasdaq": {
-    "price": 26367.25,
-    "chg": -1.92
+    "price": 26388.25,
+    "chg": -1.84
   },
   "altseason": 71,
   "news": [
+    {
+      "title": "[코인시황] 비트코인, 美 기술주 하락에 4.5만달러대로 밀려…현물 매수세 회복 더뎌",
+      "link": "https://www.blockmedia.co.kr/archives/1179081?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797290266000
+    },
+    {
+      "title": "비트코인 10만달러 돌파 맞힌 맥글론 “이번엔 1만달러까지 떨어질 수도”",
+      "link": "https://www.blockmedia.co.kr/archives/1179069?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797289504000
+    },
     {
       "title": "달러인덱스 106 눈앞…비트코인 5% 넘게 급락, 4만5000달러도 위태",
       "link": "https://www.blockmedia.co.kr/archives/1179066?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1179008?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797286885000
-    },
-    {
-      "title": "비트코인 하락 맞춘 분석가, 엑스알피 목표가 4~5달러로 상향",
-      "link": "https://www.blockmedia.co.kr/archives/1179015?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797285684000
-    },
-    {
-      "title": "[뉴욕 금·채권·달러] 미 국채금리 하락·달러 고점 유지…금값 1.8% 하락",
-      "link": "https://www.blockmedia.co.kr/archives/1179029?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797285030000
     },
     {
       "title": "Can financial regulation become machine-readable?",
