@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T12:32:50.195Z",
+  "updated": "2026-12-14T14:37:23.891Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,47 @@
     "prev": 7
   },
   "nasdaq": {
-    "price": 26343.75,
-    "chg": -2.01
+    "price": 26385.75,
+    "chg": -1.85
   },
-  "altseason": 76,
+  "altseason": 78,
   "news": [
+    {
+      "title": "비트마인, 이더리움 추가 매입·자사주 1.2억달러 매수",
+      "link": "https://www.blockmedia.co.kr/archives/1178889?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797258860000
+    },
+    {
+      "title": "무살렘 “물가 잡으려면 금리 몇 차례 더 올려야”",
+      "link": "https://www.blockmedia.co.kr/archives/1178877?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797257746000
+    },
+    {
+      "title": "미 스포츠 예측시장 규제 갈등…뉴욕시의회·연방 의회로 확전",
+      "link": "https://www.blockmedia.co.kr/archives/1178867?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797256623000
+    },
+    {
+      "title": "피터 시프 “비트코인 46% 하락…시총 감소폭 역대 최대”",
+      "link": "https://www.blockmedia.co.kr/archives/1178854?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797255835000
+    },
+    {
+      "title": "스트래티지, 비트코인 500개 추가 매입",
+      "link": "https://www.blockmedia.co.kr/archives/1178841?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797254498000
+    },
+    {
+      "title": "비트코인 4만6851달러⋯미 생산자물가·일본은행 주시",
+      "link": "https://www.blockmedia.co.kr/archives/1178839?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797253724000
+    },
     {
       "title": "양자컴 공포에 비트코인 대이동…9일 새 ‘취약 물량’ 91만BTC 줄었다",
       "link": "https://www.blockmedia.co.kr/archives/1178710?utm_source=general&utm_medium=rss",
@@ -31,46 +67,10 @@
       "ts": 1797247841000
     },
     {
-      "title": "비트코인, 성탄절 122억달러 옵션 만기…6만4000달러 반등 군불될까",
-      "link": "https://www.blockmedia.co.kr/archives/1178642?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797244251000
-    },
-    {
-      "title": "필즈상 수상자 타오 “AI, 디지털자산 보안 위협하더라도 해결 가능할 것”",
-      "link": "https://www.blockmedia.co.kr/archives/1178761?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797242457000
-    },
-    {
       "title": "Philippine appeals court goes digital with eCourt PH",
       "link": "https://coingeek.com/philippine-appeals-court-goes-digital-with-ecourt-ph/",
       "source": "Coingeek",
       "ts": 1797242400000
-    },
-    {
-      "title": "[퇴근길시황] 코스피 1.32% 반등⋯비트코인 4만7000달러대·ETF 2600억원 순유출",
-      "link": "https://www.blockmedia.co.kr/archives/1178777?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797241710000
-    },
-    {
-      "title": "한은, 금 투자 늘렸다…KRX금시장에서 현물 매입, 금ETF도 추가(상보)",
-      "link": "https://www.blockmedia.co.kr/archives/1178784?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797240231000
-    },
-    {
-      "title": "[속보] 한은, KRX금시장에서 350킬로 금지금 매입",
-      "link": "https://www.blockmedia.co.kr/archives/1178778?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797239175000
-    },
-    {
-      "title": "이더스캔도 뚫렸다…마이크로소프트 취약점 2종 악용에 서버 침해",
-      "link": "https://www.blockmedia.co.kr/archives/1178743?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797237017000
     },
     {
       "title": "Quantum is fake, and your cryptography is fine",
