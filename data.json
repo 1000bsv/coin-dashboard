@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T19:11:05.241Z",
+  "updated": "2026-12-14T20:30:31.093Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,58 +7,58 @@
     "prev": 7
   },
   "nasdaq": {
-    "price": 26530.25,
-    "chg": -1.32
+    "price": 26404,
+    "chg": -1.79
   },
   "altseason": 76,
   "news": [
+    {
+      "title": "매사추세츠 최고법원 “칼시 스포츠 계약에 주 도박법 적용”",
+      "link": "https://www.blockmedia.co.kr/archives/1178994?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797278651000
+    },
+    {
+      "title": "오픈AI, 음성으로 PC 조작⋯맥용 ‘스카이다이브’ 출시-블룸버그",
+      "link": "https://www.blockmedia.co.kr/archives/1178990?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797277642000
+    },
+    {
+      "title": "아모데이 “중요한 결정 앞두고 말과 대화”⋯패러디 확산",
+      "link": "https://www.blockmedia.co.kr/archives/1178987?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797276927000
+    },
+    {
+      "title": "카시카리 연은 “디지털자산 쓸 곳 없다⋯AI는 생산성 높여”",
+      "link": "https://www.blockmedia.co.kr/archives/1178975?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797275857000
+    },
+    {
+      "title": "미 OCC, 스테이블코인 발행 인가 접수⋯기존 업체엔 한시적 면제",
+      "link": "https://www.blockmedia.co.kr/archives/1178969?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797275769000
+    },
+    {
+      "title": "애덤 백 “블록 크기 논쟁, 비트코인 양자 대응 늦출 수도”",
+      "link": "https://www.blockmedia.co.kr/archives/1178983?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797275703000
+    },
+    {
+      "title": "인스팅트, 부킹·익스피디아 제휴⋯채팅으로 호텔 예약-블룸버그",
+      "link": "https://www.blockmedia.co.kr/archives/1178950?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797275574000
+    },
     {
       "title": "모건스탠리, 앤트로픽 낙관 시 목표가 275달러",
       "link": "https://www.blockmedia.co.kr/archives/1178948?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797275401000
-    },
-    {
-      "title": "비트코인 23개, 주소 오류로 익명 채굴자에게 넘어가",
-      "link": "https://www.blockmedia.co.kr/archives/1178942?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797275272000
-    },
-    {
-      "title": "나사·미 에너지부 등 정부기관 약 80곳 AI 해킹 피해-로이터",
-      "link": "https://www.blockmedia.co.kr/archives/1178934?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797275110000
-    },
-    {
-      "title": "테라울프, 앤트로픽 데이터센터에 52억5000만달러 조달 추진",
-      "link": "https://www.blockmedia.co.kr/archives/1178916?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797274981000
-    },
-    {
-      "title": "테더, 올해 37억달러 넘게 동결⋯바이낸스 반환 일정 미정",
-      "link": "https://www.blockmedia.co.kr/archives/1178914?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797274883000
-    },
-    {
-      "title": "비트코인 4만7000달러 하회…뉴욕증시도 장중 하락 전환",
-      "link": "https://www.blockmedia.co.kr/archives/1178960?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797272111000
-    },
-    {
-      "title": "써클, 2027년 3월까지 USDC 핵심 키 양자내성 강화",
-      "link": "https://www.blockmedia.co.kr/archives/1178928?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797265215000
-    },
-    {
-      "title": "미 국채 2·5년물 금리 역전⋯비트코인 약세",
-      "link": "https://www.blockmedia.co.kr/archives/1178908?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797262262000
     },
     {
       "title": "Can financial regulation become machine-readable?",
