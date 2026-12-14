@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T10:58:32.295Z",
+  "updated": "2026-12-14T12:32:50.195Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,29 @@
     "prev": 7
   },
   "nasdaq": {
-    "price": 26308.75,
-    "chg": -2.14
+    "price": 26343.75,
+    "chg": -2.01
   },
   "altseason": 76,
   "news": [
+    {
+      "title": "양자컴 공포에 비트코인 대이동…9일 새 ‘취약 물량’ 91만BTC 줄었다",
+      "link": "https://www.blockmedia.co.kr/archives/1178710?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797251415000
+    },
+    {
+      "title": "Can financial regulation become machine-readable?",
+      "link": "https://coingeek.com/can-financial-regulation-become-machine-readable/",
+      "source": "Coingeek",
+      "ts": 1797249600000
+    },
+    {
+      "title": "“우리도 AI가 어떻게 작동하는지 모른다”…앤트로픽 CEO의 고백",
+      "link": "https://www.blockmedia.co.kr/archives/1178685?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797247841000
+    },
     {
       "title": "비트코인, 성탄절 122억달러 옵션 만기…6만4000달러 반등 군불될까",
       "link": "https://www.blockmedia.co.kr/archives/1178642?utm_source=general&utm_medium=rss",
@@ -61,18 +79,6 @@
       "ts": 1797235200000
     },
     {
-      "title": "‘모두의 AI’ 드디어 나온다…15일 출시, 전화로 묻고 KTX 예매도 가능",
-      "link": "https://www.blockmedia.co.kr/archives/1178755?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797234685000
-    },
-    {
-      "title": "머스크 “인류 이미 AI 특이점 진입…15년 내 로봇 수십억대 보급”",
-      "link": "https://www.blockmedia.co.kr/archives/1178728?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797234526000
-    },
-    {
       "title": "Stablecoins in 2026: Rules came, supply fell, banks moved in",
       "link": "https://coingeek.com/stablecoins-in-2026-rules-came-supply-fell-banks-moved-in/",
       "source": "Coingeek",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/digital-id-enters-new-phase-as-focus-shifts-to-public-value/",
       "source": "Coingeek",
       "ts": 1796976000000
-    },
-    {
-      "title": "Na Para Bang… Alex Eala, Gemini, FIFA World Cup, and more top Philippines’ 2026 Google Search trends",
-      "link": "https://coingeek.com/na-para-bang-alex-eala-gemini-fifa-world-cup-and-more-top-philippines-2026-google-search-trends/",
-      "source": "Coingeek",
-      "ts": 1796968800000
     }
   ]
 }
