@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:30:31.093Z",
+  "updated": "2026-12-14T21:43:17.286Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,47 @@
     "prev": 7
   },
   "nasdaq": {
-    "price": 26404,
-    "chg": -1.79
+    "price": 26362.5,
+    "chg": -1.94
   },
-  "altseason": 76,
+  "altseason": 71,
   "news": [
+    {
+      "title": "오라클, 클라우드 매출 146% 폭증에 ‘어닝 서프라이즈’… 시간외 주가 4% 뛰어",
+      "link": "https://www.blockmedia.co.kr/archives/1179026?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797284179000
+    },
+    {
+      "title": "비트코인 수요, 지난 10월 이후 첫 플러스 전환… “매수세가 신규 공급 추월”",
+      "link": "https://www.blockmedia.co.kr/archives/1179004?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797283427000
+    },
+    {
+      "title": "[뉴욕증시 마감] 3대 지수 하락…사이버 우려에 상승분 반납",
+      "link": "https://www.blockmedia.co.kr/archives/1179018?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797282701000
+    },
+    {
+      "title": "양자컴퓨터 해킹 노출 비트코인, 한 달 새 82만4000개 급감",
+      "link": "https://www.blockmedia.co.kr/archives/1179002?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797282114000
+    },
+    {
+      "title": "[뉴욕 코인시황/마감] 연준 금리 인상 여파에 현금 선호…비트코인 2.95% 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1179007?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797281462000
+    },
+    {
+      "title": "美 부동산 거물 “비트코인 100만달러 가면 전량 매도… ‘빨리’가 아닌 ‘확실히’ 부자 될 것”",
+      "link": "https://www.blockmedia.co.kr/archives/1178998?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797280384000
+    },
     {
       "title": "매사추세츠 최고법원 “칼시 스포츠 계약에 주 도박법 적용”",
       "link": "https://www.blockmedia.co.kr/archives/1178994?utm_source=general&utm_medium=rss",
@@ -23,42 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1178990?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797277642000
-    },
-    {
-      "title": "아모데이 “중요한 결정 앞두고 말과 대화”⋯패러디 확산",
-      "link": "https://www.blockmedia.co.kr/archives/1178987?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797276927000
-    },
-    {
-      "title": "카시카리 연은 “디지털자산 쓸 곳 없다⋯AI는 생산성 높여”",
-      "link": "https://www.blockmedia.co.kr/archives/1178975?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797275857000
-    },
-    {
-      "title": "미 OCC, 스테이블코인 발행 인가 접수⋯기존 업체엔 한시적 면제",
-      "link": "https://www.blockmedia.co.kr/archives/1178969?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797275769000
-    },
-    {
-      "title": "애덤 백 “블록 크기 논쟁, 비트코인 양자 대응 늦출 수도”",
-      "link": "https://www.blockmedia.co.kr/archives/1178983?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797275703000
-    },
-    {
-      "title": "인스팅트, 부킹·익스피디아 제휴⋯채팅으로 호텔 예약-블룸버그",
-      "link": "https://www.blockmedia.co.kr/archives/1178950?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797275574000
-    },
-    {
-      "title": "모건스탠리, 앤트로픽 낙관 시 목표가 275달러",
-      "link": "https://www.blockmedia.co.kr/archives/1178948?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797275401000
     },
     {
       "title": "Can financial regulation become machine-readable?",
