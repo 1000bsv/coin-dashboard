@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T14:37:23.891Z",
+  "updated": "2026-12-14T16:19:30.395Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 7
   },
   "nasdaq": {
-    "price": 26385.75,
-    "chg": -1.85
+    "price": 26521.25,
+    "chg": -1.35
   },
   "altseason": 78,
   "news": [
+    {
+      "title": "미 국채 2·5년물 금리 역전⋯비트코인 약세",
+      "link": "https://www.blockmedia.co.kr/archives/1178908?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797262262000
+    },
+    {
+      "title": "[속보] 비트코인 4만7000달러 터치",
+      "link": "https://www.blockmedia.co.kr/archives/1178903?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797261704000
+    },
     {
       "title": "비트마인, 이더리움 추가 매입·자사주 1.2억달러 매수",
       "link": "https://www.blockmedia.co.kr/archives/1178889?utm_source=general&utm_medium=rss",
@@ -49,22 +61,10 @@
       "ts": 1797253724000
     },
     {
-      "title": "양자컴 공포에 비트코인 대이동…9일 새 ‘취약 물량’ 91만BTC 줄었다",
-      "link": "https://www.blockmedia.co.kr/archives/1178710?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797251415000
-    },
-    {
       "title": "Can financial regulation become machine-readable?",
       "link": "https://coingeek.com/can-financial-regulation-become-machine-readable/",
       "source": "Coingeek",
       "ts": 1797249600000
-    },
-    {
-      "title": "“우리도 AI가 어떻게 작동하는지 모른다”…앤트로픽 CEO의 고백",
-      "link": "https://www.blockmedia.co.kr/archives/1178685?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797247841000
     },
     {
       "title": "Philippine appeals court goes digital with eCourt PH",
