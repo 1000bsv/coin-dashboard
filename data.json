@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T06:27:17.545Z",
+  "updated": "2026-12-14T09:02:52.986Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,64 +7,76 @@
     "prev": 7
   },
   "nasdaq": {
-    "price": 26424,
-    "chg": -1.71
+    "price": 26460.5,
+    "chg": -1.58
   },
   "altseason": 71,
   "news": [
     {
-      "title": "[양자내성 전쟁①] 비트코인, 긴급 소프트포크 논의 본격화…암호체계 전환 방안 잇따라 등장",
-      "link": "https://www.blockmedia.co.kr/archives/1178686?utm_source=general&utm_medium=rss",
+      "title": "이더스캔도 뚫렸다…마이크로소프트 취약점 2종 악용에 서버 침해",
+      "link": "https://www.blockmedia.co.kr/archives/1178743?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797229521000
+      "ts": 1797237017000
     },
     {
-      "title": "AI에 올인한 손정의, 하락에 베팅한 아이칸…두 거장 덮친 ‘레버리지의 역습’",
-      "link": "https://www.blockmedia.co.kr/archives/1178694?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797228198000
+      "title": "Quantum is fake, and your cryptography is fine",
+      "link": "https://coingeek.com/quantum-is-fake-and-your-cryptography-is-fine/",
+      "source": "Coingeek",
+      "ts": 1797235200000
     },
     {
-      "title": "“예수도 오해받았다”던 손정의, 이번엔 AI에 올인…소프트뱅크 부도 위험 17년 만에 최고",
-      "link": "https://www.blockmedia.co.kr/archives/1178687?utm_source=general&utm_medium=rss",
+      "title": "‘모두의 AI’ 드디어 나온다…15일 출시, 전화로 묻고 KTX 예매도 가능",
+      "link": "https://www.blockmedia.co.kr/archives/1178755?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797226213000
+      "ts": 1797234685000
     },
     {
-      "title": "비트코인 ETF, 이틀 새 3150억원 ‘썰물’…이더리움도 순유출 전환",
-      "link": "https://www.blockmedia.co.kr/archives/1178681?utm_source=general&utm_medium=rss",
+      "title": "머스크 “인류 이미 AI 특이점 진입…15년 내 로봇 수십억대 보급”",
+      "link": "https://www.blockmedia.co.kr/archives/1178728?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797224458000
+      "ts": 1797234526000
     },
     {
-      "title": "블록체인협회, 디지털자산법 수정 촉구… “주주 구성이 원화 스테이블코인 상환 능력 담보 못 해”",
-      "link": "https://www.blockmedia.co.kr/archives/1178663?utm_source=general&utm_medium=rss",
+      "title": "66% 폭등했던 ‘양자내성 코인’의 추락…한 달 수수료 수익 1000원대",
+      "link": "https://www.blockmedia.co.kr/archives/1178731?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797223814000
+      "ts": 1797233448000
+    },
+    {
+      "title": "모건스탠리 “미 연준, 내년 1·3·4월 연속 금리 인상 나설 것”",
+      "link": "https://www.blockmedia.co.kr/archives/1178722?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797232472000
+    },
+    {
+      "title": "인스타·페북·뮤즈 동시 접속 장애…메타 “복구 위해 신속 대응”",
+      "link": "https://www.blockmedia.co.kr/archives/1178738?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797232267000
+    },
+    {
+      "title": "[마감시황] 코스피, 외인 매도세에도 5100선 회복…코스닥 3.71% 상승",
+      "link": "https://www.blockmedia.co.kr/archives/1178720?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797230759000
+    },
+    {
+      "title": "[양자내성 전쟁②] 이더리움은 ‘전시 체제’…알트코인, 양자내성 전환 속도전",
+      "link": "https://www.blockmedia.co.kr/archives/1178699?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797229715000
+    },
+    {
+      "title": "Stablecoins in 2026: Rules came, supply fell, banks moved in",
+      "link": "https://coingeek.com/stablecoins-in-2026-rules-came-supply-fell-banks-moved-in/",
+      "source": "Coingeek",
+      "ts": 1797228000000
     },
     {
       "title": "Google Cloud brings Gemini Agent to businesses everywhere",
       "link": "https://coingeek.com/google-cloud-brings-gemini-agent-to-businesses-everywhere/",
       "source": "Coingeek",
       "ts": 1797220800000
-    },
-    {
-      "title": "직원의 거짓말, 사라진 7000BTC…7년 만에 드러난 바이낸스 해킹의 전말",
-      "link": "https://www.blockmedia.co.kr/archives/1178606?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797216311000
-    },
-    {
-      "title": "이더리움 공동창업자들, AI발 보안 위기에도 자신감…”역사적 전환점 될 것”",
-      "link": "https://www.blockmedia.co.kr/archives/1178615?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797214549000
-    },
-    {
-      "title": "비트코인, 9주 연속 하락 끝 3% 반등…2022년 폭락장 재현 우려도",
-      "link": "https://www.blockmedia.co.kr/archives/1178590?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797209644000
     },
     {
       "title": "What if every payment carried its own contract?",
@@ -95,18 +107,6 @@
       "link": "https://coingeek.com/europe-hates-usd-stablecoins-circle-not-liable-for-fat-finger-folly/",
       "source": "Coingeek",
       "ts": 1796904000000
-    },
-    {
-      "title": "Remittances face bigger challenge beyond money transfer",
-      "link": "https://coingeek.com/remittances-face-bigger-challenge-beyond-money-transfer/",
-      "source": "Coingeek",
-      "ts": 1796896800000
-    },
-    {
-      "title": "Crypto coming to your 401(k); OCC chief begs for compliance",
-      "link": "https://coingeek.com/crypto-coming-to-your-401k-occ-chief-begs-for-compliance/",
-      "source": "Coingeek",
-      "ts": 1796889600000
     }
   ]
 }
