@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T06:24:19.989Z",
+  "updated": "2026-12-15T08:29:56.082Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,47 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26459.25,
-    "chg": 1.71
+    "price": 26443.25,
+    "chg": 1.65
   },
   "altseason": 73,
   "news": [
+    {
+      "title": "파이코인 하루 새 18% 급락⋯거래소 상장폐지·락업 해제 ‘이중고’",
+      "link": "https://www.blockmedia.co.kr/archives/1179280?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797323094000
+    },
+    {
+      "title": "Buckle up: Calvin Ayre’s predictions for 2027",
+      "link": "https://coingeek.com/buckle-up-calvin-ayre-predictions-for-2027/",
+      "source": "Coingeek",
+      "ts": 1797321600000
+    },
+    {
+      "title": "이더리움, 헤고타 첫 개발망 가동…양자내성 테스트 돌입",
+      "link": "https://www.blockmedia.co.kr/archives/1179256?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797320106000
+    },
+    {
+      "title": "비트코인 4만5000달러 붕괴…롱 포지션 연쇄 청산에 낙폭 확대",
+      "link": "https://www.blockmedia.co.kr/archives/1179238?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797318037000
+    },
+    {
+      "title": "[마감시황] 코스피, 외인 2.8조 순매도에 2%대 하락…5000선 턱걸이",
+      "link": "https://www.blockmedia.co.kr/archives/1179239?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797317037000
+    },
+    {
+      "title": "디지털자산 개인키 41만개 복원한 연구진…”660만달러 자산 탈취 위험”",
+      "link": "https://www.blockmedia.co.kr/archives/1179228?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797316230000
+    },
     {
       "title": "EU agrees on digital euro, French MPs target privacy coins",
       "link": "https://coingeek.com/eu-agrees-on-digital-euro-french-mps-target-privacy-coins/",
@@ -35,36 +71,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1179185?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797311557000
-    },
-    {
-      "title": "렛저 해킹, 비트코인 넘어 NFT까지 피해 확산…”인스크립션·룬즈 피해도 보상해야”",
-      "link": "https://www.blockmedia.co.kr/archives/1179188?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797311433000
-    },
-    {
-      "title": "비트코인, 장중 5%대 급락하며 4만5000달러 내줘… 9일 만에 최저",
-      "link": "https://www.blockmedia.co.kr/archives/1179175?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797309552000
-    },
-    {
-      "title": "비탈릭 “이더리움 보안 수준 160비트로 높여야”…장기 암호체계 전환 제안",
-      "link": "https://www.blockmedia.co.kr/archives/1179162?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797308116000
-    },
-    {
-      "title": "피터 시프 “비트코인, 3000달러까지 하락 가능”⋯스트래티지 생존도 경고",
-      "link": "https://www.blockmedia.co.kr/archives/1179152?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797307212000
-    },
-    {
-      "title": "“스포츠에 돈 걸면 도박”…美 24개 주, 예측시장 빗장 푼 CFTC에 소송",
-      "link": "https://www.blockmedia.co.kr/archives/1179134?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797305325000
     },
     {
       "title": "Can financial regulation become machine-readable?",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/what-if-every-payment-carried-its-own-contract/",
       "source": "Coingeek",
       "ts": 1796990400000
-    },
-    {
-      "title": "BSV Q3 2026: Best third-quarter performance in 8 years",
-      "link": "https://coingeek.com/bsv-q3-2026-best-third-quarter-performance-in-8-years/",
-      "source": "Coingeek",
-      "ts": 1796983200000
     }
   ]
 }
