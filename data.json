@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T04:43:43.027Z",
+  "updated": "2026-12-15T06:24:19.989Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,13 +7,43 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26384,
-    "chg": -1.86
+    "price": 26459.25,
+    "chg": 1.71
   },
-  "altseason": 71,
+  "altseason": 73,
   "news": [
     {
-      "title": "비트코인, 장중 5%대 급락하며 4만5000달러선마저 내줘… 9일 만에 최저",
+      "title": "EU agrees on digital euro, French MPs target privacy coins",
+      "link": "https://coingeek.com/eu-agrees-on-digital-euro-french-mps-target-privacy-coins/",
+      "source": "Coingeek",
+      "ts": 1797314400000
+    },
+    {
+      "title": "비트코인 양자내성 전환 논의 속…기존 타원곡선 보안 높이는 ‘골디트리’ 등장",
+      "link": "https://www.blockmedia.co.kr/archives/1179208?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797314152000
+    },
+    {
+      "title": "비트코인·이더리움 현물 ETF서 4360억 이탈⋯비트코인 3거래일 연속 순유출",
+      "link": "https://www.blockmedia.co.kr/archives/1179210?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797312880000
+    },
+    {
+      "title": "“사토시 비트코인 동결하면 ‘소유권 본질’ 흔들린다”… 벤자민 코웬 경고",
+      "link": "https://www.blockmedia.co.kr/archives/1179185?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797311557000
+    },
+    {
+      "title": "렛저 해킹, 비트코인 넘어 NFT까지 피해 확산…”인스크립션·룬즈 피해도 보상해야”",
+      "link": "https://www.blockmedia.co.kr/archives/1179188?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797311433000
+    },
+    {
+      "title": "비트코인, 장중 5%대 급락하며 4만5000달러 내줘… 9일 만에 최저",
       "link": "https://www.blockmedia.co.kr/archives/1179175?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797309552000
@@ -35,30 +65,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1179134?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797305325000
-    },
-    {
-      "title": "올해 디지털자산 해킹 피해 90억달러 ‘역대 최대’…북한이 83% 훔쳤다",
-      "link": "https://www.blockmedia.co.kr/archives/1179133?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797303084000
-    },
-    {
-      "title": "“비트코인 창시자 사토시는 두 명”…정체 밝히겠다던 스트리머 돌연 번복",
-      "link": "https://www.blockmedia.co.kr/archives/1179135?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797300938000
-    },
-    {
-      "title": "“말로 컴퓨터 조작” 오픈AI, 챗GPT ‘스카이다이브’ 공개…주요 기능 살펴보니",
-      "link": "https://www.blockmedia.co.kr/archives/1179124?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797299322000
-    },
-    {
-      "title": "“본인 선거에 10만원 베팅했다가…” 폴리마켓, 美 하원의원 후보에 벌금·5년 퇴출 철퇴",
-      "link": "https://www.blockmedia.co.kr/archives/1179024?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797295889000
     },
     {
       "title": "Can financial regulation become machine-readable?",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/bsv-q3-2026-best-third-quarter-performance-in-8-years/",
       "source": "Coingeek",
       "ts": 1796983200000
-    },
-    {
-      "title": "Digital ID enters new phase as focus shifts to public value",
-      "link": "https://coingeek.com/digital-id-enters-new-phase-as-focus-shifts-to-public-value/",
-      "source": "Coingeek",
-      "ts": 1796976000000
     }
   ]
 }
