@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T01:20:45.418Z",
+  "updated": "2026-12-15T03:07:13.791Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,29 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26327.5,
-    "chg": -2.07
+    "price": 26357.25,
+    "chg": -1.96
   },
-  "altseason": 69,
+  "altseason": 71,
   "news": [
+    {
+      "title": "올해 디지털자산 해킹 피해 90억달러 ‘역대 최대’…북한이 83% 훔쳤다",
+      "link": "https://www.blockmedia.co.kr/archives/1179133?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797303084000
+    },
+    {
+      "title": "“비트코인 창시자 사토시는 두 명”…정체 밝히겠다던 스트리머 돌연 번복",
+      "link": "https://www.blockmedia.co.kr/archives/1179135?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797300938000
+    },
+    {
+      "title": "“말로 컴퓨터 조작” 오픈AI, 챗GPT ‘스카이다이브’ 공개…주요 기능 살펴보니",
+      "link": "https://www.blockmedia.co.kr/archives/1179124?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797299322000
+    },
     {
       "title": "“본인 선거에 10만원 베팅했다가…” 폴리마켓, 美 하원의원 후보에 벌금·5년 퇴출 철퇴",
       "link": "https://www.blockmedia.co.kr/archives/1179024?utm_source=general&utm_medium=rss",
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1179069?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797289504000
-    },
-    {
-      "title": "달러인덱스 106 눈앞…비트코인 5% 넘게 급락, 4만5000달러도 위태",
-      "link": "https://www.blockmedia.co.kr/archives/1179066?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797288859000
-    },
-    {
-      "title": "[개장 전 시그널] 현대차 무기한 선물 0.7% 하락…15일 시초가 방향은",
-      "link": "https://www.blockmedia.co.kr/archives/1179059?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797288349000
-    },
-    {
-      "title": "[개장 전 시그널] 삼성전자 무기한 선물 0.4% 하락…15일 시초가 방향은",
-      "link": "https://www.blockmedia.co.kr/archives/1179057?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797288286000
     },
     {
       "title": "Can financial regulation become machine-readable?",
