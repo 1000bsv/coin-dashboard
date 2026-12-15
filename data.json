@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T08:29:56.082Z",
+  "updated": "2026-12-15T10:19:27.775Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26443.25,
-    "chg": 1.65
+    "price": 26394.75,
+    "chg": 1.46
   },
-  "altseason": 73,
+  "altseason": 71,
   "news": [
+    {
+      "title": "비트코인 30% 하락 후 회복까지 중앙값 12일⋯”일단 5만달러 되찾아야”",
+      "link": "https://www.blockmedia.co.kr/archives/1179260?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797328837000
+    },
+    {
+      "title": "[퇴근길시황] 코스피 5000선 턱걸이⋯비트코인 4.4만달러 하회·ETF 4500억 이탈",
+      "link": "https://www.blockmedia.co.kr/archives/1179298?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797325240000
+    },
     {
       "title": "파이코인 하루 새 18% 급락⋯거래소 상장폐지·락업 해제 ‘이중고’",
       "link": "https://www.blockmedia.co.kr/archives/1179280?utm_source=general&utm_medium=rss",
@@ -59,18 +71,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1179208?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797314152000
-    },
-    {
-      "title": "비트코인·이더리움 현물 ETF서 4360억 이탈⋯비트코인 3거래일 연속 순유출",
-      "link": "https://www.blockmedia.co.kr/archives/1179210?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797312880000
-    },
-    {
-      "title": "“사토시 비트코인 동결하면 ‘소유권 본질’ 흔들린다”… 벤자민 코웬 경고",
-      "link": "https://www.blockmedia.co.kr/archives/1179185?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797311557000
     },
     {
       "title": "Can financial regulation become machine-readable?",
