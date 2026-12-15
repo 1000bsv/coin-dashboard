@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T18:09:23.721Z",
+  "updated": "2026-12-15T19:30:24.648Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,58 +7,58 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26239.25,
-    "chg": 0.86
+    "price": 26286.5,
+    "chg": 1.04
   },
-  "altseason": 71,
+  "altseason": 73,
   "news": [
     {
-      "title": "비트코인 4만5000달러 공방…엔비디아 연중 최저·다우 642P↓",
-      "link": "https://www.blockmedia.co.kr/archives/1179508?utm_source=general&utm_medium=rss",
+      "title": "JP모건, 마이크로소프트 목표가 625달러 유지⋯47% 상승 여력",
+      "link": "https://www.blockmedia.co.kr/archives/1179525?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797357807000
+      "ts": 1797362920000
     },
     {
-      "title": "비트코인 4만5000달러 하회⋯내년 초까지 반등 동력 약해",
-      "link": "https://www.blockmedia.co.kr/archives/1179482?utm_source=general&utm_medium=rss",
+      "title": "윌리엄스 뉴욕 연은 “내년 추가 긴축 필요할 듯”⋯물가 2%는 2029년",
+      "link": "https://www.blockmedia.co.kr/archives/1179519?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797353056000
+      "ts": 1797362230000
     },
     {
-      "title": "테슬라·엔비디아도 주 5일 24시간⋯코인베이스서 무기한선물 거래",
-      "link": "https://www.blockmedia.co.kr/archives/1179476?utm_source=general&utm_medium=rss",
+      "title": "워런 상원 “트럼프 코인업체에 은행 특혜”… OCC 청장 추궁",
+      "link": "https://www.blockmedia.co.kr/archives/1179517?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797352006000
+      "ts": 1797362124000
     },
     {
-      "title": "[속보] 비트코인 4만4000달러대 하락",
-      "link": "https://www.blockmedia.co.kr/archives/1179451?utm_source=general&utm_medium=rss",
+      "title": "제미니, 5000만달러 수익상품 상환에 비트코인 매각 가능성",
+      "link": "https://www.blockmedia.co.kr/archives/1179496?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797347817000
+      "ts": 1797361953000
     },
     {
-      "title": "미국 11월 근원 PPI 0.4% 상승…비트코인 4만5000달러대로 밀려(종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1179442?utm_source=general&utm_medium=rss",
+      "title": "올해 디지털자산 범죄 피해 96억달러⋯바이낸스가 3분의 2",
+      "link": "https://www.blockmedia.co.kr/archives/1179486?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797345924000
+      "ts": 1797361840000
     },
     {
-      "title": "[속보] 비트코인 4만5000달러대 하락",
-      "link": "https://www.blockmedia.co.kr/archives/1179430?utm_source=general&utm_medium=rss",
+      "title": "브라질·캐나다·멕시코, ‘3국 협의체’ 추진…미 압박 공동 대응-블룸버그",
+      "link": "https://www.blockmedia.co.kr/archives/1179469?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797344671000
+      "ts": 1797361678000
     },
     {
-      "title": "미 11월 생산자물가, 헤드라인·근원 모두 예상치 상회(상보)",
-      "link": "https://www.blockmedia.co.kr/archives/1179416?utm_source=general&utm_medium=rss",
+      "title": "앤트로픽, 생명과학 AI에 힘 싣는다⋯CEO가 매일 회의 참석",
+      "link": "https://www.blockmedia.co.kr/archives/1179461?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797343476000
+      "ts": 1797361511000
     },
     {
-      "title": "[속보] 미국 11월 PPI 전월 대비 0.1% 하락…예상치 상회",
-      "link": "https://www.blockmedia.co.kr/archives/1179395?utm_source=general&utm_medium=rss",
+      "title": "스트래티지, STRC 과다 발행 인정⋯37억달러어치 재매입",
+      "link": "https://www.blockmedia.co.kr/archives/1179459?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797341715000
+      "ts": 1797361397000
     },
     {
       "title": "DeFi doesn’t eliminate intermediaries—it changes their roles",
