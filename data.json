@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T19:30:24.648Z",
+  "updated": "2026-12-15T20:51:27.213Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,29 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26286.5,
-    "chg": 1.04
+    "price": 26198,
+    "chg": 0.7
   },
-  "altseason": 73,
+  "altseason": 76,
   "news": [
+    {
+      "title": "FT “러시아 A7 연계 USDT 100억달러 이동”⋯테더 반박",
+      "link": "https://www.blockmedia.co.kr/archives/1179543?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797365408000
+    },
+    {
+      "title": "미국 스테이블코인 준비금 40% 상한…써클 웃고 소파이 울고",
+      "link": "https://www.blockmedia.co.kr/archives/1179537?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797364662000
+    },
+    {
+      "title": "앤트로픽, 호주 데이터센터 19억달러 계약⋯장중 7% 가까이 상승",
+      "link": "https://www.blockmedia.co.kr/archives/1179535?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797363796000
+    },
     {
       "title": "JP모건, 마이크로소프트 목표가 625달러 유지⋯47% 상승 여력",
       "link": "https://www.blockmedia.co.kr/archives/1179525?utm_source=general&utm_medium=rss",
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1179486?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797361840000
-    },
-    {
-      "title": "브라질·캐나다·멕시코, ‘3국 협의체’ 추진…미 압박 공동 대응-블룸버그",
-      "link": "https://www.blockmedia.co.kr/archives/1179469?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797361678000
-    },
-    {
-      "title": "앤트로픽, 생명과학 AI에 힘 싣는다⋯CEO가 매일 회의 참석",
-      "link": "https://www.blockmedia.co.kr/archives/1179461?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797361511000
-    },
-    {
-      "title": "스트래티지, STRC 과다 발행 인정⋯37억달러어치 재매입",
-      "link": "https://www.blockmedia.co.kr/archives/1179459?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797361397000
     },
     {
       "title": "DeFi doesn’t eliminate intermediaries—it changes their roles",
