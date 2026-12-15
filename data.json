@@ -1,17 +1,35 @@
 {
-  "updated": "2026-12-14T23:58:59.434Z",
+  "updated": "2026-12-15T01:20:45.418Z",
   "fng": {
-    "value": 6,
+    "value": 5,
     "label": "Extreme Fear",
-    "ts": 1797206400000,
-    "prev": 7
+    "ts": 1797292800000,
+    "prev": 6
   },
   "nasdaq": {
-    "price": 26388.25,
-    "chg": -1.84
+    "price": 26327.5,
+    "chg": -2.07
   },
-  "altseason": 71,
+  "altseason": 69,
   "news": [
+    {
+      "title": "“본인 선거에 10만원 베팅했다가…” 폴리마켓, 美 하원의원 후보에 벌금·5년 퇴출 철퇴",
+      "link": "https://www.blockmedia.co.kr/archives/1179024?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797295889000
+    },
+    {
+      "title": "[개장시황] 코스피, 외인 매도에 5100선 아래로…코스닥은 소폭 상승",
+      "link": "https://www.blockmedia.co.kr/archives/1179096?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797293585000
+    },
+    {
+      "title": "솔라나 재단 “2027년 3월까지 양자내성 자산 보안 메인넷 도입”",
+      "link": "https://www.blockmedia.co.kr/archives/1179033?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797292736000
+    },
     {
       "title": "[코인시황] 비트코인, 美 기술주 하락에 4.5만달러대로 밀려…현물 매수세 회복 더뎌",
       "link": "https://www.blockmedia.co.kr/archives/1179081?utm_source=general&utm_medium=rss",
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1179057?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797288286000
-    },
-    {
-      "title": "[개장 전 시그널] SK하이닉스 무기한 선물 1.2% 하락…15일 시초가 방향은",
-      "link": "https://www.blockmedia.co.kr/archives/1179056?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797288224000
-    },
-    {
-      "title": "트럼프미디어, 핵융합 기업 ‘TAE’와 합병안 주총 통과… 찬성률 99% 육박",
-      "link": "https://www.blockmedia.co.kr/archives/1179034?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797287149000
-    },
-    {
-      "title": "트럼프 ‘지니어스법’ 카운트다운… 美 OCC, 스테이블코인 면허 접수 전격 개시(종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1179008?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797286885000
     },
     {
       "title": "Can financial regulation become machine-readable?",
