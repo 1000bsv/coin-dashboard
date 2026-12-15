@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T16:45:23.991Z",
+  "updated": "2026-12-15T18:09:23.721Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26301.25,
-    "chg": 1.1
+    "price": 26239.25,
+    "chg": 0.86
   },
-  "altseason": 73,
+  "altseason": 71,
   "news": [
+    {
+      "title": "비트코인 4만5000달러 공방…엔비디아 연중 최저·다우 642P↓",
+      "link": "https://www.blockmedia.co.kr/archives/1179508?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797357807000
+    },
     {
       "title": "비트코인 4만5000달러 하회⋯내년 초까지 반등 동력 약해",
       "link": "https://www.blockmedia.co.kr/archives/1179482?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1179395?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797341715000
-    },
-    {
-      "title": "비트코인 4만5800달러⋯ETF 유입에도 5만달러가 관건",
-      "link": "https://www.blockmedia.co.kr/archives/1179407?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797341015000
     },
     {
       "title": "DeFi doesn’t eliminate intermediaries—it changes their roles",
