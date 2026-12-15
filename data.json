@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T20:51:27.213Z",
+  "updated": "2026-12-15T21:57:07.071Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,58 +7,58 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26198,
-    "chg": 0.7
+    "price": 26074.75,
+    "chg": 0.23
   },
   "altseason": 76,
   "news": [
+    {
+      "title": "[뉴욕 금·채권·달러] 국채금리·달러 동반 하락…금 1.21% 반등",
+      "link": "https://www.blockmedia.co.kr/archives/1179577?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797371705000
+    },
+    {
+      "title": "벤저민 코웬 “비트코인 한 달 내 바닥 찍을 수도…美 증시 급락이 변수”",
+      "link": "https://www.blockmedia.co.kr/archives/1179566?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797371162000
+    },
+    {
+      "title": "6달러서 2달러대로 추락한 니어프로토콜…매도세 거센 이유는",
+      "link": "https://www.blockmedia.co.kr/archives/1179581?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797370548000
+    },
+    {
+      "title": "비트코인 4만달러에 3600억원 매수벽…글래스노드 “저점 재시험 경계”",
+      "link": "https://www.blockmedia.co.kr/archives/1179553?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797369857000
+    },
+    {
+      "title": "[뉴욕증시 마감] 엔비디아 연중 최저에 다우 1.62%↓…오라클은 10% 상승",
+      "link": "https://www.blockmedia.co.kr/archives/1179565?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797369133000
+    },
+    {
+      "title": "[뉴욕 코인시황/마감] 비트코인 4만5000달러대…롱 포지션 5.8억달러 청산에 약세",
+      "link": "https://www.blockmedia.co.kr/archives/1179554?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797368250000
+    },
+    {
+      "title": "비트코인 급등락 우려 줄었다…단기 내재변동성 11.7%p 급락",
+      "link": "https://www.blockmedia.co.kr/archives/1179551?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797367876000
+    },
     {
       "title": "FT “러시아 A7 연계 USDT 100억달러 이동”⋯테더 반박",
       "link": "https://www.blockmedia.co.kr/archives/1179543?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797365408000
-    },
-    {
-      "title": "미국 스테이블코인 준비금 40% 상한…써클 웃고 소파이 울고",
-      "link": "https://www.blockmedia.co.kr/archives/1179537?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797364662000
-    },
-    {
-      "title": "앤트로픽, 호주 데이터센터 19억달러 계약⋯장중 7% 가까이 상승",
-      "link": "https://www.blockmedia.co.kr/archives/1179535?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797363796000
-    },
-    {
-      "title": "JP모건, 마이크로소프트 목표가 625달러 유지⋯47% 상승 여력",
-      "link": "https://www.blockmedia.co.kr/archives/1179525?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797362920000
-    },
-    {
-      "title": "윌리엄스 뉴욕 연은 “내년 추가 긴축 필요할 듯”⋯물가 2%는 2029년",
-      "link": "https://www.blockmedia.co.kr/archives/1179519?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797362230000
-    },
-    {
-      "title": "워런 상원 “트럼프 코인업체에 은행 특혜”… OCC 청장 추궁",
-      "link": "https://www.blockmedia.co.kr/archives/1179517?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797362124000
-    },
-    {
-      "title": "제미니, 5000만달러 수익상품 상환에 비트코인 매각 가능성",
-      "link": "https://www.blockmedia.co.kr/archives/1179496?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797361953000
-    },
-    {
-      "title": "올해 디지털자산 범죄 피해 96억달러⋯바이낸스가 3분의 2",
-      "link": "https://www.blockmedia.co.kr/archives/1179486?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797361840000
     },
     {
       "title": "DeFi doesn’t eliminate intermediaries—it changes their roles",
