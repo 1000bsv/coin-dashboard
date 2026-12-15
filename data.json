@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T03:07:13.791Z",
+  "updated": "2026-12-15T04:43:43.027Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,35 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26357.25,
-    "chg": -1.96
+    "price": 26384,
+    "chg": -1.86
   },
   "altseason": 71,
   "news": [
+    {
+      "title": "비트코인, 장중 5%대 급락하며 4만5000달러선마저 내줘… 9일 만에 최저",
+      "link": "https://www.blockmedia.co.kr/archives/1179175?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797309552000
+    },
+    {
+      "title": "비탈릭 “이더리움 보안 수준 160비트로 높여야”…장기 암호체계 전환 제안",
+      "link": "https://www.blockmedia.co.kr/archives/1179162?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797308116000
+    },
+    {
+      "title": "피터 시프 “비트코인, 3000달러까지 하락 가능”⋯스트래티지 생존도 경고",
+      "link": "https://www.blockmedia.co.kr/archives/1179152?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797307212000
+    },
+    {
+      "title": "“스포츠에 돈 걸면 도박”…美 24개 주, 예측시장 빗장 푼 CFTC에 소송",
+      "link": "https://www.blockmedia.co.kr/archives/1179134?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797305325000
+    },
     {
       "title": "올해 디지털자산 해킹 피해 90억달러 ‘역대 최대’…북한이 83% 훔쳤다",
       "link": "https://www.blockmedia.co.kr/archives/1179133?utm_source=general&utm_medium=rss",
@@ -35,30 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1179024?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797295889000
-    },
-    {
-      "title": "[개장시황] 코스피, 외인 매도에 5100선 아래로…코스닥은 소폭 상승",
-      "link": "https://www.blockmedia.co.kr/archives/1179096?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797293585000
-    },
-    {
-      "title": "솔라나 재단 “2027년 3월까지 양자내성 자산 보안 메인넷 도입”",
-      "link": "https://www.blockmedia.co.kr/archives/1179033?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797292736000
-    },
-    {
-      "title": "[코인시황] 비트코인, 美 기술주 하락에 4.5만달러대로 밀려…현물 매수세 회복 더뎌",
-      "link": "https://www.blockmedia.co.kr/archives/1179081?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797290266000
-    },
-    {
-      "title": "비트코인 10만달러 돌파 맞힌 맥글론 “이번엔 1만달러까지 떨어질 수도”",
-      "link": "https://www.blockmedia.co.kr/archives/1179069?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797289504000
     },
     {
       "title": "Can financial regulation become machine-readable?",
