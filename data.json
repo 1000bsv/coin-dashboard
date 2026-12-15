@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T15:09:06.002Z",
+  "updated": "2026-12-15T16:45:23.991Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,29 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26333.5,
-    "chg": 1.22
+    "price": 26301.25,
+    "chg": 1.1
   },
   "altseason": 73,
   "news": [
+    {
+      "title": "비트코인 4만5000달러 하회⋯내년 초까지 반등 동력 약해",
+      "link": "https://www.blockmedia.co.kr/archives/1179482?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797353056000
+    },
+    {
+      "title": "테슬라·엔비디아도 주 5일 24시간⋯코인베이스서 무기한선물 거래",
+      "link": "https://www.blockmedia.co.kr/archives/1179476?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797352006000
+    },
+    {
+      "title": "[속보] 비트코인 4만4000달러대 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1179451?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797347817000
+    },
     {
       "title": "미국 11월 근원 PPI 0.4% 상승…비트코인 4만5000달러대로 밀려(종합)",
       "link": "https://www.blockmedia.co.kr/archives/1179442?utm_source=general&utm_medium=rss",
@@ -43,28 +61,10 @@
       "ts": 1797341015000
     },
     {
-      "title": "바이낸스 이더리움 출금량 역대 최저⋯거래소 보유량 증가에 매도세 우려↑",
-      "link": "https://www.blockmedia.co.kr/archives/1179246?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797337830000
-    },
-    {
       "title": "DeFi doesn’t eliminate intermediaries—it changes their roles",
       "link": "https://coingeek.com/defi-doesnt-eliminate-intermediaries-it-changes-their-roles/",
       "source": "Coingeek",
       "ts": 1797336000000
-    },
-    {
-      "title": "‘부자 아빠’ 기요사키, 코인 전량 매도에도 강세론 유지⋯“상황 바뀌면 재매수”",
-      "link": "https://www.blockmedia.co.kr/archives/1179226?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797334245000
-    },
-    {
-      "title": "비트코인 고래, 13일 만에 13만5000 BTC 거래소 입금⋯역대 최대 규모",
-      "link": "https://www.blockmedia.co.kr/archives/1179190?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797330619000
     },
     {
       "title": "SimplySats: Android wallet with cold storage security",
