@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T13:25:39.974Z",
+  "updated": "2026-12-15T15:09:06.002Z",
   "fng": {
     "value": 5,
     "label": "Extreme Fear",
@@ -7,11 +7,35 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26549.5,
-    "chg": 2.05
+    "price": 26333.5,
+    "chg": 1.22
   },
-  "altseason": 67,
+  "altseason": 73,
   "news": [
+    {
+      "title": "미국 11월 근원 PPI 0.4% 상승…비트코인 4만5000달러대로 밀려(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1179442?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797345924000
+    },
+    {
+      "title": "[속보] 비트코인 4만5000달러대 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1179430?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797344671000
+    },
+    {
+      "title": "미 11월 생산자물가, 헤드라인·근원 모두 예상치 상회(상보)",
+      "link": "https://www.blockmedia.co.kr/archives/1179416?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797343476000
+    },
+    {
+      "title": "[속보] 미국 11월 PPI 전월 대비 0.1% 하락…예상치 상회",
+      "link": "https://www.blockmedia.co.kr/archives/1179395?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797341715000
+    },
     {
       "title": "비트코인 4만5800달러⋯ETF 유입에도 5만달러가 관건",
       "link": "https://www.blockmedia.co.kr/archives/1179407?utm_source=general&utm_medium=rss",
@@ -43,40 +67,16 @@
       "ts": 1797330619000
     },
     {
-      "title": "비트코인 30% 하락 후 회복까지 중앙값 12일⋯”일단 5만달러 되찾아야”",
-      "link": "https://www.blockmedia.co.kr/archives/1179260?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797328837000
-    },
-    {
       "title": "SimplySats: Android wallet with cold storage security",
       "link": "https://coingeek.com/simplysats-android-wallet-with-cold-storage-security/",
       "source": "Coingeek",
       "ts": 1797328800000
     },
     {
-      "title": "[퇴근길시황] 코스피 5000선 턱걸이⋯비트코인 4.4만달러 하회·ETF 4500억 이탈",
-      "link": "https://www.blockmedia.co.kr/archives/1179298?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797325240000
-    },
-    {
-      "title": "파이코인 하루 새 18% 급락⋯거래소 상장폐지·락업 해제 ‘이중고’",
-      "link": "https://www.blockmedia.co.kr/archives/1179280?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797323094000
-    },
-    {
       "title": "Buckle up: Calvin Ayre’s predictions for 2027",
       "link": "https://coingeek.com/buckle-up-calvin-ayre-predictions-for-2027/",
       "source": "Coingeek",
       "ts": 1797321600000
-    },
-    {
-      "title": "이더리움, 헤고타 첫 개발망 가동…양자내성 테스트 돌입",
-      "link": "https://www.blockmedia.co.kr/archives/1179256?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797320106000
     },
     {
       "title": "EU agrees on digital euro, French MPs target privacy coins",
