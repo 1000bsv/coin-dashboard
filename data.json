@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T06:59:29.453Z",
+  "updated": "2026-12-16T07:52:05.582Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,29 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26276.75,
-    "chg": -0.17
+    "price": 26272,
+    "chg": -0.19
   },
-  "altseason": 67,
+  "altseason": 71,
   "news": [
+    {
+      "title": "한은, 세종 이전 거론에 ‘반발’…신현송 “중앙은행은 금융 중심지에 있어야”",
+      "link": "https://www.blockmedia.co.kr/archives/1179863?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797406710000
+    },
+    {
+      "title": "연 12% 고배당 끄려다 주주 등골 휜다… 스트래티지, 보통주 찍어 우선주 소각",
+      "link": "https://www.blockmedia.co.kr/archives/1179822?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797405824000
+    },
+    {
+      "title": "비트코인 60.7%가 ‘손실 늪’…K33 “2015년 이후 최악의 약세 신호”",
+      "link": "https://www.blockmedia.co.kr/archives/1179820?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797404430000
+    },
     {
       "title": "[마감시황] 코스피, 2%대 하락 딛고 반등…반도체주 강세에 5000선 회복",
       "link": "https://www.blockmedia.co.kr/archives/1179830?utm_source=general&utm_medium=rss",
@@ -47,24 +65,6 @@
       "link": "https://coingeek.com/nasdaq-plans-tokenized-shares-socgen-hk-back-crypto/",
       "source": "Coingeek",
       "ts": 1797400800000
-    },
-    {
-      "title": "블룸버그 “테더 초과준비금 76% 증발 가능성”…알렉스 손 추정치와 유사",
-      "link": "https://www.blockmedia.co.kr/archives/1179755?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797395418000
-    },
-    {
-      "title": "이더리움, 글램스터담 최종 테스트 통과…헤고타·이자르 양자내성 전환도 속도",
-      "link": "https://www.blockmedia.co.kr/archives/1179740?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797393938000
-    },
-    {
-      "title": "주기영 “이번 사이클 비트코인 바닥 4만달러”…실현시총 모델도 하단선 근접",
-      "link": "https://www.blockmedia.co.kr/archives/1179738?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797392228000
     },
     {
       "title": "DeFi doesn’t eliminate intermediaries—it changes their roles",
