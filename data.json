@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:02:57.775Z",
+  "updated": "2026-12-16T16:47:29.872Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26243.25,
-    "chg": -0.3
+    "price": 26135.75,
+    "chg": -0.71
   },
-  "altseason": 71,
+  "altseason": 69,
   "news": [
+    {
+      "title": "미 4개 주, 오픈AI·앤트로픽 등 제소⋯ “AI 신규 훈련 중단하라”",
+      "link": "https://www.blockmedia.co.kr/archives/1180122?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797437412000
+    },
     {
       "title": "[속보] 비트코인 4만2000달러대 하락",
       "link": "https://www.blockmedia.co.kr/archives/1180107?utm_source=general&utm_medium=rss",
@@ -65,12 +71,6 @@
       "link": "https://coingeek.com/occ-chief-fends-off-senate-attacks-on-trump-crypto-bank-approval/",
       "source": "Coingeek",
       "ts": 1797422400000
-    },
-    {
-      "title": "비트코인 88만개 ‘양자 위험’ 줄었다…”개인키 한 개 뚫으려면 279조년 걸려”",
-      "link": "https://www.blockmedia.co.kr/archives/1179749?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797420654000
     },
     {
       "title": "UK ransomware payment ban: Can blockchain keep the web safe?",
