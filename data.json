@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T22:18:31.249Z",
+  "updated": "2026-12-16T22:56:18.052Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -12,6 +12,24 @@
   },
   "altseason": 69,
   "news": [
+    {
+      "title": "[개장 전 시그널] 삼성전자 무기한 선물 4.9% 상승…17일 시초가 방향은",
+      "link": "https://www.blockmedia.co.kr/archives/1180251?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797461179000
+    },
+    {
+      "title": "[개장 전 시그널] SK하이닉스 무기한 선물 5.5% 상승…17일 시초가 방향은",
+      "link": "https://www.blockmedia.co.kr/archives/1180250?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797461115000
+    },
+    {
+      "title": "비트코인 2만5000달러 추락 vs 10만달러 회복…예측시장 베팅 ‘팽팽’",
+      "link": "https://www.blockmedia.co.kr/archives/1180237?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797459918000
+    },
     {
       "title": "머스크도 ‘엔비디아 독립’ 나섰다…스페이스X, 브로드컴과 자체 AI칩 개발",
       "link": "https://www.blockmedia.co.kr/archives/1180232?utm_source=general&utm_medium=rss",
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180209?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797456115000
-    },
-    {
-      "title": "[뉴욕증시 마감] 애플·마이크론 85억달러 계약에 반도체 강세⋯나스닥 1.48%↑",
-      "link": "https://www.blockmedia.co.kr/archives/1180217?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797455682000
-    },
-    {
-      "title": "[뉴욕 코인시황/마감] 연준 긴축·강달러 직격탄 맞은 코인 시장⋯BTC 4만3800달러대",
-      "link": "https://www.blockmedia.co.kr/archives/1180214?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797454893000
-    },
-    {
-      "title": "비트코인 4만2800달러로 밀렸는데…신규 지갑 33만개 급증, 저가 매수 신호?",
-      "link": "https://www.blockmedia.co.kr/archives/1180200?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797453994000
     },
     {
       "title": "US opens stablecoin applications as states pick fights with CFTC",
