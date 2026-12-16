@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T03:48:42.646Z",
+  "updated": "2026-12-16T04:32:50.002Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26290.75,
-    "chg": 1.06
+    "price": 26262.5,
+    "chg": 0.95
   },
   "altseason": 69,
   "news": [
+    {
+      "title": "블룸버그 “테더 초과준비금 76% 증발 가능성”…알렉스 손 추정치와 유사",
+      "link": "https://www.blockmedia.co.kr/archives/1179755?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797395418000
+    },
+    {
+      "title": "이더리움, 글램스터담 최종 테스트 통과…헤고타·이자르 양자내성 전환도 속도",
+      "link": "https://www.blockmedia.co.kr/archives/1179740?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797393938000
+    },
     {
       "title": "주기영 “이번 사이클 비트코인 바닥 4만달러”…실현시총 모델도 하단선 근접",
       "link": "https://www.blockmedia.co.kr/archives/1179738?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1179674?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797384953000
-    },
-    {
-      "title": "[개장시황] 코스피, 美 증시 약세에 2%대 하락 출발…4900선 밑으로",
-      "link": "https://www.blockmedia.co.kr/archives/1179641?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797379914000
-    },
-    {
-      "title": "파쇄기로 잘게 자른 문서 4장…GPT-6.3이 20분 만에 복원",
-      "link": "https://www.blockmedia.co.kr/archives/1179600?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797378660000
     },
     {
       "title": "DeFi doesn’t eliminate intermediaries—it changes their roles",
