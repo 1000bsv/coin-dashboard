@@ -1,17 +1,47 @@
 {
-  "updated": "2026-12-15T23:02:50.129Z",
+  "updated": "2026-12-16T00:19:51.843Z",
   "fng": {
-    "value": 5,
+    "value": 6,
     "label": "Extreme Fear",
-    "ts": 1797292800000,
-    "prev": 6
+    "ts": 1797379200000,
+    "prev": 5
   },
   "nasdaq": {
-    "price": 26055.25,
-    "chg": 0.15
+    "price": 25874,
+    "chg": -0.54
   },
-  "altseason": 76,
+  "altseason": 67,
   "news": [
+    {
+      "title": "[개장시황] 코스피, 美 증시 약세에 2%대 하락 출발…4900선 밑으로",
+      "link": "https://www.blockmedia.co.kr/archives/1179641?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797379914000
+    },
+    {
+      "title": "파쇄기로 잘게 자른 문서 4장…GPT-6.3이 20분 만에 복원",
+      "link": "https://www.blockmedia.co.kr/archives/1179600?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797378660000
+    },
+    {
+      "title": "2027년 경제에 치명상을 입힐 8가지 사건 시나리오",
+      "link": "https://www.blockmedia.co.kr/archives/1179599?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797377516000
+    },
+    {
+      "title": "[코인시황] 비트코인, 달러 강세에 한때 4.3만달러대…美 긴축·中 경기 둔화 부담",
+      "link": "https://www.blockmedia.co.kr/archives/1179623?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797376611000
+    },
+    {
+      "title": "카르다노 기금 5억2000만ADA 어디에 쓰나…창립자 이해상충 논란",
+      "link": "https://www.blockmedia.co.kr/archives/1179587?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797376156000
+    },
     {
       "title": "[개장 전 시그널] 삼성전자 무기한 선물 1.0% 하락…16일 시초가 방향은",
       "link": "https://www.blockmedia.co.kr/archives/1179609?utm_source=general&utm_medium=rss",
@@ -29,36 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1179585?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797374304000
-    },
-    {
-      "title": "지캐시, 17일 양자내성 기술 도입…아서 헤이즈 “최대 3000달러 간다”",
-      "link": "https://www.blockmedia.co.kr/archives/1179574?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797373065000
-    },
-    {
-      "title": "뉴욕증시 30조달러 주식·ETF 시세, 블록체인서 실시간 확인한다",
-      "link": "https://www.blockmedia.co.kr/archives/1179576?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797371824000
-    },
-    {
-      "title": "[뉴욕 금·채권·달러] 국채금리·달러 동반 하락…금 1.21% 반등",
-      "link": "https://www.blockmedia.co.kr/archives/1179577?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797371705000
-    },
-    {
-      "title": "벤저민 코웬 “비트코인 한 달 내 바닥 찍을 수도…美 증시 급락이 변수”",
-      "link": "https://www.blockmedia.co.kr/archives/1179566?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797371162000
-    },
-    {
-      "title": "6달러서 2달러대로 추락한 니어프로토콜…매도세 거센 이유는",
-      "link": "https://www.blockmedia.co.kr/archives/1179581?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797370548000
     },
     {
       "title": "DeFi doesn’t eliminate intermediaries—it changes their roles",
