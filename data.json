@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T22:56:18.052Z",
+  "updated": "2026-12-16T23:22:28.275Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26564,
-    "chg": 0.92
+    "price": 26644,
+    "chg": 1.22
   },
   "altseason": 69,
   "news": [
+    {
+      "title": "[코인시황] 비트코인, 美 기술주 반등에도 4.3만달러대…글로벌 긴축·ETF 자금 이탈 부담",
+      "link": "https://www.blockmedia.co.kr/archives/1180261?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797462933000
+    },
     {
       "title": "[개장 전 시그널] 삼성전자 무기한 선물 4.9% 상승…17일 시초가 방향은",
       "link": "https://www.blockmedia.co.kr/archives/1180251?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180210?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797457295000
-    },
-    {
-      "title": "바이비트 카드 결제업체 해킹…고객 이름·주소 등 유출",
-      "link": "https://www.blockmedia.co.kr/archives/1180209?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797456115000
     },
     {
       "title": "US opens stablecoin applications as states pick fights with CFTC",
