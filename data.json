@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:13:31.557Z",
+  "updated": "2026-12-16T19:48:41.100Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,29 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26535,
-    "chg": 0.81
+    "price": 26531,
+    "chg": 0.79
   },
   "altseason": 69,
   "news": [
+    {
+      "title": "이니시아, 350만달러어치 USDC 탈취⋯메인넷 중단",
+      "link": "https://www.blockmedia.co.kr/archives/1180194?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797450107000
+    },
+    {
+      "title": "스트래티지 연계 지갑, 11억8000만달러어치 비트코인 이체",
+      "link": "https://www.blockmedia.co.kr/archives/1180185?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797449435000
+    },
+    {
+      "title": "오픈AI, 2027년 봄 상장 추진⋯기업가치 1조달러 관측",
+      "link": "https://www.blockmedia.co.kr/archives/1180182?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797448435000
+    },
     {
       "title": "챗GPT 에이전트 접근 확대⋯오픈AI, 이용자 승인 확인 추진",
       "link": "https://www.blockmedia.co.kr/archives/1180149?utm_source=general&utm_medium=rss",
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180176?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797447723000
-    },
-    {
-      "title": "암호학자 300명, 오픈AI·앤트로픽 제한에 반발",
-      "link": "https://www.blockmedia.co.kr/archives/1180056?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797447689000
-    },
-    {
-      "title": "트럼프 대중 칩 수출 확대 시사에 AI주 반등",
-      "link": "https://www.blockmedia.co.kr/archives/1180174?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797447105000
-    },
-    {
-      "title": "비트코인 26% 하락⋯비교 대상 10개 코인 중 최하위",
-      "link": "https://www.blockmedia.co.kr/archives/1180172?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797446604000
     },
     {
       "title": "US opens stablecoin applications as states pick fights with CFTC",
