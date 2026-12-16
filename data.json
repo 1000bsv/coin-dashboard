@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T13:48:47.318Z",
+  "updated": "2026-12-16T14:38:59.191Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,29 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26355.5,
-    "chg": 0.13
+    "price": 26367.5,
+    "chg": 0.17
   },
-  "altseason": 69,
+  "altseason": 71,
   "news": [
+    {
+      "title": "비트코인 4만4000달러 하회⋯주기영, 4만달러 주목(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1180033?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797430111000
+    },
+    {
+      "title": "US opens stablecoin applications as states pick fights with CFTC",
+      "link": "https://coingeek.com/us-opens-stablecoin-applications-as-states-pick-fights-with-cftc/",
+      "source": "Coingeek",
+      "ts": 1797429600000
+    },
+    {
+      "title": "지캐시 NU8 앞두고 600달러 지지 시험",
+      "link": "https://www.blockmedia.co.kr/archives/1180031?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797428973000
+    },
     {
       "title": "엔비디아 황 CEO, 미 하원서 추가 외도 두 건 인정",
       "link": "https://www.blockmedia.co.kr/archives/1180019?utm_source=general&utm_medium=rss",
@@ -61,18 +79,6 @@
       "ts": 1797415200000
     },
     {
-      "title": "[퇴근길시황] 코스피 5000선 사수⋯비트코인 4.4만달러 반등·ETF 나흘간 1조원 이탈",
-      "link": "https://www.blockmedia.co.kr/archives/1179888?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797411654000
-    },
-    {
-      "title": "중국 연구자, 일반 컴퓨터로 타원곡선 이산로그 문제 푸는 알고리즘 제시",
-      "link": "https://www.blockmedia.co.kr/archives/1179771?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797409808000
-    },
-    {
       "title": "US crypto hopes, dreams turn to nightmares in 2026",
       "link": "https://coingeek.com/us-crypto-hopes-dreams-turn-to-nightmares-in-2026/",
       "source": "Coingeek",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/buckle-up-calvin-ayre-predictions-for-2027/",
       "source": "Coingeek",
       "ts": 1797321600000
-    },
-    {
-      "title": "EU agrees on digital euro, French MPs target privacy coins",
-      "link": "https://coingeek.com/eu-agrees-on-digital-euro-french-mps-target-privacy-coins/",
-      "source": "Coingeek",
-      "ts": 1797314400000
     }
   ]
 }
