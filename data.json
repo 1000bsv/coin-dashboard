@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:48:41.100Z",
+  "updated": "2026-12-16T20:24:42.499Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26531,
-    "chg": 0.79
+    "price": 26580.75,
+    "chg": 0.98
   },
   "altseason": 69,
   "news": [
+    {
+      "title": "오픈AI, 상장 앞두고 신용한도 확대 추진⋯일부 은행 난색-로이터",
+      "link": "https://www.blockmedia.co.kr/archives/1180196?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797450838000
+    },
     {
       "title": "이니시아, 350만달러어치 USDC 탈취⋯메인넷 중단",
       "link": "https://www.blockmedia.co.kr/archives/1180194?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180079?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797447798000
-    },
-    {
-      "title": "[속보] 비트코인 4만3000달러대 회복",
-      "link": "https://www.blockmedia.co.kr/archives/1180176?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797447723000
     },
     {
       "title": "US opens stablecoin applications as states pick fights with CFTC",
