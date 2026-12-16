@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:20:55.672Z",
+  "updated": "2026-12-16T06:02:26.961Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26312.25,
-    "chg": -0.04
+    "price": 26257.25,
+    "chg": -0.25
   },
-  "altseason": 69,
+  "altseason": 67,
   "news": [
+    {
+      "title": "후오비 창업자 리린, 중국 당국 조사설 확산…비트파이어 “사실 아냐”",
+      "link": "https://www.blockmedia.co.kr/archives/1179800?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797400808000
+    },
     {
       "title": "블룸버그 “테더 초과준비금 76% 증발 가능성”…알렉스 손 추정치와 유사",
       "link": "https://www.blockmedia.co.kr/archives/1179755?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1179677?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797386272000
-    },
-    {
-      "title": "비트코인 양자내성 서명 ‘슈링크스’ 공개 AI 감사에 600여명 집결",
-      "link": "https://www.blockmedia.co.kr/archives/1179674?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797384953000
     },
     {
       "title": "DeFi doesn’t eliminate intermediaries—it changes their roles",
