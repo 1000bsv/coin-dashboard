@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:58:42.905Z",
+  "updated": "2026-12-16T13:48:47.318Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,29 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26379.75,
-    "chg": 0.22
+    "price": 26355.5,
+    "chg": 0.13
   },
   "altseason": 69,
   "news": [
+    {
+      "title": "엔비디아 황 CEO, 미 하원서 추가 외도 두 건 인정",
+      "link": "https://www.blockmedia.co.kr/archives/1180019?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797428198000
+    },
+    {
+      "title": "[속보] 비트코인 4만3000달러대 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1180006?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797427410000
+    },
+    {
+      "title": "송금·결제 업은 테더, 이더리움 제치고 시총 2위",
+      "link": "https://www.blockmedia.co.kr/archives/1180003?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797426926000
+    },
     {
       "title": "비트코인 22.6% 급락에도 개인 매수 3개월 최고…페이비스 구매 13.5%↑",
       "link": "https://www.blockmedia.co.kr/archives/1179783?utm_source=general&utm_medium=rss",
@@ -55,28 +73,10 @@
       "ts": 1797409808000
     },
     {
-      "title": "JP모건 “마이크로소프트 24% 급락은 과도…지금은 저가 매수 기회”",
-      "link": "https://www.blockmedia.co.kr/archives/1179836?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797408117000
-    },
-    {
-      "title": "비트코인 옵션 41% 크리스마스 만기…4만5000달러선에 포지션 집중",
-      "link": "https://www.blockmedia.co.kr/archives/1179849?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797408062000
-    },
-    {
       "title": "US crypto hopes, dreams turn to nightmares in 2026",
       "link": "https://coingeek.com/us-crypto-hopes-dreams-turn-to-nightmares-in-2026/",
       "source": "Coingeek",
       "ts": 1797408000000
-    },
-    {
-      "title": "한은, 세종 이전 거론에 ‘반발’…신현송 “중앙은행은 금융 중심지에 있어야”",
-      "link": "https://www.blockmedia.co.kr/archives/1179863?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797406710000
     },
     {
       "title": "Nasdaq plans tokenized shares; SocGen, HK back crypto",
