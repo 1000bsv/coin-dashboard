@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:45:04.116Z",
+  "updated": "2026-12-16T22:18:31.249Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26559.75,
-    "chg": 0.9
+    "price": 26564,
+    "chg": 0.92
   },
   "altseason": 69,
   "news": [
+    {
+      "title": "머스크도 ‘엔비디아 독립’ 나섰다…스페이스X, 브로드컴과 자체 AI칩 개발",
+      "link": "https://www.blockmedia.co.kr/archives/1180232?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797458563000
+    },
+    {
+      "title": "[뉴욕 금·채권·달러] 미 10년물 4.899%·달러 21개월 최고…금, 2주 만에 최저",
+      "link": "https://www.blockmedia.co.kr/archives/1180225?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797457848000
+    },
     {
       "title": "“강력한 페타달러가 뜬다” 페트로달러와 어떻게 다른가?",
       "link": "https://www.blockmedia.co.kr/archives/1180229?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180200?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797453994000
-    },
-    {
-      "title": "오픈AI, 상장 앞두고 신용한도 확대 추진⋯일부 은행 난색-로이터",
-      "link": "https://www.blockmedia.co.kr/archives/1180196?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797450838000
-    },
-    {
-      "title": "이니시아, 350만달러어치 USDC 탈취⋯메인넷 중단",
-      "link": "https://www.blockmedia.co.kr/archives/1180194?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797450107000
     },
     {
       "title": "US opens stablecoin applications as states pick fights with CFTC",
