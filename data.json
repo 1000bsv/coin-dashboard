@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T09:34:51.955Z",
+  "updated": "2026-12-16T10:29:13.720Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26328.5,
-    "chg": 0.02
+    "price": 26274.75,
+    "chg": -0.18
   },
   "altseason": 69,
   "news": [
+    {
+      "title": "UK ransomware payment ban: Can blockchain keep the web safe?",
+      "link": "https://coingeek.com/uk-ransomware-payment-ban-can-blockchain-keep-the-web-safe/",
+      "source": "Coingeek",
+      "ts": 1797415200000
+    },
     {
       "title": "[퇴근길시황] 코스피 5000선 사수⋯비트코인 4.4만달러 반등·ETF 나흘간 1조원 이탈",
       "link": "https://www.blockmedia.co.kr/archives/1179888?utm_source=general&utm_medium=rss",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/can-financial-regulation-become-machine-readable/",
       "source": "Coingeek",
       "ts": 1797249600000
-    },
-    {
-      "title": "Philippine appeals court goes digital with eCourt PH",
-      "link": "https://coingeek.com/philippine-appeals-court-goes-digital-with-ecourt-ph/",
-      "source": "Coingeek",
-      "ts": 1797242400000
     }
   ]
 }
