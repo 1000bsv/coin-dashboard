@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T10:29:13.720Z",
+  "updated": "2026-12-16T11:18:05.756Z",
   "fng": {
     "value": 6,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 5
   },
   "nasdaq": {
-    "price": 26274.75,
-    "chg": -0.18
+    "price": 26228.75,
+    "chg": -0.36
   },
-  "altseason": 69,
+  "altseason": 71,
   "news": [
+    {
+      "title": "비트코인 신규 투자자 줄줄이 ‘손실’…ETF 42%·MSTR 39% 평가손실",
+      "link": "https://www.blockmedia.co.kr/archives/1179694?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797417049000
+    },
     {
       "title": "UK ransomware payment ban: Can blockchain keep the web safe?",
       "link": "https://coingeek.com/uk-ransomware-payment-ban-can-blockchain-keep-the-web-safe/",
@@ -65,12 +71,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1179820?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797404430000
-    },
-    {
-      "title": "[마감시황] 코스피, 2%대 하락 딛고 반등…반도체주 강세에 5000선 회복",
-      "link": "https://www.blockmedia.co.kr/archives/1179830?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797403188000
     },
     {
       "title": "Nasdaq plans tokenized shares; SocGen, HK back crypto",
