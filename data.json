@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:45:59.388Z",
+  "updated": "2026-12-17T16:28:30.332Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,11 +7,35 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 27337.5,
-    "chg": 5.2
+    "price": 27432,
+    "chg": 5.56
   },
   "altseason": 69,
   "news": [
+    {
+      "title": "[속보] 러트닉 “중국 측과의 합의의 일환으로 상무부가 작년에 마련한 계열사 규정을 유예하기로 한 쿠알라룸푸르에서의 합의는 내가 아닌 무역 협상팀이 맺은 것”",
+      "link": "https://www.blockmedia.co.kr/archives/1180741?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797524661000
+    },
+    {
+      "title": "[속보] 러트닉 “2025년 10월 메가스피드 조사와 의혹에 대해 알게됐다”",
+      "link": "https://www.blockmedia.co.kr/archives/1180731?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797523131000
+    },
+    {
+      "title": "[속보] 러트닉 “젠슨 황은 기소돼서는 안되며, 내가 아는 한 그는 국가안보를 위험에 빠뜨리지 않았다”",
+      "link": "https://www.blockmedia.co.kr/archives/1180729?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797522897000
+    },
+    {
+      "title": "[속보] 러트닉 “밀수는 항상 일어나고 있다. 그래서 우리는 BIS를 두고있다”",
+      "link": "https://www.blockmedia.co.kr/archives/1180727?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797522715000
+    },
     {
       "title": "[속보] 러트닉 “나는 재무부, 국방부, 무역대표부 등과 협력해서 일을 처리했을 뿐, 모든 것을 나의 잘못으로 돌리는 것은 명백히 불공평해 보여”",
       "link": "https://www.blockmedia.co.kr/archives/1180719?utm_source=general&utm_medium=rss",
@@ -35,30 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180693?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797518708000
-    },
-    {
-      "title": "[속보] 러트닉 “베선트는 메가스피드와 블랙리스트에 잘못 판단했다”",
-      "link": "https://www.blockmedia.co.kr/archives/1180679?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797518372000
-    },
-    {
-      "title": "[속보] 러트닉 “BIS는 매일 밀수 단속을 하고 있다”",
-      "link": "https://www.blockmedia.co.kr/archives/1180677?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797518255000
-    },
-    {
-      "title": "[속보] 러트닉 “한국 대통령에게 삼성지분을 요구했다는 FT의 뉴스는 거짓”",
-      "link": "https://www.blockmedia.co.kr/archives/1180675?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797518130000
-    },
-    {
-      "title": "[속보] 러트닉 ” 엔비디아는 메가스티드 관련해서 해야할 일을 했다”",
-      "link": "https://www.blockmedia.co.kr/archives/1180673?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797517969000
     },
     {
       "title": "A stablecoin is only as useful as the economy that accepts it",
