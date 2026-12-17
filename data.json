@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T10:23:36.272Z",
+  "updated": "2026-12-17T11:04:48.077Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 27003.5,
-    "chg": 3.91
+    "price": 27033,
+    "chg": 4.02
   },
   "altseason": 71,
   "news": [
+    {
+      "title": "‘사면초가’ 비트코인 올해 49.8% 급락…2018년 약세장보다 더 떨어졌다",
+      "link": "https://www.blockmedia.co.kr/archives/1180391?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797503430000
+    },
     {
       "title": "Tether overtakes ETH in market cap but bad news never far away",
       "link": "https://coingeek.com/tether-overtakes-eth-in-market-cap-but-bad-news-never-far-away/",
@@ -65,12 +71,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180470?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797492107000
-    },
-    {
-      "title": "부테린 “내가 제안한 양자내성 방식 적용하면 사토시 비트코인 영원히 묶일 수도”",
-      "link": "https://www.blockmedia.co.kr/archives/1180462?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797490907000
     },
     {
       "title": "Cyberattacks hit Czech, UK, Australia as AI fears grow",
