@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T02:21:33.124Z",
+  "updated": "2026-12-17T03:07:54.095Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26762,
-    "chg": 1.67
+    "price": 26780.25,
+    "chg": 1.74
   },
   "altseason": 67,
   "news": [
+    {
+      "title": "린 올든 “향후 5년 금보다 비트코인 수익률 높을 것…다만 공짜 점심은 없다”",
+      "link": "https://www.blockmedia.co.kr/archives/1180329?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797476625000
+    },
     {
       "title": "‘반 크립토’ 셰러드 브라운, 상원 농업위원장 선출…예측시장 규제 변수 부상",
       "link": "https://www.blockmedia.co.kr/archives/1180330?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180256?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797465095000
-    },
-    {
-      "title": "[코인시황] 비트코인, 美 기술주 반등에도 4.3만달러대…글로벌 긴축·ETF 자금 이탈 부담",
-      "link": "https://www.blockmedia.co.kr/archives/1180261?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797462933000
     },
     {
       "title": "US opens stablecoin applications as states pick fights with CFTC",
