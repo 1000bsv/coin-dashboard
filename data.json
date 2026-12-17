@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:03:30.761Z",
+  "updated": "2026-12-17T08:56:20.889Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,11 +7,35 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26815.5,
-    "chg": 3.19
+    "price": 26912.25,
+    "chg": 3.56
   },
   "altseason": 69,
   "news": [
+    {
+      "title": "BN254 보안 경고에…프라이버시 프로토콜 ‘레일건’, 암호체계 재정비",
+      "link": "https://www.blockmedia.co.kr/archives/1180450?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797496233000
+    },
+    {
+      "title": "“악재는 나의 힘?” 이니시아, 세 번째 해킹·350만달러 유출에도 22% 급등",
+      "link": "https://www.blockmedia.co.kr/archives/1180515?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797496202000
+    },
+    {
+      "title": "고점서 40% 폭락한 美 반도체株…뱅크오브아메리카 “최대 15% 더 떨어질 수도”",
+      "link": "https://www.blockmedia.co.kr/archives/1180463?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797494700000
+    },
+    {
+      "title": "Hacked off: 2026 a year in crypto crime like none before it",
+      "link": "https://coingeek.com/hacked-off-2026-a-year-in-crypto-crime-like-none-before-it/",
+      "source": "Coingeek",
+      "ts": 1797494400000
+    },
     {
       "title": "국힘 보이콧에 정무위 파행…디지털자산법, 소위 일정도 못 잡아",
       "link": "https://www.blockmedia.co.kr/archives/1180444?utm_source=general&utm_medium=rss",
@@ -43,28 +67,10 @@
       "ts": 1797489670000
     },
     {
-      "title": "비트코인 ETF서 하루 3800억원 이탈…5거래일 연속 순유출",
-      "link": "https://www.blockmedia.co.kr/archives/1180466?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797487524000
-    },
-    {
-      "title": "바이낸스, 내년 우크라이나 현지 거래소 설립 추진…이용자 1000만명 육박",
-      "link": "https://www.blockmedia.co.kr/archives/1180433?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797487254000
-    },
-    {
       "title": "Cyberattacks hit Czech, UK, Australia as AI fears grow",
       "link": "https://coingeek.com/cyberattacks-hit-czech-uk-australia-as-ai-fears-grow/",
       "source": "Coingeek",
       "ts": 1797487200000
-    },
-    {
-      "title": "지캐시, 양자컴퓨터 공격 막는 주소 도입…기존 코인은 직접 옮겨야",
-      "link": "https://www.blockmedia.co.kr/archives/1180397?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797484871000
     },
     {
       "title": "US opens stablecoin applications as states pick fights with CFTC",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/defi-doesnt-eliminate-intermediaries-it-changes-their-roles/",
       "source": "Coingeek",
       "ts": 1797336000000
-    },
-    {
-      "title": "SimplySats: Android wallet with cold storage security",
-      "link": "https://coingeek.com/simplysats-android-wallet-with-cold-storage-security/",
-      "source": "Coingeek",
-      "ts": 1797328800000
     }
   ]
 }
