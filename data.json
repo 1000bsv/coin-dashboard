@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:58:24.233Z",
+  "updated": "2026-12-17T23:26:23.933Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,10 +7,10 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 27545.25,
-    "chg": 6
+    "price": 27482.75,
+    "chg": 5.75
   },
-  "altseason": 71,
+  "altseason": 65,
   "news": [
     {
       "title": "“창펑자오, 너 마저 배신이냐!” 트럼프 USD1 유통량 반토막, 월드리버티 사면초가(종합)",
