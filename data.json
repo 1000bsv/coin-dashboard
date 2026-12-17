@@ -1,17 +1,23 @@
 {
-  "updated": "2026-12-16T23:55:42.025Z",
+  "updated": "2026-12-17T00:30:25.047Z",
   "fng": {
-    "value": 6,
+    "value": 8,
     "label": "Extreme Fear",
-    "ts": 1797379200000,
-    "prev": 5
+    "ts": 1797465600000,
+    "prev": 6
   },
   "nasdaq": {
-    "price": 26601,
-    "chg": 1.06
+    "price": 26525.5,
+    "chg": 0.77
   },
   "altseason": 69,
   "news": [
+    {
+      "title": "[개장시황] 코스피, 美 반도체주 급등에 5100선 회복…삼전·닉스 동반 강세",
+      "link": "https://www.blockmedia.co.kr/archives/1180276?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797466581000
+    },
     {
       "title": "美 SEC 기업금융국 “운영자 개입 없는 디파이 대출, 증권 등록 필요 없다”",
       "link": "https://www.blockmedia.co.kr/archives/1180256?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180225?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797457848000
-    },
-    {
-      "title": "“강력한 페타달러가 뜬다” 페트로달러와 어떻게 다른가?",
-      "link": "https://www.blockmedia.co.kr/archives/1180229?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797457324000
     },
     {
       "title": "US opens stablecoin applications as states pick fights with CFTC",
