@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:38:10.084Z",
+  "updated": "2026-12-17T02:21:33.124Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,11 +7,29 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26587.5,
-    "chg": 1.01
+    "price": 26762,
+    "chg": 1.67
   },
   "altseason": 67,
   "news": [
+    {
+      "title": "‘반 크립토’ 셰러드 브라운, 상원 농업위원장 선출…예측시장 규제 변수 부상",
+      "link": "https://www.blockmedia.co.kr/archives/1180330?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797474044000
+    },
+    {
+      "title": "비트코인 캐는 데 12만4000달러…2028년 반감기 ‘채굴업계 대재앙’ 오나",
+      "link": "https://www.blockmedia.co.kr/archives/1180296?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797473746000
+    },
+    {
+      "title": "[속보] 비트코인 4만5000달러 돌파",
+      "link": "https://www.blockmedia.co.kr/archives/1180310?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797471655000
+    },
     {
       "title": "위즈덤트리 “美 ETF 시장 2032년 50조달러로 성장…다음 성장 동력은 토큰화”",
       "link": "https://www.blockmedia.co.kr/archives/1180282?utm_source=general&utm_medium=rss",
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180261?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797462933000
-    },
-    {
-      "title": "[개장 전 시그널] 삼성전자 무기한 선물 4.9% 상승…17일 시초가 방향은",
-      "link": "https://www.blockmedia.co.kr/archives/1180251?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797461179000
-    },
-    {
-      "title": "[개장 전 시그널] SK하이닉스 무기한 선물 5.5% 상승…17일 시초가 방향은",
-      "link": "https://www.blockmedia.co.kr/archives/1180250?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797461115000
-    },
-    {
-      "title": "비트코인 2만5000달러 추락 vs 10만달러 회복…예측시장 베팅 ‘팽팽’",
-      "link": "https://www.blockmedia.co.kr/archives/1180237?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797459918000
     },
     {
       "title": "US opens stablecoin applications as states pick fights with CFTC",
