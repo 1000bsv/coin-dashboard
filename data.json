@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:01:26.954Z",
+  "updated": "2026-12-17T08:03:30.761Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,11 +7,29 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26875,
-    "chg": 3.42
+    "price": 26815.5,
+    "chg": 3.19
   },
-  "altseason": 67,
+  "altseason": 69,
   "news": [
+    {
+      "title": "국힘 보이콧에 정무위 파행…디지털자산법, 소위 일정도 못 잡아",
+      "link": "https://www.blockmedia.co.kr/archives/1180444?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797492625000
+    },
+    {
+      "title": "공정위, 16일 전원회의에서도 네이버+두나무 최종 판단 없어",
+      "link": "https://www.blockmedia.co.kr/archives/1180470?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797492107000
+    },
+    {
+      "title": "부테린 “내가 제안한 양자내성 방식 적용하면 사토시 비트코인 영원히 묶일 수도”",
+      "link": "https://www.blockmedia.co.kr/archives/1180462?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797490907000
+    },
     {
       "title": "다리 꼬고 한 손으로 ‘스마트폰’… 권도형, 美 교도소 수감 모습 포착",
       "link": "https://www.blockmedia.co.kr/archives/1180478?utm_source=general&utm_medium=rss",
@@ -47,24 +65,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180397?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797484871000
-    },
-    {
-      "title": "비트코인 보안 컨소시엄 “중국 칭화대 논문, 실질 위협 아냐”",
-      "link": "https://www.blockmedia.co.kr/archives/1180411?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797482722000
-    },
-    {
-      "title": "옵티미즘, 양자내성 도입 7년 앞당긴다…’2027년 프로토콜·2029년 지갑’ 목표",
-      "link": "https://www.blockmedia.co.kr/archives/1180382?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797480008000
-    },
-    {
-      "title": "스트래티지 추정 지갑서 11억달러 BTC 이동에…MSTR ’52주 신저가’ (종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1180345?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797478202000
     },
     {
       "title": "US opens stablecoin applications as states pick fights with CFTC",
