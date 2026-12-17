@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:46:05.610Z",
+  "updated": "2026-12-17T04:32:14.103Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,13 +7,19 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26739.5,
-    "chg": 1.58
+    "price": 26769,
+    "chg": 1.7
   },
   "altseason": 67,
   "news": [
     {
-      "title": "스트래티지 추정 지갑서 11억달러 BTC 이동에…MSTR ’52주 신저가’ [종합]",
+      "title": "옵티미즘, 양자내성 도입 7년 앞당긴다…’2027년 프로토콜·2029년 지갑’ 목표",
+      "link": "https://www.blockmedia.co.kr/archives/1180382?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797480008000
+    },
+    {
+      "title": "스트래티지 추정 지갑서 11억달러 BTC 이동에…MSTR ’52주 신저가’ (종합)",
       "link": "https://www.blockmedia.co.kr/archives/1180345?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797478202000
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180282?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797470960000
-    },
-    {
-      "title": "비트코인·엔비디아 동반 ‘200주 이평선’ 붕괴…2022년 이후 처음",
-      "link": "https://www.blockmedia.co.kr/archives/1180273?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797469067000
     },
     {
       "title": "US opens stablecoin applications as states pick fights with CFTC",
