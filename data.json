@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:12:30.914Z",
+  "updated": "2026-12-17T20:48:19.723Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 27646.25,
-    "chg": 6.38
+    "price": 27620.75,
+    "chg": 6.29
   },
   "altseason": 71,
   "news": [
+    {
+      "title": "EU, ‘미카 미이행’ 폴란드·루마니아에 최후통첩…제소 경고",
+      "link": "https://www.blockmedia.co.kr/archives/1180815?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797538603000
+    },
     {
       "title": "코인베이스 ‘베이스’, 33개사와 양자내성 전환 돌입",
       "link": "https://www.blockmedia.co.kr/archives/1180811?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180756?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797527398000
-    },
-    {
-      "title": "[속보] 러트닉 “칩, 철강, 알루미늄 등을 미국으로 가져와야”",
-      "link": "https://www.blockmedia.co.kr/archives/1180754?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797526841000
     },
     {
       "title": "A stablecoin is only as useful as the economy that accepts it",
