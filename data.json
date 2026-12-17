@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T09:37:05.714Z",
+  "updated": "2026-12-17T10:23:36.272Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26970,
-    "chg": 3.78
+    "price": 27003.5,
+    "chg": 3.91
   },
   "altseason": 71,
   "news": [
+    {
+      "title": "Tether overtakes ETH in market cap but bad news never far away",
+      "link": "https://coingeek.com/tether-overtakes-eth-in-market-cap-but-bad-news-never-far-away/",
+      "source": "Coingeek",
+      "ts": 1797501600000
+    },
     {
       "title": "앱 하나에서 주식·디지털 자산·RWA 거래 지원하는 홍콩⋯반면 한국은?",
       "link": "https://www.blockmedia.co.kr/archives/1180502?utm_source=general&utm_medium=rss",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/nasdaq-plans-tokenized-shares-socgen-hk-back-crypto/",
       "source": "Coingeek",
       "ts": 1797400800000
-    },
-    {
-      "title": "DeFi doesn’t eliminate intermediaries—it changes their roles",
-      "link": "https://coingeek.com/defi-doesnt-eliminate-intermediaries-it-changes-their-roles/",
-      "source": "Coingeek",
-      "ts": 1797336000000
     }
   ]
 }
