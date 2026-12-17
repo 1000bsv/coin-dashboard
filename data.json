@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:44:50.257Z",
+  "updated": "2026-12-17T12:19:13.340Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,10 +7,10 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26988,
-    "chg": 3.85
+    "price": 27022,
+    "chg": 3.98
   },
-  "altseason": 71,
+  "altseason": 69,
   "news": [
     {
       "title": "크립토퀀트 “비트코인, 3만달러대 추락할 수도”…장기 통계는 반등 가능성",
