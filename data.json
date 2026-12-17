@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:48:19.723Z",
+  "updated": "2026-12-17T21:26:53.990Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 27620.75,
-    "chg": 6.29
+    "price": 27591.25,
+    "chg": 6.17
   },
   "altseason": 71,
   "news": [
+    {
+      "title": "[뉴욕증시 마감] 엔비디아 11%·AMD 10%↑…나스닥 4.1% 상승",
+      "link": "https://www.blockmedia.co.kr/archives/1180837?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797542180000
+    },
+    {
+      "title": "[뉴욕 코인시황/마감] 비트코인 4.6만달러 회복…숏 청산 3.79억달러",
+      "link": "https://www.blockmedia.co.kr/archives/1180834?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797541621000
+    },
     {
       "title": "EU, ‘미카 미이행’ 폴란드·루마니아에 최후통첩…제소 경고",
       "link": "https://www.blockmedia.co.kr/archives/1180815?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180783?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797532549000
-    },
-    {
-      "title": "[속보] 팀 스콧 은행위원장 “그리어 무역대표부 대표, 베선트 장관의 의견도 들어봐야 할것”",
-      "link": "https://www.blockmedia.co.kr/archives/1180766?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797528285000
-    },
-    {
-      "title": "[속보] 러트닉 “나는 나와 내 가족이 엔비디아에 개인적으로 혜택받은 것은 전혀 없다”",
-      "link": "https://www.blockmedia.co.kr/archives/1180756?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797527398000
     },
     {
       "title": "A stablecoin is only as useful as the economy that accepts it",
