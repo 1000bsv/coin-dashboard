@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T16:28:30.332Z",
+  "updated": "2026-12-17T17:11:06.392Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,11 +7,29 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 27432,
-    "chg": 5.56
+    "price": 27543.75,
+    "chg": 5.99
   },
-  "altseason": 69,
+  "altseason": 71,
   "news": [
+    {
+      "title": "[속보] 러트닉 “나는 나와 내 가족이 엔비디아에 개인적으로 혜택받은 것은 전혀 없다”",
+      "link": "https://www.blockmedia.co.kr/archives/1180756?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797527398000
+    },
+    {
+      "title": "[속보] 러트닉 “칩, 철강, 알루미늄 등을 미국으로 가져와야”",
+      "link": "https://www.blockmedia.co.kr/archives/1180754?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797526841000
+    },
+    {
+      "title": "[속보] 러트닉 “나는 내가 수출통제법을 집행하지 않는다는 말에 동의할 수 없다”",
+      "link": "https://www.blockmedia.co.kr/archives/1180748?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797526070000
+    },
     {
       "title": "[속보] 러트닉 “중국 측과의 합의의 일환으로 상무부가 작년에 마련한 계열사 규정을 유예하기로 한 쿠알라룸푸르에서의 합의는 내가 아닌 무역 협상팀이 맺은 것”",
       "link": "https://www.blockmedia.co.kr/archives/1180741?utm_source=general&utm_medium=rss",
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180719?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797521952000
-    },
-    {
-      "title": "[속보] 러트닉 “상무장관에 인준된 후 아들과 비즈니스관계에 대해서는 얘기한 적 없다”",
-      "link": "https://www.blockmedia.co.kr/archives/1180707?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797520067000
-    },
-    {
-      "title": "[속보] 러트닉 “베선트가 메가스피드를 11월까지 ‘제재 대상 목록’에 포함시키는 데 동의하지 않은 이유를 모르겠다”",
-      "link": "https://www.blockmedia.co.kr/archives/1180704?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797519650000
-    },
-    {
-      "title": "[속보] 러트닉 “메가스피드는 엔비디아가 이미 블랙리스트에 올렸기 때문에 그건 상무부의 일이나 다름없어”",
-      "link": "https://www.blockmedia.co.kr/archives/1180693?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797518708000
     },
     {
       "title": "A stablecoin is only as useful as the economy that accepts it",
