@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T00:30:25.047Z",
+  "updated": "2026-12-17T01:38:10.084Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26525.5,
-    "chg": 0.77
+    "price": 26587.5,
+    "chg": 1.01
   },
-  "altseason": 69,
+  "altseason": 67,
   "news": [
+    {
+      "title": "위즈덤트리 “美 ETF 시장 2032년 50조달러로 성장…다음 성장 동력은 토큰화”",
+      "link": "https://www.blockmedia.co.kr/archives/1180282?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797470960000
+    },
+    {
+      "title": "비트코인·엔비디아 동반 ‘200주 이평선’ 붕괴…2022년 이후 처음",
+      "link": "https://www.blockmedia.co.kr/archives/1180273?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797469067000
+    },
     {
       "title": "[개장시황] 코스피, 美 반도체주 급등에 5100선 회복…삼전·닉스 동반 강세",
       "link": "https://www.blockmedia.co.kr/archives/1180276?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180237?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797459918000
-    },
-    {
-      "title": "머스크도 ‘엔비디아 독립’ 나섰다…스페이스X, 브로드컴과 자체 AI칩 개발",
-      "link": "https://www.blockmedia.co.kr/archives/1180232?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797458563000
-    },
-    {
-      "title": "[뉴욕 금·채권·달러] 미 10년물 4.899%·달러 21개월 최고…금, 2주 만에 최저",
-      "link": "https://www.blockmedia.co.kr/archives/1180225?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797457848000
     },
     {
       "title": "US opens stablecoin applications as states pick fights with CFTC",
