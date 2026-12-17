@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:26:53.990Z",
+  "updated": "2026-12-17T21:59:43.972Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,11 +7,29 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 27591.25,
-    "chg": 6.17
+    "price": 27557.75,
+    "chg": 6.04
   },
-  "altseason": 71,
+  "altseason": 69,
   "news": [
+    {
+      "title": "[뉴욕 금·채권·달러] 미 10년물 5% 육박…달러-원 1339.52원·금 반등",
+      "link": "https://www.blockmedia.co.kr/archives/1180863?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797544292000
+    },
+    {
+      "title": "마이크론, 예상 웃돈 매출 전망에도 시간외 4% 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1180859?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797543817000
+    },
+    {
+      "title": "가치주가 성장주보다 더 비싸? 2008년 이후 처음, 월가도 갸우뚱",
+      "link": "https://www.blockmedia.co.kr/archives/1180852?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797543244000
+    },
     {
       "title": "[뉴욕증시 마감] 엔비디아 11%·AMD 10%↑…나스닥 4.1% 상승",
       "link": "https://www.blockmedia.co.kr/archives/1180837?utm_source=general&utm_medium=rss",
@@ -19,7 +37,7 @@
       "ts": 1797542180000
     },
     {
-      "title": "[뉴욕 코인시황/마감] 비트코인 4.6만달러 회복…숏 청산 3.79억달러",
+      "title": "[뉴욕 코인시황/마감] 반도체주 랠리에 비트코인 4만6000달러 회복",
       "link": "https://www.blockmedia.co.kr/archives/1180834?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797541621000
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180809?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797535851000
-    },
-    {
-      "title": "CZ, USD1 20억달러 팔아 BTC 매입…유통량 ‘반토막’",
-      "link": "https://www.blockmedia.co.kr/archives/1180789?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797534592000
-    },
-    {
-      "title": "비트코인 8% 반등에도 공포지수 ‘5’…관건은 5만900달러",
-      "link": "https://www.blockmedia.co.kr/archives/1180787?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797533612000
-    },
-    {
-      "title": "“앨리스 황 기소 임박” 밝힌 러트닉…엔비디아 11%·비트코인 8.5%↑(종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1180783?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797532549000
     },
     {
       "title": "A stablecoin is only as useful as the economy that accepts it",
