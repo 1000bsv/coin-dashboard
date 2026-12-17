@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T14:17:45.130Z",
+  "updated": "2026-12-17T15:08:46.642Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,40 +7,64 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26967,
-    "chg": 3.77
+    "price": 27275,
+    "chg": 4.96
   },
   "altseason": 69,
   "news": [
+    {
+      "title": "[속보] 러트닉 “상무장관에 인준된 후 아들과 비즈니스관계에 대해서는 얘기한 적 없다”",
+      "link": "https://www.blockmedia.co.kr/archives/1180707?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797520067000
+    },
+    {
+      "title": "[속보] 러트닉 “베선트가 메가스피드를 11월까지 ‘제재 대상 목록’에 포함시키는 데 동의하지 않은 이유를 모르겠다”",
+      "link": "https://www.blockmedia.co.kr/archives/1180704?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797519650000
+    },
+    {
+      "title": "[속보] 러트닉 “메가스피드는 엔비디아가 이미 블랙리스트에 올렸기 때문에 그건 상무부의 일이나 다름없어”",
+      "link": "https://www.blockmedia.co.kr/archives/1180693?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797518708000
+    },
+    {
+      "title": "[속보] 러트닉 “베선트는 메가스피드와 블랙리스트에 잘못 판단했다”",
+      "link": "https://www.blockmedia.co.kr/archives/1180679?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797518372000
+    },
+    {
+      "title": "[속보] 러트닉 “BIS는 매일 밀수 단속을 하고 있다”",
+      "link": "https://www.blockmedia.co.kr/archives/1180677?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797518255000
+    },
+    {
+      "title": "[속보] 러트닉 “한국 대통령에게 삼성지분을 요구했다는 FT의 뉴스는 거짓”",
+      "link": "https://www.blockmedia.co.kr/archives/1180675?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797518130000
+    },
+    {
+      "title": "[속보] 러트닉 ” 엔비디아는 메가스티드 관련해서 해야할 일을 했다”",
+      "link": "https://www.blockmedia.co.kr/archives/1180673?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797517969000
+    },
+    {
+      "title": "[속보] 러트닉 “젠슨 황과의 통신내역 공개하겠다”",
+      "link": "https://www.blockmedia.co.kr/archives/1180671?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797517818000
+    },
     {
       "title": "A stablecoin is only as useful as the economy that accepts it",
       "link": "https://coingeek.com/a-stablecoin-is-only-as-useful-as-the-economy-that-accepts-it/",
       "source": "Coingeek",
       "ts": 1797516000000
-    },
-    {
-      "title": "유럽 은행, 스테이블코인 결제 실험 확대",
-      "link": "https://www.blockmedia.co.kr/archives/1180646?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797515993000
-    },
-    {
-      "title": "멕시코 스테이블코인 수취 140만명⋯비트소, 미국발 송금 15% 처리",
-      "link": "https://www.blockmedia.co.kr/archives/1180643?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797514364000
-    },
-    {
-      "title": "비트코인 공포지수 70%로⋯선물 80만BTC 육박",
-      "link": "https://www.blockmedia.co.kr/archives/1180633?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797513176000
-    },
-    {
-      "title": "XRP 레저, 양자보안 시험 ‘성공’…9일간 키 6차례 바꿔도 체인 유지",
-      "link": "https://www.blockmedia.co.kr/archives/1180491?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797510623000
     },
     {
       "title": "CoinGeek Pulse: 2026 highlights in AI, iGaming, mining",
@@ -49,34 +73,10 @@
       "ts": 1797508800000
     },
     {
-      "title": "크립토퀀트 “비트코인, 3만달러대 추락할 수도”…장기 통계는 반등 가능성",
-      "link": "https://www.blockmedia.co.kr/archives/1180422?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797507027000
-    },
-    {
-      "title": "‘사면초가’ 비트코인 올해 49.8% 급락…2018년 약세장보다 더 떨어졌다",
-      "link": "https://www.blockmedia.co.kr/archives/1180391?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797503430000
-    },
-    {
       "title": "Tether overtakes ETH in market cap but bad news never far away",
       "link": "https://coingeek.com/tether-overtakes-eth-in-market-cap-but-bad-news-never-far-away/",
       "source": "Coingeek",
       "ts": 1797501600000
-    },
-    {
-      "title": "앱 하나에서 주식·디지털 자산·RWA 거래 지원하는 홍콩⋯반면 한국은?",
-      "link": "https://www.blockmedia.co.kr/archives/1180502?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797499829000
-    },
-    {
-      "title": "[퇴근길시황] 코스피 2.26% 반등⋯비트코인 4만5000달러 회복·ETF 3800억 이탈",
-      "link": "https://www.blockmedia.co.kr/archives/1180552?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797499106000
     },
     {
       "title": "Hacked off: 2026 a year in crypto crime like none before it",
