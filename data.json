@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:27:58.873Z",
+  "updated": "2026-12-17T14:17:45.130Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,11 +7,29 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 27015.75,
-    "chg": 3.96
+    "price": 26967,
+    "chg": 3.77
   },
   "altseason": 69,
   "news": [
+    {
+      "title": "A stablecoin is only as useful as the economy that accepts it",
+      "link": "https://coingeek.com/a-stablecoin-is-only-as-useful-as-the-economy-that-accepts-it/",
+      "source": "Coingeek",
+      "ts": 1797516000000
+    },
+    {
+      "title": "유럽 은행, 스테이블코인 결제 실험 확대",
+      "link": "https://www.blockmedia.co.kr/archives/1180646?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797515993000
+    },
+    {
+      "title": "멕시코 스테이블코인 수취 140만명⋯비트소, 미국발 송금 15% 처리",
+      "link": "https://www.blockmedia.co.kr/archives/1180643?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797514364000
+    },
     {
       "title": "비트코인 공포지수 70%로⋯선물 80만BTC 육박",
       "link": "https://www.blockmedia.co.kr/archives/1180633?utm_source=general&utm_medium=rss",
@@ -61,18 +79,6 @@
       "ts": 1797499106000
     },
     {
-      "title": "BN254 보안 경고에…프라이버시 프로토콜 ‘레일건’, 암호체계 재정비",
-      "link": "https://www.blockmedia.co.kr/archives/1180450?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797496233000
-    },
-    {
-      "title": "“악재는 나의 힘?” 이니시아, 세 번째 해킹·350만달러 유출에도 22% 급등",
-      "link": "https://www.blockmedia.co.kr/archives/1180515?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797496202000
-    },
-    {
       "title": "Hacked off: 2026 a year in crypto crime like none before it",
       "link": "https://coingeek.com/hacked-off-2026-a-year-in-crypto-crime-like-none-before-it/",
       "source": "Coingeek",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/uk-ransomware-payment-ban-can-blockchain-keep-the-web-safe/",
       "source": "Coingeek",
       "ts": 1797415200000
-    },
-    {
-      "title": "US crypto hopes, dreams turn to nightmares in 2026",
-      "link": "https://coingeek.com/us-crypto-hopes-dreams-turn-to-nightmares-in-2026/",
-      "source": "Coingeek",
-      "ts": 1797408000000
     }
   ]
 }
