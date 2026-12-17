@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:04:48.077Z",
+  "updated": "2026-12-17T11:44:50.257Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 27033,
-    "chg": 4.02
+    "price": 26988,
+    "chg": 3.85
   },
   "altseason": 71,
   "news": [
+    {
+      "title": "크립토퀀트 “비트코인, 3만달러대 추락할 수도”…장기 통계는 반등 가능성",
+      "link": "https://www.blockmedia.co.kr/archives/1180422?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797507027000
+    },
     {
       "title": "‘사면초가’ 비트코인 올해 49.8% 급락…2018년 약세장보다 더 떨어졌다",
       "link": "https://www.blockmedia.co.kr/archives/1180391?utm_source=general&utm_medium=rss",
@@ -65,12 +71,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180444?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797492625000
-    },
-    {
-      "title": "공정위, 16일 전원회의에서도 네이버+두나무 최종 판단 없어",
-      "link": "https://www.blockmedia.co.kr/archives/1180470?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797492107000
     },
     {
       "title": "Cyberattacks hit Czech, UK, Australia as AI fears grow",
