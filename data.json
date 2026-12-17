@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T06:03:38.187Z",
+  "updated": "2026-12-17T07:01:26.954Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,16 +7,40 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26809.5,
-    "chg": 3.16
+    "price": 26875,
+    "chg": 3.42
   },
   "altseason": 67,
   "news": [
+    {
+      "title": "다리 꼬고 한 손으로 ‘스마트폰’… 권도형, 美 교도소 수감 모습 포착",
+      "link": "https://www.blockmedia.co.kr/archives/1180478?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797489818000
+    },
+    {
+      "title": "[마감시황] 코스피, 마이크론 실적 앞두고 2%대 상승…5100선 회복",
+      "link": "https://www.blockmedia.co.kr/archives/1180476?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797489670000
+    },
+    {
+      "title": "비트코인 ETF서 하루 3800억원 이탈…5거래일 연속 순유출",
+      "link": "https://www.blockmedia.co.kr/archives/1180466?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797487524000
+    },
     {
       "title": "바이낸스, 내년 우크라이나 현지 거래소 설립 추진…이용자 1000만명 육박",
       "link": "https://www.blockmedia.co.kr/archives/1180433?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797487254000
+    },
+    {
+      "title": "Cyberattacks hit Czech, UK, Australia as AI fears grow",
+      "link": "https://coingeek.com/cyberattacks-hit-czech-uk-australia-as-ai-fears-grow/",
+      "source": "Coingeek",
+      "ts": 1797487200000
     },
     {
       "title": "지캐시, 양자컴퓨터 공격 막는 주소 도입…기존 코인은 직접 옮겨야",
@@ -41,24 +65,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180345?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797478202000
-    },
-    {
-      "title": "스트라이브 CEO “비트코인 내년 중순 양자내성 업그레이드 기대”",
-      "link": "https://www.blockmedia.co.kr/archives/1180347?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797477474000
-    },
-    {
-      "title": "린 올든 “향후 5년 금보다 비트코인 수익률 높을 것…다만 공짜 점심은 없다”",
-      "link": "https://www.blockmedia.co.kr/archives/1180329?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797476625000
-    },
-    {
-      "title": "‘반 크립토’ 셰러드 브라운, 상원 농업위원장 선출…예측시장 규제 변수 부상",
-      "link": "https://www.blockmedia.co.kr/archives/1180330?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797474044000
     },
     {
       "title": "US opens stablecoin applications as states pick fights with CFTC",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/simplysats-android-wallet-with-cold-storage-security/",
       "source": "Coingeek",
       "ts": 1797328800000
-    },
-    {
-      "title": "Buckle up: Calvin Ayre’s predictions for 2027",
-      "link": "https://coingeek.com/buckle-up-calvin-ayre-predictions-for-2027/",
-      "source": "Coingeek",
-      "ts": 1797321600000
     }
   ]
 }
