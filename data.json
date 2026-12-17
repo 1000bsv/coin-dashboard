@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T05:22:53.780Z",
+  "updated": "2026-12-17T06:03:38.187Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 26762.5,
-    "chg": 2.98
+    "price": 26809.5,
+    "chg": 3.16
   },
   "altseason": 67,
   "news": [
+    {
+      "title": "바이낸스, 내년 우크라이나 현지 거래소 설립 추진…이용자 1000만명 육박",
+      "link": "https://www.blockmedia.co.kr/archives/1180433?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797487254000
+    },
     {
       "title": "지캐시, 양자컴퓨터 공격 막는 주소 도입…기존 코인은 직접 옮겨야",
       "link": "https://www.blockmedia.co.kr/archives/1180397?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180330?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797474044000
-    },
-    {
-      "title": "비트코인 캐는 데 12만4000달러…2028년 반감기 ‘채굴업계 대재앙’ 오나",
-      "link": "https://www.blockmedia.co.kr/archives/1180296?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797473746000
     },
     {
       "title": "US opens stablecoin applications as states pick fights with CFTC",
