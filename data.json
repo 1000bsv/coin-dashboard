@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T17:58:25.113Z",
+  "updated": "2026-12-18T18:35:29.503Z",
   "fng": {
     "value": 10,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 8
   },
   "nasdaq": {
-    "price": 28014.25,
-    "chg": 7.8
+    "price": 28029.5,
+    "chg": 7.86
   },
   "altseason": 71,
   "news": [
+    {
+      "title": "일 금리 최고치…비트코인, 증시 훈풍에 낙폭 만회",
+      "link": "https://www.blockmedia.co.kr/archives/1181324?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797617866000
+    },
     {
       "title": "코인 시총 1.93%↓⋯HYPE는 주간 11.46% 상승",
       "link": "https://www.blockmedia.co.kr/archives/1181313?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181045?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797593412000
-    },
-    {
-      "title": "XRP, 선물시장 투심 ‘꽁꽁’…바이낸스 미결제약정 7일 평균 2년 만 ‘최저’",
-      "link": "https://www.blockmedia.co.kr/archives/1181042?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797589853000
     },
     {
       "title": "Digital security has a memory problem",
