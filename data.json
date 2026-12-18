@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:54:08.777Z",
+  "updated": "2026-12-18T00:27:50.021Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 27445.75,
-    "chg": 5.61
+    "price": 27468,
+    "chg": 5.7
   },
-  "altseason": 65,
+  "altseason": 67,
   "news": [
+    {
+      "title": "[개장시황] 코스피, 美 증시 급등에도 약보합 출발…삼전·닉스 동반 약세",
+      "link": "https://www.blockmedia.co.kr/archives/1180899?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797552846000
+    },
     {
       "title": "[코인시황] 비트코인, 美 기술주와 동반 반등…글로벌 긴축 속 4.5만달러대",
       "link": "https://www.blockmedia.co.kr/archives/1180882?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180837?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797542180000
-    },
-    {
-      "title": "[뉴욕 코인시황/마감] 반도체주 랠리에 비트코인 4만6000달러 회복",
-      "link": "https://www.blockmedia.co.kr/archives/1180834?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797541621000
     },
     {
       "title": "A stablecoin is only as useful as the economy that accepts it",
