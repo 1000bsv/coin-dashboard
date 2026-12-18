@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:55:36.860Z",
+  "updated": "2026-12-18T09:33:37.712Z",
   "fng": {
     "value": 10,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 8
   },
   "nasdaq": {
-    "price": 27510,
-    "chg": 5.86
+    "price": 27553.25,
+    "chg": 6.03
   },
-  "altseason": 67,
+  "altseason": 69,
   "news": [
+    {
+      "title": "[퇴근길시황] 일본은행, 31년 만에 금리 1.5%로 인상…비트코인 투자심리 ‘극도의 공포’",
+      "link": "https://www.blockmedia.co.kr/archives/1181120?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797584422000
+    },
     {
       "title": "루미스, ‘디지털자산 무용론’ 재차 반박…”우크라이나 구호금 비트코인으로 보내져”",
       "link": "https://www.blockmedia.co.kr/archives/1181071?utm_source=general&utm_medium=rss",
@@ -65,12 +71,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181020?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797570602000
-    },
-    {
-      "title": "일본은행, 31년 만에 금리 1.5%까지 올렸다… ‘엔저와의 전면전’ 선언",
-      "link": "https://www.blockmedia.co.kr/archives/1181008?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797569946000
     },
     {
       "title": "A stablecoin is only as useful as the economy that accepts it",
