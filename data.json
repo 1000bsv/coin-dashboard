@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T01:31:36.405Z",
+  "updated": "2026-12-18T02:22:13.214Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 27441,
-    "chg": 5.59
+    "price": 27433,
+    "chg": 5.56
   },
   "altseason": 69,
   "news": [
+    {
+      "title": "CZ, 20억달러 USD1 팔았나 안 팔았나…엇갈린 해명에 ‘진실 공방’",
+      "link": "https://www.blockmedia.co.kr/archives/1180922?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797559573000
+    },
     {
       "title": "[개장시황] 코스피, 美 증시 급등에도 약보합 출발…삼전·닉스 동반 약세",
       "link": "https://www.blockmedia.co.kr/archives/1180899?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180852?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797543244000
-    },
-    {
-      "title": "[뉴욕증시 마감] 엔비디아 11%·AMD 10%↑…나스닥 4.1% 상승",
-      "link": "https://www.blockmedia.co.kr/archives/1180837?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797542180000
     },
     {
       "title": "A stablecoin is only as useful as the economy that accepts it",
