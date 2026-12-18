@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:04:24.075Z",
+  "updated": "2026-12-18T11:46:08.692Z",
   "fng": {
     "value": 10,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 8
   },
   "nasdaq": {
-    "price": 27519.75,
-    "chg": 5.9
+    "price": 27542.5,
+    "chg": 5.98
   },
   "altseason": 69,
   "news": [
+    {
+      "title": "월가 최대 은행도 서두른다…JP모건, 내년 7월 양자내성암호 도입 추진",
+      "link": "https://www.blockmedia.co.kr/archives/1181045?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797593412000
+    },
     {
       "title": "XRP, 선물시장 투심 ‘꽁꽁’…바이낸스 미결제약정 7일 평균 2년 만 ‘최저’",
       "link": "https://www.blockmedia.co.kr/archives/1181042?utm_source=general&utm_medium=rss",
@@ -71,12 +77,6 @@
       "link": "https://coingeek.com/japan-s-korea-plan-stablecoin-test-uk-keeps-40b-cap/",
       "source": "Coingeek",
       "ts": 1797573600000
-    },
-    {
-      "title": "유에스디에이아이, 코벡스 GPU 대출금 3825만달러 예치 발표⋯두 번째 조달",
-      "link": "https://www.blockmedia.co.kr/archives/1180923?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797571800000
     },
     {
       "title": "A stablecoin is only as useful as the economy that accepts it",
