@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T00:27:50.021Z",
+  "updated": "2026-12-18T01:31:36.405Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,10 +7,10 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 27468,
-    "chg": 5.7
+    "price": 27441,
+    "chg": 5.59
   },
-  "altseason": 67,
+  "altseason": 69,
   "news": [
     {
       "title": "[개장시황] 코스피, 美 증시 급등에도 약보합 출발…삼전·닉스 동반 약세",
