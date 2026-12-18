@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:26:18.988Z",
+  "updated": "2026-12-18T20:02:17.447Z",
   "fng": {
     "value": 10,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 8
   },
   "nasdaq": {
-    "price": 28046.75,
-    "chg": 7.93
+    "price": 28078.5,
+    "chg": 8.05
   },
   "altseason": 71,
   "news": [
+    {
+      "title": "15년 잠든 비트코인 500개 이동⋯2290만달러",
+      "link": "https://www.blockmedia.co.kr/archives/1181355?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797623160000
+    },
+    {
+      "title": "코인베이스, 거래소 사업 독립⋯전 데리빗 CEO 발탁",
+      "link": "https://www.blockmedia.co.kr/archives/1181349?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797622195000
+    },
     {
       "title": "엔비디아 이사회, 황 사임 직후 트럼프 측과 접촉",
       "link": "https://www.blockmedia.co.kr/archives/1181335?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181285?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797620704000
-    },
-    {
-      "title": "트럼프 “워시에 실망”⋯연준, 내년 두세 차례 인상 전망",
-      "link": "https://www.blockmedia.co.kr/archives/1181251?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797620628000
-    },
-    {
-      "title": "선 “USD1 불안전”…위트코프 “거짓말쟁이” 설전",
-      "link": "https://www.blockmedia.co.kr/archives/1181341?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797620588000
     },
     {
       "title": "Digital security has a memory problem",
