@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:29:37.361Z",
+  "updated": "2026-12-18T13:28:35.820Z",
   "fng": {
     "value": 10,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 8
   },
   "nasdaq": {
-    "price": 27592,
-    "chg": 6.18
+    "price": 27517.5,
+    "chg": 5.89
   },
-  "altseason": 69,
+  "altseason": 71,
   "news": [
+    {
+      "title": "WLFI, 저스틴 선 측에 심리비 3만6523달러 지급 합의(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1181220?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797599946000
+    },
+    {
+      "title": "비트코인 단기 투자자들, 40일 가까이 물렸다⋯본전 찾으려면 35% 올라야",
+      "link": "https://www.blockmedia.co.kr/archives/1181110?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797597052000
+    },
     {
       "title": "월가 최대 은행도 서두른다…JP모건, 내년 7월 양자내성암호 도입 추진",
       "link": "https://www.blockmedia.co.kr/archives/1181045?utm_source=general&utm_medium=rss",
@@ -59,18 +71,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181069?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797577215000
-    },
-    {
-      "title": "[양자내성 전쟁③] 거세지는 암호 해독 위협, 단단해지는 방패…이더리움·비트코인·솔라나 속도전",
-      "link": "https://www.blockmedia.co.kr/archives/1181058?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797576907000
-    },
-    {
-      "title": "[마감시황] 코스피, 장중 5200선 넘었지만…외인 매도에 약보합 마감",
-      "link": "https://www.blockmedia.co.kr/archives/1181068?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797575814000
     },
     {
       "title": "Japan, S. Korea plan stablecoin test; UK keeps £40B cap",
