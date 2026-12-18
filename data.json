@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T09:33:37.712Z",
+  "updated": "2026-12-18T10:23:06.498Z",
   "fng": {
     "value": 10,
     "label": "Extreme Fear",
@@ -7,11 +7,17 @@
     "prev": 8
   },
   "nasdaq": {
-    "price": 27553.25,
-    "chg": 6.03
+    "price": 27518.5,
+    "chg": 5.89
   },
   "altseason": 69,
   "news": [
+    {
+      "title": "Digital security has a memory problem",
+      "link": "https://coingeek.com/digital-security-has-a-memory-problem/",
+      "source": "Coingeek",
+      "ts": 1797588000000
+    },
     {
       "title": "[퇴근길시황] 일본은행, 31년 만에 금리 1.5%로 인상…비트코인 투자심리 ‘극도의 공포’",
       "link": "https://www.blockmedia.co.kr/archives/1181120?utm_source=general&utm_medium=rss",
@@ -101,12 +107,6 @@
       "link": "https://coingeek.com/cyberattacks-hit-czech-uk-australia-as-ai-fears-grow/",
       "source": "Coingeek",
       "ts": 1797487200000
-    },
-    {
-      "title": "US opens stablecoin applications as states pick fights with CFTC",
-      "link": "https://coingeek.com/us-opens-stablecoin-applications-as-states-pick-fights-with-cftc/",
-      "source": "Coingeek",
-      "ts": 1797429600000
     }
   ]
 }
