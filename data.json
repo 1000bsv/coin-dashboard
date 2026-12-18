@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:47:22.456Z",
+  "updated": "2026-12-18T22:20:42.992Z",
   "fng": {
     "value": 10,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 8
   },
   "nasdaq": {
-    "price": 28107,
-    "chg": 8.16
+    "price": 28126,
+    "chg": 8.23
   },
   "altseason": 71,
   "news": [
+    {
+      "title": "앤트로픽 12.78% 상승…월가 “2031년 매출 1조달러 돌파 가능”",
+      "link": "https://www.blockmedia.co.kr/archives/1181389?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797630748000
+    },
+    {
+      "title": "[뉴욕 금·채권·달러] 연준 추가 인상 전망에 달러 반등…금 3651.11",
+      "link": "https://www.blockmedia.co.kr/archives/1181387?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797630508000
+    },
     {
       "title": "[뉴욕증시 마감] 미 소비심리 개선 속 3대 지수 사흘째 상승…보안주 강세",
       "link": "https://www.blockmedia.co.kr/archives/1181382?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181349?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797622195000
-    },
-    {
-      "title": "엔비디아 이사회, 황 사임 직후 트럼프 측과 접촉",
-      "link": "https://www.blockmedia.co.kr/archives/1181335?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797621458000
-    },
-    {
-      "title": "CFTC 예측시장 규제 불똥…월가 ‘전액 담보’ 비상-블룸버그",
-      "link": "https://www.blockmedia.co.kr/archives/1181320?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797621310000
     },
     {
       "title": "Digital security has a memory problem",
