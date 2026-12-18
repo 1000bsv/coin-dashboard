@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T15:43:47.069Z",
+  "updated": "2026-12-18T16:19:10.141Z",
   "fng": {
     "value": 10,
     "label": "Extreme Fear",
@@ -7,8 +7,8 @@
     "prev": 8
   },
   "nasdaq": {
-    "price": 27702.75,
-    "chg": 6.6
+    "price": 27916.75,
+    "chg": 7.42
   },
   "altseason": 71,
   "news": [
