@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T13:28:35.820Z",
+  "updated": "2026-12-18T14:16:57.625Z",
   "fng": {
     "value": 10,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 8
   },
   "nasdaq": {
-    "price": 27517.5,
-    "chg": 5.89
+    "price": 27524.25,
+    "chg": 5.91
   },
-  "altseason": 71,
+  "altseason": 69,
   "news": [
+    {
+      "title": "OKX, 유럽 거래량 22배⋯선물 출시 효과",
+      "link": "https://www.blockmedia.co.kr/archives/1181229?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797602124000
+    },
+    {
+      "title": "비트코인, 나스닥 오른 주에도 평균 0.2% 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1181226?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797600750000
+    },
     {
       "title": "WLFI, 저스틴 선 측에 심리비 3만6523달러 지급 합의(종합)",
       "link": "https://www.blockmedia.co.kr/archives/1181220?utm_source=general&utm_medium=rss",
@@ -59,18 +71,6 @@
       "link": "https://coingeek.com/cantor-fitzgerald-denies-cz-pardon-role-sec-sees-no-evil-in-onchain-lending/",
       "source": "Coingeek",
       "ts": 1797580800000
-    },
-    {
-      "title": "유에스디에이아이, GPU 담보대출 6억달러 돌파⋯대출 후보 19건",
-      "link": "https://www.blockmedia.co.kr/archives/1181029?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797579900000
-    },
-    {
-      "title": "‘전 재산 코인 베팅’ 저스틴 선 “비트코인은 미래의 금, 100만달러 간다”",
-      "link": "https://www.blockmedia.co.kr/archives/1181069?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797577215000
     },
     {
       "title": "Japan, S. Korea plan stablecoin test; UK keeps £40B cap",
