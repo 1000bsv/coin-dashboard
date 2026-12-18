@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T04:34:09.086Z",
+  "updated": "2026-12-18T05:21:49.593Z",
   "fng": {
     "value": 8,
     "label": "Extreme Fear",
@@ -7,11 +7,23 @@
     "prev": 6
   },
   "nasdaq": {
-    "price": 27449.25,
-    "chg": 5.63
+    "price": 27432.5,
+    "chg": 5.56
   },
   "altseason": 69,
   "news": [
+    {
+      "title": "잭 도시 ‘블록’, 법무부와 1조원 제재금 합의…자금세탁법 위반 혐의",
+      "link": "https://www.blockmedia.co.kr/archives/1181020?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797570602000
+    },
+    {
+      "title": "일본은행, 31년 만에 금리 1.5%까지 올렸다… ‘엔저와의 전면전’ 선언",
+      "link": "https://www.blockmedia.co.kr/archives/1181008?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797569946000
+    },
     {
       "title": "올해에만 12조원 빠졌지만…발추나스 “비트코인 ETF 안 사라진다”",
       "link": "https://www.blockmedia.co.kr/archives/1181005?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1180922?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797559573000
-    },
-    {
-      "title": "[개장시황] 코스피, 美 증시 급등에도 약보합 출발…삼전·닉스 동반 약세",
-      "link": "https://www.blockmedia.co.kr/archives/1180899?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797552846000
-    },
-    {
-      "title": "[코인시황] 비트코인, 美 기술주와 동반 반등…글로벌 긴축 속 4.5만달러대",
-      "link": "https://www.blockmedia.co.kr/archives/1180882?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797550316000
     },
     {
       "title": "A stablecoin is only as useful as the economy that accepts it",
